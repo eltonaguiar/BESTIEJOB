@@ -17,7 +17,7 @@
     "dateFilter": "month",
     "scrapedAt": "2026-11-28T18:06:44.776Z",
     "generatedAt": "2026-11-28T18:06:44.776Z",
-    "total": 5232,
+    "total": 5233,
     "newThisScan": 595,
     "retainedFromPrevious": 4577,
     "sources": {
@@ -32,7 +32,8 @@
     "primaryCounts": {
       "servicenow": 1101,
       "salesforce": 3917
-    }
+    },
+    "undated": 0
   },
   "jobs": [
     {
@@ -2726,6 +2727,23 @@
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/servicenow-developer-irm-security-operations-deloitte-global-technology-at-deloitte-4495554308",
+      "source": "readme",
+      "company": "Deloitte",
+      "title": "ServiceNow Developer, IRM &amp; Security Operations, Deloitte Global Technology",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-developer-irm-security-operations-deloitte-global-technology-at-deloitte-4495554308",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-11-26T12:00:00.000Z",
+      "scrapedAt": "2026-11-28T18:45:51.370Z",
+      "excerpt": "via fresh-ca--2026-11-27--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
       ]
     },
     {
