@@ -1,7 +1,7 @@
 {
  "status": {
   "GC Jobs (federal)": {
-   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31621B",
+   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31619B",
    "raw": 0
   },
   "RemoteOK": {
@@ -9,11 +9,11 @@
    "raw": 0
   },
   "Remotive": {
-   "status": "http 200, 17 jobs",
-   "raw": 17
+   "status": "http 200, 16 jobs",
+   "raw": 16
   },
   "Himalayas": {
-   "status": "p0:20/117104, p1:20/117104, p2:20/117104, p3:20/117104, p4:20/117104",
+   "status": "p0:20/119848, p1:20/119873, p2:20/119848, p3:20/119848, p4:20/119848",
    "raw": 0
   },
   "Jobboom (QC)": {
@@ -37,7 +37,7 @@
    "raw": 0
   },
   "Jobrapido CA": {
-   "status": "http 429",
+   "status": "http 200, 0 SN links",
    "raw": 0
   },
   "Monster.ca": {
@@ -134,11 +134,6 @@
   {
    "source": "Remotive",
    "title": "Full-Stack Developer",
-   "why": "title filter"
-  },
-  {
-   "source": "Remotive",
-   "title": "Senior Back-end Developerusa",
    "why": "title filter"
   }
  ]
