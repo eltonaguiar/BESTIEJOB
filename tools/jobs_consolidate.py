@@ -198,13 +198,14 @@ def render(jobs: list[dict], today: date, days: int, cutoff: date, archive_name:
     ]
     counts = {key: sum(1 for j in jobs if j["family"] == key) for key, _, _ in families}
     out: list[str] = []
-    out.append("# BESTIEJOB")
-    out.append("")
-    # Lives in render() rather than in README.md directly: every merge rewrites
-    # this file, so a hand-edited banner would vanish on the next run.
+    # Large linked heading at the very top: the README is the first thing a
+    # visitor sees on github.com, so the click target to the live board has to
+    # be the first line and the biggest text, not a heading after the fold.
+    # Kept in render() as well as README.md because --rebuild regenerates the
+    # whole file from this template.
     out.append(
-        '<h2 align="center"><a href="https://eltonaguiar.github.io/BESTIEJOB/">'
-        "▶ Open the live job board — eltonaguiar.github.io/BESTIEJOB</a></h2>"
+        '<h1><a href="https://eltonaguiar.github.io/BESTIEJOB/">'
+        "BESTIEJOB &mdash; eltonaguiar.github.io/BESTIEJOB</a></h1>"
     )
     out.append("")
     out.append(
