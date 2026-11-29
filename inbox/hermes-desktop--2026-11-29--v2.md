@@ -1,3 +1,4 @@
+<!-- merged 2026-11-29T094539Z: +1 new, 1 duplicate, version 2 -->
 # LinkedIn guest sweep — ServiceNow / Salesforce Canada — 2026-11-29
 
 Source: linkedin.com jobs-guest search (keywords ServiceNow / Salesforce, location Canada, f_TPR=r1209600, ~10 cards per search).
