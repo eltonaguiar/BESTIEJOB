@@ -40,7 +40,7 @@ USAGE
     python3 scripts/gx10_runner.py --seeds-only  # ignore extra targets file
 
 Cron (gx10, 06:00 UTC daily):
-    0 6 * * * cd /opt/bestiejob && python3 scripts/gx10_runner.py >> gx10.log 2>&1
+    0 6 * * * cd /opt/bestiejob && python3 scripts/gx10_runner.py >> logs/gx10.log 2>&1
 """
 
 from __future__ import annotations
@@ -64,7 +64,8 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 README = REPO_ROOT / "README.md"
 JOBS_JSON = REPO_ROOT / "jobs.json"
 INBOX_DIR = REPO_ROOT / "inbox"
-LOG_FILE = REPO_ROOT / "gx10.log"
+LOG_DIR = REPO_ROOT / "logs"
+LOG_FILE = LOG_DIR / "gx10.log"
 EXTRA_TARGETS = REPO_ROOT / "config" / "gx10_targets.json"
 
 TIMEOUT = 25
@@ -594,6 +595,7 @@ def next_version(day: str) -> int:
 
 
 def write_inbox(rows: list[dict], day: str) -> Path:
+    LOG_DIR.mkdir(parents=True, exist_ok=True)
     INBOX_DIR.mkdir(parents=True, exist_ok=True)
     path = INBOX_DIR / f"gx10--{day}--v{next_version(day)}.md"
     rows = sorted(rows, key=lambda r: (r.get("postedDate") or ""), reverse=True)
