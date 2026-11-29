@@ -3,7 +3,6 @@
 ## LIVE (employer careers.kpmg.ca API lists req; iCIMS apply) — upgrades of LinkedIn/Adzuna rows
 | Date | Title | Company | Location | Notes |
 |---|---|---|---|---|
-| 2026-10-29 | [Senior Consultant, ServiceNow (34437)](https://careers.kpmg.ca/jobs/34437) | KPMG Canada | Kitchener, ON | FT; freshest KPMG SN req |
 | 2026-08-14 | [Senior Technical Consultant, ServiceNow Developer (33533)](https://careers.kpmg.ca/jobs/33533) | KPMG Canada | Toronto, ON | FT, multi-location |
 | 2026-08-14 | [Senior Consultant, Developer, ServiceNow (33532)](https://careers.kpmg.ca/jobs/33532) | KPMG Canada | Toronto, ON | FT |
 | 2026-08-14 | [Consultant, ServiceNow Developer (33530)](https://careers.kpmg.ca/jobs/33530) | KPMG Canada | Toronto, ON | FT |

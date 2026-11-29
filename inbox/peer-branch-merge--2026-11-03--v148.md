@@ -76,22 +76,16 @@ notes: 166 rows recovered from aicert-harvest-2026-11-03 / kilo-deep-scan-2026-1
 | 2026-10-30 | [Senior Salesforce Developer](https://ca.linkedin.com/jobs/view/senior-salesforce-developer-at-docebo-4485634522) | Docebo | Toronto, Ontario, Canada | via aicert-harvest-2026-11-03 |
 | 2026-10-30 | [Senior Salesforce Developer](https://www.workopolis.com/jobsearch/viewjob/OXjQph21lhSlSOWbNhVAyEHEkgj9DHdHDfWT4Jg0w6Nh62qBhkopJKmyayCkKirh) | Docebo | Toronto, ON (Hybrid) | via aicert-harvest-2026-11-03 |
 | 2026-10-30 | [Salesforce Administrator](https://www.workopolis.com/jobsearch/viewjob/eBglDrm5aLq9UVbmwldt4qwtCiAx3oBBiW-byfyGEefUf-lOJJI_IYP40TRG620o) | RideCo | Waterloo, ON (Hybrid) | via aicert-harvest-2026-11-03 |
-| 2026-10-29 | [Senior Consultant, ServiceNow](https://www.adzuna.ca/details/5946243019?utm_medium=api&utm_source=54ce986e) | KPMG | Kitchener, Waterloo region | via aicert-harvest-2026-11-03 |
-| 2026-10-29 | [Principal Solution Architect- ServiceNow](https://jobs.smartrecruiters.com/ServiceNow/744000158575719) | ServiceNow | Toronto, Ontario, ca · Remote | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [Principal Solution Architect- ServiceNow](https://www.adzuna.ca/details/5946065109) | ServiceNow | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [ServiceNow Architect](https://www.adzuna.ca/details/5946061285) | Acestack | Regent Park, City of Toronto | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [Senior ServiceNow Developer](https://www.adzuna.ca/details/5946007734) | Optimal Growth Technologies | Ottawa, Ottawa region | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [ServiceNow ITOM SME](https://www.adzuna.ca/details/5946007051) | LTM | Markham, York region | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [Senior ServiceNow Engineer](https://www.adzuna.ca/details/5946006839) | EQ Bank \ | Canada's Challenger Bank | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [ServiceNow Administrator-CSA/Banking](https://www.adzuna.ca/details/5946006783) | BeachHead Inc. | Toronto, Ontario | via aicert-harvest-2026-11-03 |
-| 2026-10-29 | [ServiceNow CSM/OMT Architect – 12-Month Contract](https://www.adzuna.ca/details/5946004861?utm_medium=api&utm_source=54ce986e) | Alldus | Canada | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [ServiceNow Platform Specialist](https://www.adzuna.ca/details/5946004071) | Alimentiv | Toronto, Ontario | via aicert-harvest-2026-11-03 |
-| 2026-10-29 | [ServiceNow Manager](https://www.adzuna.ca/details/5946001425?utm_medium=api&utm_source=54ce986e) | Ledcor Group | Kelowna, Central Okanagan | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [Service Now Developers](https://www.adzuna.ca/details/5946000796) | Flexstaf IT | Ottawa, Ottawa region | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [ServiceNow Business Analyst](https://www.adzuna.ca/details/5945999545) | Intercast Staffing Ltd. | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [ServiceNow Senior Technical Advisor](https://www.adzuna.ca/details/5945995783) | Bell | Toronto, Ontario | via aicert-harvest-2026-11-03 |
-| 2026-10-29 | [ServiceNow Platform Specialist](https://www.adzuna.ca/details/5945477143?utm_medium=api&utm_source=54ce986e) | Alimentiv | Montréal, Québec | via aicert-harvest-2026-11-03 |
-| 2026-10-29 | [Salesforce Analyst](https://www.adzuna.ca/details/5946061267) | Acestack | Regent Park, City of Toronto | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [Senior Salesforce QM tester](https://www.adzuna.ca/details/5946061319) | Acestack | Regent Park, City of Toronto | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [DevOps Engineer(Salesforce)](https://www.adzuna.ca/details/5946006902) | Scotiabank | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [Senior Salesforce Marketing Developer](https://www.adzuna.ca/details/5946006888) | MSITEK | Toronto, Ontario | via aicert-harvest-2026-11-03 |
@@ -99,19 +93,11 @@ notes: 166 rows recovered from aicert-harvest-2026-11-03 / kilo-deep-scan-2026-1
 | 2026-10-29 | [Senior Salesforce Administrator](https://www.adzuna.ca/details/5946006762) | Relevance | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [Salesforce Solution Engineer (Hybrid or Remote)](https://www.adzuna.ca/details/5946005444) | Traction Rec | Greater Vancouver, British Columbia | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [Senior Full Stack Developer - Salesforce (Contract)](https://www.adzuna.ca/details/5946003062) | Electric Mind | Toronto, Ontario | via aicert-harvest-2026-11-03 |
-| 2026-10-29 | [Salesforce Senior Developer](https://www.adzuna.ca/details/5945998169?utm_medium=api&utm_source=54ce986e) | IKO North America | Mississauga, Peel region | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [Salesforce Application Consultant (contract)](https://www.adzuna.ca/details/5945996386) | Capgemini | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [Salesforce Revenue Cloud Architect](https://www.adzuna.ca/details/5945995188) | CloudKettle | Toronto, Ontario | via aicert-harvest-2026-11-03 |
-| 2026-10-29 | [Senior CRM Developer (Salesforce/Apex)](https://www.jobs.ca/york-university-850722783754/jobs/senior-crm-developer-north-york-on-387f1119ed09) | York University | North York, ON; hybrid | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [Marketing Cloud Specialist](https://www.adzuna.ca/details/5945494725) | Medcan | Toronto, Ontario | via aicert-harvest-2026-11-03 |
-| 2026-10-29 | [Développeur ou développeuse principal(e), Salesforce](https://www.adzuna.ca/details/5945675026?utm_medium=api&utm_source=54ce986e) | Journey Capital | Montréal, Québec | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [Forward Deployed Engineer, AI & Agentforce NeuraFlash Middle just now](https://www.adzuna.ca/details/5946006818?utm_medium=api&utm_source=54ce986e) | Remote Genie | Canada | via aicert-harvest-2026-11-03 |
-| 2026-10-29 | [Salesforce Solution / Functional Architect](https://www.adzuna.ca/details/5945999969?utm_medium=api&utm_source=54ce986e) | LTM | Calgary, Calgary region | via aicert-harvest-2026-11-03 |
-| 2026-10-29 | [Senior Salesforce Architect (CA)](https://www.adzuna.ca/details/5946005970?utm_medium=api&utm_source=54ce986e) | PointClickCare | Mississauga, Peel region | via kilo-deep-scan-2026-11-03b |
-| 2026-10-29 | [Salesforce Commerce Cloud](https://www.adzuna.ca/details/5946001701?utm_medium=api&utm_source=54ce986e) | Apptoza Inc. | Toronto, Ontario | via kilo-deep-scan-2026-11-03b |
-| 2026-10-29 | [Développeur.euse Salesforce sénior](https://www.adzuna.ca/details/5946001494?utm_medium=api&utm_source=54ce986e) | nesto | Montréal, Québec | via kilo-deep-scan-2026-11-03b |
 | 2026-10-29 | [Senior Architect I - Salesforce Commerce Cloud](https://www.adzuna.ca/details/5945999208?utm_medium=api&utm_source=54ce986e) | Groupe Dynamite | Canada | via kilo-deep-scan-2026-11-03b |
-| 2026-10-29 | [Analyste / Administrateur Salesforce](https://www.adzuna.ca/details/5945496851?utm_medium=api&utm_source=54ce986e) | Onepoint | Montréal, Québec | via kilo-deep-scan-2026-11-03b |
 | 2026-10-28 | [Senior Salesforce Consultant](https://www.adzuna.ca/details/5944849872) | Querentia | Berczy Park, City of Toronto | via aicert-harvest-2026-11-03 |
 | 2026-10-28 | [Software Engineer II (Salesforce Loyalty Management Developer)](https://www.adzuna.ca/details/5944215581) | TD Bank | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-27 | [Salesforce, LWC, Omnistudio Developer](https://www.adzuna.ca/details/5943424777?utm_medium=api&utm_source=54ce986e) | J M Group Inc | Toronto, Ontario | via aicert-harvest-2026-11-03 |

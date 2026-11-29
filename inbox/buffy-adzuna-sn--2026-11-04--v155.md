@@ -29,7 +29,6 @@ the note column.
 | 2026-11-02 | [Manager, IT Service Management (ITSM)](https://www.adzuna.ca/details/5950814153) | Workplace Safety and Insurance Board | Mississauga, ON | adzuna — same WSIB req, Peel listing |
 | 2026-11-02 | [Manager, IT Service Management (ITSM)](https://www.adzuna.ca/details/5950814284) | Workplace Safety and Insurance Board | Hamilton, ON | adzuna — same WSIB req, Hamilton listing |
 | 2026-11-02 | [Manager, IT Service Management (ITSM)](https://www.adzuna.ca/details/5950814023) | Workplace Safety and Insurance Board | London, ON | adzuna — same WSIB req, London listing |
-| 2026-10-29 | [ITAM Governance Analyst](https://www.adzuna.ca/details/5946008454) | Insight Global | Toronto, ON | adzuna — repost of the 10-25 ad below |
 | 2026-10-25 | [ITAM Governance Analyst](https://www.adzuna.ca/details/5941206005) | Insight Global | Toronto, ON | adzuna |
 
 ## Checked and left out on purpose
