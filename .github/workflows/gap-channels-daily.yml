@@ -82,7 +82,13 @@ jobs:
       - name: Merge inbox into README (additive)
         # --max-per-table must exceed the live per-family row count: the default
         # 150 silently archives in-window postings into README.BAK_*.
-        run: python3 tools/jobs_merge_inbox.py --bump-inbox --max-per-table 5000
+        # No --bump-inbox: that flag renames and re-stamps every inbox/*.md
+        # (500+ shared files) each run, so a concurrent writer's identical
+        # re-stamp produces an unresolvable content conflict (run #78:
+        # inbox/hermes-desktop--2026-11-23--v2.md). hourly-scan already leaves
+        # inbox as-submitted and pushes cleanly; the merge into README is what
+        # updates the board, not the version stamp.
+        run: python3 tools/jobs_merge_inbox.py --max-per-table 5000
 
       - name: Reject unparseable jobs.json before it can reach main
         run: python3 -c "import json;json.load(open('jobs.json'));print('jobs.json parses')"
@@ -110,4 +116,38 @@ jobs:
           fi
           NEW=$(git diff --cached --numstat README.md | awk '{print $1}')
           git commit -m "chore(jobs): gap-channel sweep +${NEW:-0} rows ($(date -u +%Y-%m-%dT%H:%M:%SZ)) [skip ci]"
-          git push || { git pull --rebase --autostash origin main; git push; }
+          # The concurrency group queues this run behind other main writers, but
+          # actions/checkout still checks out the SHA captured at dispatch time,
+          # so the queued run works against a stale snapshot and its push is
+          # rejected non-fast-forward (run #78 fetched 02572b9a..b993147f).
+          # A single `pull --rebase --autostash` cannot resolve it: jobs.json and
+          # the public/* feeds are regenerated from a different README snapshot by
+          # the writer that landed first. Retry with a deterministic re-derive:
+          # reset the generated files to origin/main, re-run the merge + rebuild
+          # (which re-applies this run's rows from its own inbox submission), and
+          # continue the rebase.
+          for attempt in 1 2 3 4 5; do
+            if git push; then
+              echo "pushed on attempt $attempt"
+              exit 0
+            fi
+            echo "push rejected (attempt $attempt) — rebasing onto origin/main"
+            git fetch -q origin main
+            if git rebase -q origin/main; then
+              sleep 10
+              continue
+            fi
+            git checkout origin/main -- README.md jobs.json public/jobs.json \
+                    public/gotjob/jobs.json public/findjobs/jobs.json \
+                    public/jobs-data.json FRESH_JOBS.md
+            python3 tools/jobs_merge_inbox.py --max-per-table 5000
+            node scripts/sync_readme_to_jobs.mjs
+            python3 tools/build_site.py
+            python3 scripts/sync_readme_counts.py
+            git add README.md inbox jobs.json public/jobs.json public/gotjob/jobs.json \
+                    public/findjobs/jobs.json public/jobs-data.json FRESH_JOBS.md
+            GIT_EDITOR=true git rebase --continue
+            sleep 10
+          done
+          echo "::error::could not push after 5 attempts"
+          exit 1
