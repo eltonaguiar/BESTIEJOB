@@ -48,7 +48,7 @@ jobs:
           set -euo pipefail
           git config user.name "bestiejob-sweep"
           git config user.email "bestiejob-sweep@users.noreply.github.com"
-          git add -A README.md README.BAK_*.md inbox public raw 2>/dev/null || true
+          git add -A README.md archive inbox public raw 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "no new postings today"
             exit 0

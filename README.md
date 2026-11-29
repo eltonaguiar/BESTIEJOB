@@ -1,5 +1,7 @@
 <h1><a href="https://eltonaguiar.github.io/BESTIEJOB/">BESTIEJOB &mdash; eltonaguiar.github.io/BESTIEJOB</a></h1>
 
+**[Live job board](https://eltonaguiar.github.io/BESTIEJOB/)** · [Fresh postings](FRESH_JOBS.md) · [Search protocol](JOB_SEARCH_PROTOCOL.md) · [Agent runbook](AGENT-RUNBOOK.md) · [Docs](docs/) · [Archive index](archive/README.md)
+
 <!-- DAILY-SCAN:START -->
 ## Latest auto-scanned jobs (newest first)
 

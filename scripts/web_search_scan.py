@@ -360,7 +360,7 @@ def url_key(raw: str) -> str:
 
 def known_urls() -> set[str]:
     known: set[str] = set()
-    for path in [README, *sorted(ROOT.glob("README.BAK_*.md"))[:3], ROOT / "APPLIED.md"]:
+    for path in [README, *sorted(ROOT.rglob("README.BAK_*.md"))[:3], ROOT / "APPLIED.md"]:
         try:
             known.update(url_key(u) for u in re.findall(r"https?://[^\s)|]+", path.read_text(errors="replace")))
         except OSError:

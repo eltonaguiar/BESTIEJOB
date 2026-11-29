@@ -90,7 +90,8 @@ def norm(text: str) -> str:
 
 def existing_corpus() -> tuple[set[str], str]:
     blob = ""
-    for name in ["README.md"] + sorted(glob.glob(str(ROOT / "README.BAK_*.md"))):
+    # Archives moved to archive/readme-backups/; the recursive glob covers both.
+    for name in ["README.md"] + sorted(glob.glob(str(ROOT / "**" / "README.BAK_*.md"), recursive=True)):
         try:
             blob += Path(name).read_text(encoding="utf-8", errors="replace")
         except OSError:

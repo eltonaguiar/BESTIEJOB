@@ -6,7 +6,7 @@ Result:
   * one "Current jobs" section with exactly three tables — ServiceNow, Salesforce, Other
   * only postings whose posted date is within --days (default 30) of --today
   * everything else (every older row and every legacy prose section) is moved to
-    README.BAK_<UTC timestamp>.md, which is kept in the repo
+    archive/readme-backups/README.BAK_<UTC timestamp>.md, kept in the repo
 
 The daily scanner's <!-- DAILY-SCAN --> block is preserved verbatim and moved to the
 bottom, because scripts/daily_job_scan.mjs rewrites whatever sits between those markers.
@@ -213,6 +213,14 @@ def render(jobs: list[dict], today: date, days: int, cutoff: date, archive_name:
         "(https://eltonaguiar.github.io/BESTIEJOB/)**"
     )
     out.append("")
+    # Standing links: the file list is long, so the entry points sit above
+    # the tables instead of after 2,000 job rows.
+    out.append(
+        "[Fresh postings](FRESH_JOBS.md) · [Search protocol](JOB_SEARCH_PROTOCOL.md) · "
+        "[Agent runbook](AGENT-RUNBOOK.md) · [Docs](docs/) · "
+        "[Archive index](archive/README.md) · [jobs.json](jobs.json)"
+    )
+    out.append("")
     out.append(
         "Toronto-first ServiceNow / Salesforce / IT-platform job list. "
         "**Three tables, newest first, nothing older than "
@@ -377,7 +385,8 @@ def main() -> int:
     current = sorted(kept, key=lambda r: r["posted"], reverse=True)
 
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H%M%SZ")
-    archive_name = f"README.BAK_{stamp}.md"
+    # Archives live in archive/readme-backups/ so the repo root stays navigable.
+    archive_name = f"archive/readme-backups/README.BAK_{stamp}.md"
 
     counts = {k: sum(1 for r in current if r["family"] == k) for k in ("servicenow", "salesforce", "other")}
     print(f"parsed rows      : {len(rows)}")
@@ -394,6 +403,7 @@ def main() -> int:
                 print(f"  [{key}] {r['posted']} {r['title'][:60]} — {r['company'][:30]}")
         return 0
 
+    (ROOT / archive_name).parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(README, ROOT / archive_name)
     new_readme = render(current, today, args.days, cutoff, archive_name)
 

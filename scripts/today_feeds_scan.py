@@ -194,7 +194,7 @@ def norm(u: str) -> str:
 
 def known_urls() -> set[str]:
     known: set[str] = set()
-    for p in [ROOT / "README.md", *sorted(ROOT.glob("README.BAK_*.md"))[:2], ROOT / "APPLIED.md"]:
+    for p in [ROOT / "README.md", *sorted(ROOT.rglob("README.BAK_*.md"))[:2], ROOT / "APPLIED.md"]:
         try:
             known.update(norm(u) for u in re.findall(r"https?://[^\s)|]+", p.read_text(errors="replace")))
         except OSError:

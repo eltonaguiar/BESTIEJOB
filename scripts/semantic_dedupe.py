@@ -236,7 +236,9 @@ def main() -> int:
         return 0
 
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H%M%SZ")
-    archive = ROOT / f"README.DEDUPE_{stamp}.md"
+    # Archive under archive/readme-backups/ so the repo root stays navigable.
+    archive = ROOT / "archive" / "readme-backups" / f"README.DEDUPE_{stamp}.md"
+    archive.parent.mkdir(parents=True, exist_ok=True)
     archive.write_text("# Removed by semantic_dedupe " + stamp + "\n\n"
                        + "\n".join(rows[i]["line"] for i in sorted(drop)) + "\n", encoding="utf-8")
     keep_lines = [ln for ln in text.splitlines() if not any(ln == rows[i]["line"] for i in drop)]

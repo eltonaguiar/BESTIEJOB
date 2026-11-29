@@ -31,7 +31,7 @@ Merging (additive by default):
     otherwise be dropped silently by the insert or the --rebuild re-render)
   * dedupes on normalised URL against the README and the other inbox files
   * rewrites README with the same three-table layout the consolidator produces
-  * moves rows older than --days into README.BAK_<UTC timestamp>.md
+  * moves rows older than --days into archive/readme-backups/README.BAK_<UTC timestamp>.md
 """
 
 from __future__ import annotations
@@ -480,7 +480,8 @@ def main() -> int:
         return 0
 
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H%M%SZ")
-    archive_name = f"README.BAK_{stamp}.md"
+    # Archives live in archive/readme-backups/ so the repo root stays navigable.
+    archive_name = f"archive/readme-backups/README.BAK_{stamp}.md"
     archive = [f"# Archived on {today.isoformat()}", "", f"Rows older than {cutoff.isoformat()}:"]
     archive.append("")
     archive.append("| Posted | Role | Company | Location | URL |")
@@ -489,6 +490,7 @@ def main() -> int:
         archive.append(
             f"| {row['posted']} | {row['title']} | {row['company']} | {row['location']} | {row['url']} |"
         )
+    (ROOT / archive_name).parent.mkdir(parents=True, exist_ok=True)
     (ROOT / archive_name).write_text("\n".join(archive) + "\n", encoding="utf-8")
 
     doc = render(current, today, args.days, cutoff, archive_name)

@@ -161,7 +161,9 @@ def main() -> int:
 
     dropped = [rows[i] for i in drop]
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    archive = root / f"README.MIRRORS_{stamp}.md"
+    # Archive under archive/readme-backups/ so the repo root stays navigable.
+    archive = root / "archive" / "readme-backups" / f"README.MIRRORS_{stamp}.md"
+    archive.parent.mkdir(parents=True, exist_ok=True)
     archive.write_text(
         "# Rows removed by collapse_mirrors.py\n"
         "# rule: same employer, seniority, title and city — one requisition, one row\n\n"
