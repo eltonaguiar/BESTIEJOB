@@ -1,3 +1,4 @@
+<!-- merged 2026-11-29T214556Z: +1 new, 0 duplicate, version 2 -->
 # BESTIEJOB inbox — hermes cron harvest 2026-11-29
 
 Source: LinkedIn guest search (ServiceNow / Salesforce, Canada, past 14 days).
