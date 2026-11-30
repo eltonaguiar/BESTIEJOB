@@ -17,7 +17,7 @@
     "dateFilter": "month",
     "scrapedAt": "2026-11-30T12:08:47.435Z",
     "generatedAt": "2026-11-30T12:08:47.435Z",
-    "total": 4724,
+    "total": 4727,
     "newThisScan": 427,
     "retainedFromPrevious": 4303,
     "sources": {
@@ -33,7 +33,8 @@
     "primaryCounts": {
       "servicenow": 1032,
       "salesforce": 3542
-    }
+    },
+    "undated": 0
   },
   "jobs": [
     {
@@ -45,10 +46,28 @@
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Japan---Tokyo---Remote/Salesforce-Architect--Technical-Architect-_JR336722",
       "employmentType": "unknown",
       "salary": null,
-      "postedDate": "2026-11-30T12:08:47.435Z",
+      "postedDate": "2026-11-30T12:00:00.000Z",
       "scrapedAt": "2026-11-30T12:08:47.435Z",
       "excerpt": "JR336722",
       "workArrangement": "remote",
+      "tags": [
+        "salesforce"
+      ],
+      "dateSource": "posting:ats-json"
+    },
+    {
+      "id": "readme:adzuna.ca/details/5983281515",
+      "source": "readme",
+      "company": "NTT DATA",
+      "title": "SFDC Developer",
+      "location": "Canada",
+      "url": "https://www.adzuna.ca/details/5983281515",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-11-30T12:00:00.000Z",
+      "scrapedAt": "2026-11-30T12:54:16.646Z",
+      "excerpt": "via fresh-ca--2026-11-30--v1.md",
+      "workArrangement": "unknown",
       "tags": [
         "salesforce"
       ]
@@ -3973,6 +3992,23 @@
       ]
     },
     {
+      "id": "readme:ca.linkedin.com/jobs/view/servicenow-developer-irm-security-operations-deloitte-global-technology-at-deloitte-4495554308",
+      "source": "readme",
+      "company": "Deloitte",
+      "title": "ServiceNow Developer, IRM &amp; Security Operations, Deloitte Global Technology",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-developer-irm-security-operations-deloitte-global-technology-at-deloitte-4495554308",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-11-26T12:00:00.000Z",
+      "scrapedAt": "2026-11-30T12:54:16.646Z",
+      "excerpt": "via fresh-ca--2026-11-27--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
       "id": "adzuna:adzuna.ca/details/5979764507",
       "source": "adzuna",
       "company": "IT Accel, Inc",
@@ -6988,6 +7024,23 @@
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173",
+      "source": "readme",
+      "company": "ServiceNow",
+      "title": "Solution Sales Executive - Moveworks",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173?position=10&pageNum=0&refId=Fl37mjQ5r2RDKEw%2BdHEBHA%3D%3D&trackingId=4Q8hxDm4qtzLAq1jt8%2BjNA%3D%3D",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-11-23T12:00:00.000Z",
+      "scrapedAt": "2026-11-30T12:54:16.646Z",
+      "excerpt": "via hermes-desktop--2026-11-23--v11.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
       ]
     },
     {
