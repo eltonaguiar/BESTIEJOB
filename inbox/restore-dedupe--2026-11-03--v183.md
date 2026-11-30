@@ -28,13 +28,7 @@ that share a company, city and title stem (e.g. Developer vs Senior Developer).
 | 2026-10-31 | [Senior ServiceNow Architect](https://www.adzuna.ca/details/5948277202) | Optovia | Ottawa, Ottawa region | restored after over-merge |
 | 2026-10-31 | [Principal Solution Architect- ServiceNow](https://www.adzuna.ca/details/5947778885) | ServiceNow, Inc. | Toronto, Ontario | restored after over-merge |
 | 2026-10-31 | [IT Operations & CMDB Analyst](https://www.adzuna.ca/details/5948258787) | Purolator | Mississauga | restored after over-merge |
-| 2026-10-30 | [ServiceNow Technical Consultant - Cognizant](https://www.adzuna.ca/details/5938973159?utm_medium=api&utm_source=54ce986e) | Toronto, Ontario | Unknown / peer claim not verified | restored after over-merge |
-| 2026-10-30 | [ServiceNow OMT Architect](https://www.adzuna.ca/details/5947169729?utm_medium=api&utm_source=54ce986e) | Alldus | Canada | restored after over-merge |
-| 2026-10-30 | [ServiceNow Developer - eTelligent Group](https://job-boards.greenhouse.io/etelligentgroup/jobs/6175605004) | Remote (US, DC) | Unknown / peer claim not verified | restored after over-merge |
-| 2026-10-30 | [ServiceNow CSM/OMT Architect – 12-Month Contract](https://ca.linkedin.com/jobs/view/servicenow-csm-omt-architect-%E2%80%93-12-month-contract-at-alldus-4481452768) | Alldus | Canada | restored after over-merge |
 | 2026-10-30 | [ServiceNow AIOps Architect.](https://www.adzuna.ca/details/5947169710) | BULL-IT SOLUTIONS LTD | Toronto, Ontario | restored after over-merge |
-| 2026-10-30 | [Senior Consultant, ServiceNow](https://ca.linkedin.com/jobs/view/senior-consultant-servicenow-at-kpmg-canada-4485296202) | KPMG Canada | Kitchener, Ontario, Canada | restored after over-merge |
-| 2026-10-30 | [Conseiller technique principal ServiceNow](https://www.adzuna.ca/details/5947177797?utm_medium=api&utm_source=54ce986e) | Bell | Toronto, Ontario | restored after over-merge |
 | 2026-10-29 | [ServiceNow Developer](https://ca.linkedin.com/jobs/view/servicenow-developer-at-lightspeed-commerce-4466228425) | Lightspeed Commerce | Ottawa, Ontario, Canada | restored after over-merge |
 | 2026-10-29 | [Principal Solution Architect- ServiceNow](https://www.adzuna.ca/details/5946065109) | ServiceNow | Toronto, Ontario | restored after over-merge |
 | 2026-10-29 | [ITAM Governance Analyst](https://www.adzuna.ca/details/5946008454?utm_medium=api&utm_source=54ce986e) | Insight Global | Toronto, Ontario | restored after over-merge |
@@ -74,17 +68,7 @@ that share a company, city and title stem (e.g. Developer vs Senior Developer).
 | 2026-10-31 | [Salesforce Developer](https://www.adzuna.ca/details/5947778702?utm_medium=api&utm_source=54ce986e) | Panasonic North America | Mississauga, Peel region | restored after over-merge |
 | 2026-10-31 | [Principal Solutions Consultant – Salesforce & Digital Transformation](https://www.adzuna.ca/details/5948276722?utm_medium=api&utm_source=54ce986e) | Chapman Tate Associates | Canada | restored after over-merge |
 | 2026-10-31 | [DevOps Engineer(Salesforce)](https://ca.linkedin.com/jobs/view/devops-engineer-salesforce-at-scotiabank-4476839954) | Scotiabank | Toronto, Ontario, Canada | restored after over-merge |
-| 2026-10-30 | [Senior Salesforce Technical Lead](https://ca.linkedin.com/jobs/view/senior-salesforce-technical-lead-at-arkhya-tech-inc-4485357239) | Arkhya Tech Inc. | Canada | restored after over-merge |
 | 2026-10-30 | [Senior Salesforce Developer](https://www.workopolis.com/jobsearch/viewjob/OXjQph21lhSlSOWbNhVAyEHEkgj9DHdHDfWT4Jg0w6Nh62qBhkopJKmyayCkKirh) | Docebo | Toronto, ON (Hybrid) | restored after over-merge |
-| 2026-10-30 | [Senior Full Stack Developer - Salesforce (Contract)](https://ca.linkedin.com/jobs/view/senior-full-stack-developer-salesforce-contract-at-electric-mind-4459609783) | Electric Mind | Toronto, Ontario, Canada | restored after over-merge |
-| 2026-10-30 | [Salesforce Technical Lead Developer](https://ca.linkedin.com/jobs/view/salesforce-technical-lead-developer-at-arkhya-tech-inc-4485348889) | Arkhya Tech Inc. | Canada | restored after over-merge |
-| 2026-10-30 | [Salesforce Technical Architect](https://www.adzuna.ca/details/5946719401?utm_medium=api&utm_source=54ce986e) | Jobgether | Canada | restored after over-merge |
-| 2026-10-30 | [Salesforce Tech Lead (Canada-Remote)](https://www.adzuna.ca/details/5947169370?utm_medium=api&utm_source=54ce986e) | CloudLabs Inc | Canada | restored after over-merge |
-| 2026-10-30 | [Salesforce Platform Support](https://ca.linkedin.com/jobs/view/salesforce-platform-support-at-pacer-group-4484899679) | Pacer Group | Toronto, Ontario, Canada | restored after over-merge |
-| 2026-10-30 | [Salesforce Omnistudio Developer](https://www.adzuna.ca/details/5947169671) | Galent | Toronto, Ontario | restored after over-merge |
-| 2026-10-30 | [Salesforce Developer - ICF](https://remotive.com/remote/jobs/software-development/salesforce-developer-6391386) | Remote (US) | Unknown / peer claim not verified | restored after over-merge |
-| 2026-10-30 | [Salesforce Developer - Digital Customer: Future Opportunities](https://www.jobs.ca/deloitte/jobs/salesforce-developer-digital-customer-future-opportunities-toronto-on-3fbdd58702c2) | Deloitte Canada | Toronto, ON | restored after over-merge |
-| 2026-10-30 | [Principle Salesforce Developer](https://ca.linkedin.com/jobs/view/principle-salesforce-developer-at-moneris-4466619394) | Moneris | Toronto, Ontario, Canada | restored after over-merge |
 | 2026-10-30 | [Customer Success Manager - Core Clouds](https://ca.linkedin.com/jobs/view/customer-success-manager-core-clouds-at-salesforce-4485354997) | Salesforce | Toronto, Ontario, Canada | restored after over-merge |
 | 2026-10-29 | [Senior Salesforce Developer](https://www.adzuna.ca/details/5946001608) | Tamanna Technology | Toronto, Ontario | restored after over-merge |
 | 2026-10-29 | [Salesforce Technical Lead](https://www.adzuna.ca/details/5946002102) | Tamanna Technology | Toronto, Ontario | restored after over-merge |

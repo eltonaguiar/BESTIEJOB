@@ -57,25 +57,12 @@ notes: 166 rows recovered from aicert-harvest-2026-11-03 / kilo-deep-scan-2026-1
 | 2026-10-30 | [ServiceNow AIOps Architect.](https://www.adzuna.ca/details/5947169710) | BULL-IT SOLUTIONS LTD | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-30 | [ServiceNow GRC Developer/Administrator - Whopper Technologies](https://www.adzuna.ca/details/5920534933) | Toronto, Ontario | Unknown / peer claim not verified | via aicert-harvest-2026-11-03 |
 | 2026-10-30 | [ServiceNow Developer - Veracity Software Inc](https://www.adzuna.ca/details/5920477059) | Toronto, Ontario | Unknown / peer claim not verified | via aicert-harvest-2026-11-03 |
-| 2026-10-30 | [Senior Consultant, ServiceNow Platform - Deloitte Technology Canada (DTC), Platform Team - Deloitte](https://www.adzuna.ca/details/5921370764) | Toronto, Ontario | Unknown / peer claim not verified | via aicert-harvest-2026-11-03 |
-| 2026-10-30 | [Senior Consultant, ServiceNow - KPMG](https://www.adzuna.ca/details/5919833125) | Toronto, Ontario | Unknown / peer claim not verified | via aicert-harvest-2026-11-03 |
 | 2026-10-30 | [Spécialiste Sénior ITSM](https://www.adzuna.ca/details/5947169442) | Squad Technologies | Québec, Canada | via aicert-harvest-2026-11-03 |
 | 2026-10-30 | [Salesforce Functional Designer](https://www.adzuna.ca/details/5947170188) | Tamanna Technology | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-30 | [Salesforce Tech Lead (Canada-Remote)](https://www.adzuna.ca/details/5947169370) | CloudLabs Inc | Canada | via aicert-harvest-2026-11-03 |
-| 2026-10-30 | [Senior Production Support Engineer/Salesforce Admin - Remote Canada Position - NTT America, Inc.](https://www.adzuna.ca/details/5933062962) | Toronto, Ontario | Unknown / peer claim not verified | via aicert-harvest-2026-11-03 |
-| 2026-10-30 | [Salesforce Platform Support](https://ca.linkedin.com/jobs/view/4484899679) | Pacer Group | Toronto, ON | via aicert-harvest-2026-11-03 |
-| 2026-10-30 | [Salesforce Platform Developer - Bright Vision Technologies](https://www.adzuna.com/details/5946084558) | Sugar Land, Fort Bend County | Unknown / peer claim not verified | via aicert-harvest-2026-11-03 |
-| 2026-10-30 | [Salesforce Developer - Akaasa Technologies](https://www.adzuna.com/details/5943903388) | Upper East Side, Manhattan | Unknown / peer claim not verified | via aicert-harvest-2026-11-03 |
-| 2026-10-30 | [Salesforce Developer (Service Cloud Voice)](https://www.cofomo.com/en/jobs/86543) | COFOMO | Montreal, QC; hybrid | via aicert-harvest-2026-11-03 |
-| 2026-10-30 | [Salesforce Administrator - FranklinCovey](https://www.adzuna.com/details/5947007704) | US | Unknown / peer claim not verified | via aicert-harvest-2026-11-03 |
-| 2026-10-30 | [Salesforce Admin - Jobot](https://www.adzuna.com/details/5946652941) | Clearwater, Pinellas County | Unknown / peer claim not verified | via aicert-harvest-2026-11-03 |
 | 2026-10-30 | [Salesforce Administrator](https://www.adzuna.ca/details/5947005036) | Hire DigITalent | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-30 | [Salesforce Solution Engineer (Hybrid or Remote)](https://www.adzuna.ca/details/5946997748) | Traction Rec | Canada | via aicert-harvest-2026-11-03 |
-| 2026-10-30 | [Salesforce Technical Architect](https://www.adzuna.ca/details/5946719401?utm_medium=api&utm_source=54ce986e) | Jobgether | Canada | via aicert-harvest-2026-11-03 |
-| 2026-10-30 | [Salesforce Platform Developer](https://ca.linkedin.com/jobs/view/salesforce-platform-developer-at-altus-group-4483476940) | Altus Group | Toronto, Ontario, Canada | via aicert-harvest-2026-11-03 |
-| 2026-10-30 | [Senior Salesforce Developer](https://ca.linkedin.com/jobs/view/senior-salesforce-developer-at-docebo-4485634522) | Docebo | Toronto, Ontario, Canada | via aicert-harvest-2026-11-03 |
 | 2026-10-30 | [Senior Salesforce Developer](https://www.workopolis.com/jobsearch/viewjob/OXjQph21lhSlSOWbNhVAyEHEkgj9DHdHDfWT4Jg0w6Nh62qBhkopJKmyayCkKirh) | Docebo | Toronto, ON (Hybrid) | via aicert-harvest-2026-11-03 |
-| 2026-10-30 | [Salesforce Administrator](https://www.workopolis.com/jobsearch/viewjob/eBglDrm5aLq9UVbmwldt4qwtCiAx3oBBiW-byfyGEefUf-lOJJI_IYP40TRG620o) | RideCo | Waterloo, ON (Hybrid) | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [Principal Solution Architect- ServiceNow](https://www.adzuna.ca/details/5946065109) | ServiceNow | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [ServiceNow Architect](https://www.adzuna.ca/details/5946061285) | Acestack | Regent Park, City of Toronto | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [Senior ServiceNow Developer](https://www.adzuna.ca/details/5946007734) | Optimal Growth Technologies | Ottawa, Ottawa region | via aicert-harvest-2026-11-03 |
