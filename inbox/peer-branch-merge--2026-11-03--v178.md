@@ -26,17 +26,13 @@ notes: 166 rows recovered from aicert-harvest-2026-11-03 / kilo-deep-scan-2026-1
 | 2026-11-01 | [Salesforce Administrator \/ Natural Health \/ Hybrid in Toronto \/ $60-75k Benefits](https://www.adzuna.ca/details/5948993217) | White Bay | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-11-01 | [Salesforce Business Analyst](https://www.adzuna.ca/details/5948973102) | Altus Group | Canada | via aicert-harvest-2026-11-03 |
 | 2026-11-01 | [Salesforce Revenue Cloud Architect](https://www.adzuna.ca/details/5949286084?utm_medium=api&utm_source=54ce986e) | CloudKettle Inc | Toronto, Ontario | via aicert-harvest-2026-11-03 |
-| 2026-10-31 | [Consultant -Senior Consultant Service Now](https://www.adzuna.ca/details/5948368434?utm_medium=api&utm_source=54ce986e) | KPMG | Montréal, Québec | via aicert-harvest-2026-11-03 |
 | 2026-10-31 | [Business Analyst - ServiceNow](https://www.adzuna.ca/details/5948025863) | Artech LLC | Ottawa, Ottawa region | via aicert-harvest-2026-11-03 |
 | 2026-10-31 | [ServiceNow Consultant - REMOTE](https://www.adzuna.ca/details/5948024837) | NTT DATA | Ottawa, Ottawa region | via aicert-harvest-2026-11-03 |
 | 2026-10-31 | [ServiceNow Developer- 26-16925](https://www.adzuna.ca/details/5948016541) | US Tech Solutions, Inc. | Ottawa, Ottawa region | via aicert-harvest-2026-11-03 |
 | 2026-10-31 | [Business Analyst - ServiceNOW](https://www.adzuna.ca/details/5947998754) | IBM CA | Ottawa, Ottawa region | via aicert-harvest-2026-11-03 |
 | 2026-10-31 | [ServiceNow Technical Lead - 26-18755](https://www.adzuna.ca/details/5947991041) | US Tech Solutions, Inc. | Ottawa, Ottawa region | via aicert-harvest-2026-11-03 |
 | 2026-10-31 | [Principal Solution Architect- ServiceNow](https://www.adzuna.ca/details/5947778885) | ServiceNow, Inc. | Toronto, Ontario | via aicert-harvest-2026-11-03 |
-| 2026-10-31 | [Salesforce Technical Architect](https://www.adzuna.ca/details/5948276995?utm_medium=api&utm_source=54ce986e) | Jobgether | Canada | via aicert-harvest-2026-11-03 |
-| 2026-10-31 | [Principal Solutions Consultant – Salesforce & Digital Transformation](https://www.adzuna.ca/details/5948276722?utm_medium=api&utm_source=54ce986e) | Chapman Tate Associates | Canada | via aicert-harvest-2026-11-03 |
 | 2026-10-31 | [Software Engineer Salesforce Marketing Cloud](https://www.adzuna.ca/details/5948027140) | Hour Consulting Corporation | Toronto, Ontario | via aicert-harvest-2026-11-03 |
-| 2026-10-31 | [Technical PM Salesforce Life Sciences](https://www.adzuna.ca/details/5948026660) | GTT, LLC | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-31 | [Salesforce Developer](https://www.adzuna.ca/details/5948024454) | Epsilon Solutions LTD | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-31 | [Salesforce Developer](https://www.adzuna.ca/details/5948023880?utm_medium=api&utm_source=54ce986e) | Macpower Digital Assets Edge Private Limited | Calgary, Calgary region | via aicert-harvest-2026-11-03 |
 | 2026-10-31 | [Salesforce Functional Lead](https://www.adzuna.ca/details/5948023559) | Epsilon Solutions LTD | Toronto, Ontario | via aicert-harvest-2026-11-03 |
@@ -44,14 +40,8 @@ notes: 166 rows recovered from aicert-harvest-2026-11-03 / kilo-deep-scan-2026-1
 | 2026-10-31 | [Salesforce Functional Analyst](https://www.adzuna.ca/details/5948011834) | Epsilon Solutions LTD | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-31 | [Senior Quality Assurance Engineer - Salesforce Marketing Cloud & Azure Data Platforms](https://www.adzuna.ca/details/5948009443) | Hour Consulting Corporation | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-31 | [Salesforce Developer](https://www.adzuna.ca/details/5947991002) | Epsilon Solutions LTD | Toronto, Ontario | via aicert-harvest-2026-11-03 |
-| 2026-10-31 | [Senior Salesforce Developer](https://www.adzuna.ca/details/5947973988) | Epsilon Solutions LTD | Toronto, Ontario | via aicert-harvest-2026-11-03 |
-| 2026-10-31 | [Functional QA Tester Salesforce](https://www.adzuna.ca/details/5947967982) | Epsilon Solutions LTD | Toronto, Ontario | via aicert-harvest-2026-11-03 |
-| 2026-10-31 | [Salesforce Platform Developer](https://altusgroup.wd3.myworkdayjobs.com/en-US/AltusGroup/job/Toronto-Ontario/Salesforce-Platform-Developer_R0014087) | Altus Group | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-31 | [Salesforce Developer](https://www.adzuna.ca/details/5947778702?utm_medium=api&utm_source=54ce986e) | Panasonic North America | Mississauga, Peel region | via aicert-harvest-2026-11-03 |
-| 2026-10-31 | [Stage coopératif - Hiver 2027 Analyste ServiceNow (4 months)](https://ca.linkedin.com/jobs/view/stage-coop%C3%A9ratif-hiver-2027-analyste-servicenow-4-months-at-cgi-4469236664) | CGI | Drummondville, Quebec, Canada | via aicert-harvest-2026-11-03 |
 | 2026-10-31 | [Senior Salesforce Developer](https://jobs.ashbyhq.com/docebo/0bbdde71-476f-4f46-bfdc-d4536cdcf7ad) | Docebo | Toronto, ON (55 York St, M5J 1R7) | via aicert-harvest-2026-11-03 |
-| 2026-10-31 | [Salesforce Platform Developer](https://builtin.com/job/salesforce-platform-developer/11985908) | Altus Group | Toronto, ON | via aicert-harvest-2026-11-03 |
-| 2026-10-31 | [Salesforce Developer](https://www.adzuna.ca/details/5948021504?utm_medium=api&utm_source=54ce986e) | Epsilon Solutions LTD | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-31 | [Production Support Engineer with Salesforce](https://www.adzuna.ca/details/5948025245) | ApTask | Toronto, Ontario | via critical-jobs-deploy-2026-11-02 |
 | 2026-10-30 | [Conseiller technique principal ServiceNow](https://www.adzuna.ca/details/5947177797) | Bell | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-30 | [ServiceNow AIOps Architect.](https://www.adzuna.ca/details/5947169710) | BULL-IT SOLUTIONS LTD | Toronto, Ontario | via aicert-harvest-2026-11-03 |

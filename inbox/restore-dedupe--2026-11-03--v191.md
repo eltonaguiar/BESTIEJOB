@@ -24,7 +24,6 @@ that share a company, city and title stem (e.g. Developer vs Senior Developer).
 | 2026-11-01 | [Lead Specialist, ServiceNow GRC Solution Architect, Deloitte Global Technology](https://www.adzuna.ca/details/5949971682) | Deloitte | Toronto, Ontario | restored after over-merge |
 | 2026-11-01 | [Lead Specialist, ServiceNow CMDB Solution Architect, Deloitte Global Technology](https://www.adzuna.ca/details/5949971672) | Deloitte | Toronto, Ontario | restored after over-merge |
 | 2026-11-01 | [Développeur(se) ServiceNow Senior – ITSM](https://www.adzuna.ca/details/5949011727?utm_medium=api&utm_source=54ce986e) | CGI | Sherbrooke, Québec | restored after over-merge |
-| 2026-10-31 | [Stage coopératif - Hiver 2027 Analyste ServiceNow (4 months)](https://ca.linkedin.com/jobs/view/stage-coop%C3%A9ratif-hiver-2027-analyste-servicenow-4-months-at-cgi-4469236664) | CGI | Drummondville, Quebec, Canada | restored after over-merge |
 | 2026-10-31 | [Senior ServiceNow Architect](https://www.adzuna.ca/details/5948277202) | Optovia | Ottawa, Ottawa region | restored after over-merge |
 | 2026-10-31 | [Principal Solution Architect- ServiceNow](https://www.adzuna.ca/details/5947778885) | ServiceNow, Inc. | Toronto, Ontario | restored after over-merge |
 | 2026-10-31 | [IT Operations & CMDB Analyst](https://www.adzuna.ca/details/5948258787) | Purolator | Mississauga | restored after over-merge |
@@ -55,19 +54,10 @@ that share a company, city and title stem (e.g. Developer vs Senior Developer).
 | 2026-11-01 | [Salesforce Platform Developer](https://www.adzuna.ca/details/5949004280) | Altus Group | Toronto, Ontario | restored after over-merge |
 | 2026-11-01 | [Salesforce Administrator](https://www.adzuna.ca/details/5948986828?utm_medium=api&utm_source=54ce986e) | RideCo | Waterloo, Ontario | restored after over-merge |
 | 2026-10-31 | [Senior Salesforce Developer](https://jobs.ashbyhq.com/docebo/0bbdde71-476f-4f46-bfdc-d4536cdcf7ad) | Docebo | Toronto, ON (55 York St, M5J 1R7) | restored after over-merge |
-| 2026-10-31 | [Senior Salesforce Developer](https://www.adzuna.ca/details/5947973988) | Epsilon Solutions LTD | Toronto, Ontario | restored after over-merge |
-| 2026-10-31 | [Salesforce Technical Architect](https://www.adzuna.ca/details/5948276995?utm_medium=api&utm_source=54ce986e) | Jobgether | Canada | restored after over-merge |
-| 2026-10-31 | [Salesforce Technical Architect](https://www.adzuna.ca/details/5948276350) | Orion Global Solutions | Toronto, Ontario | restored after over-merge |
-| 2026-10-31 | [Salesforce Platform Developer](https://builtin.com/job/salesforce-platform-developer/11985908) | Altus Group | Toronto, ON | restored after over-merge |
-| 2026-10-31 | [Salesforce Platform Developer](https://altusgroup.wd3.myworkdayjobs.com/en-US/AltusGroup/job/Toronto-Ontario/Salesforce-Platform-Developer_R0014087) | Altus Group | Toronto, Ontario | restored after over-merge |
-| 2026-10-31 | [Salesforce Devops Lead](https://ca.linkedin.com/jobs/view/salesforce-devops-lead-at-atb-financial-4485306213) | ATB Financial | Edmonton, Alberta, Canada | restored after over-merge |
-| 2026-10-31 | [Salesforce Developer](https://www.adzuna.ca/details/5948021504?utm_medium=api&utm_source=54ce986e) | Epsilon Solutions LTD | Toronto, Ontario | restored after over-merge |
 | 2026-10-31 | [Salesforce Developer](https://www.adzuna.ca/details/5948024454) | Epsilon Solutions LTD | Toronto, Ontario | restored after over-merge |
 | 2026-10-31 | [Salesforce Developer](https://www.adzuna.ca/details/5948023880?utm_medium=api&utm_source=54ce986e) | Macpower Digital Assets Edge Private Limited | Calgary, Calgary region | restored after over-merge |
 | 2026-10-31 | [Salesforce Developer](https://www.adzuna.ca/details/5947991002) | Epsilon Solutions LTD | Toronto, Ontario | restored after over-merge |
 | 2026-10-31 | [Salesforce Developer](https://www.adzuna.ca/details/5947778702?utm_medium=api&utm_source=54ce986e) | Panasonic North America | Mississauga, Peel region | restored after over-merge |
-| 2026-10-31 | [Principal Solutions Consultant – Salesforce & Digital Transformation](https://www.adzuna.ca/details/5948276722?utm_medium=api&utm_source=54ce986e) | Chapman Tate Associates | Canada | restored after over-merge |
-| 2026-10-31 | [DevOps Engineer(Salesforce)](https://ca.linkedin.com/jobs/view/devops-engineer-salesforce-at-scotiabank-4476839954) | Scotiabank | Toronto, Ontario, Canada | restored after over-merge |
 | 2026-10-30 | [Senior Salesforce Developer](https://www.workopolis.com/jobsearch/viewjob/OXjQph21lhSlSOWbNhVAyEHEkgj9DHdHDfWT4Jg0w6Nh62qBhkopJKmyayCkKirh) | Docebo | Toronto, ON (Hybrid) | restored after over-merge |
 | 2026-10-30 | [Customer Success Manager - Core Clouds](https://ca.linkedin.com/jobs/view/customer-success-manager-core-clouds-at-salesforce-4485354997) | Salesforce | Toronto, Ontario, Canada | restored after over-merge |
 | 2026-10-29 | [Senior Salesforce Developer](https://www.adzuna.ca/details/5946001608) | Tamanna Technology | Toronto, Ontario | restored after over-merge |
