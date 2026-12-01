@@ -17,7 +17,7 @@
     "dateFilter": "month",
     "scrapedAt": "2026-12-01T21:08:41.156Z",
     "generatedAt": "2026-12-01T21:08:41.156Z",
-    "total": 4652,
+    "total": 4656,
     "newThisScan": 546,
     "retainedFromPrevious": 4106,
     "sources": {
@@ -32,43 +32,10 @@
     "primaryCounts": {
       "servicenow": 1060,
       "salesforce": 3435
-    }
+    },
+    "undated": 0
   },
   "jobs": [
-    {
-      "id": "workday:td.wd3.myworkdayjobs.com/en-us/td_bank_careers/job/toronto-ontario/software-engineer-ii---salesforce-data-360_r_1524307",
-      "source": "workday",
-      "company": "TD Bank",
-      "title": "Software Engineer II - Salesforce Data 360",
-      "location": "Toronto, Ontario",
-      "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-II---Salesforce-Data-360_R_1524307",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T21:08:41.156Z",
-      "scrapedAt": "2026-12-01T21:08:41.156Z",
-      "excerpt": "R_1524307 · Engineering",
-      "workArrangement": "unknown",
-      "tags": [
-        "salesforce"
-      ]
-    },
-    {
-      "id": "workday:moneris.wd3.myworkdayjobs.com/en-us/moneris/job/toronto/analyst--configuration-management_jr106136-1",
-      "source": "workday",
-      "company": "Moneris",
-      "title": "Analyst, Configuration Management",
-      "location": "Toronto",
-      "url": "https://moneris.wd3.myworkdayjobs.com/en-US/Moneris/job/Toronto/Analyst--Configuration-Management_JR106136-1",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T21:08:41.156Z",
-      "scrapedAt": "2026-12-01T21:08:41.156Z",
-      "excerpt": "JR106136",
-      "workArrangement": "unknown",
-      "tags": [
-        "itam"
-      ]
-    },
     {
       "id": "greenhouse:job-boards.greenhouse.io/neuraflash/jobs/6249854004",
       "source": "greenhouse",
@@ -102,6 +69,42 @@
       "tags": [
         "servicenow"
       ]
+    },
+    {
+      "id": "workday:td.wd3.myworkdayjobs.com/en-us/td_bank_careers/job/toronto-ontario/software-engineer-ii---salesforce-data-360_r_1524307",
+      "source": "workday",
+      "company": "TD Bank",
+      "title": "Software Engineer II - Salesforce Data 360",
+      "location": "Toronto, Ontario",
+      "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-II---Salesforce-Data-360_R_1524307",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T12:00:00.000Z",
+      "scrapedAt": "2026-12-01T21:08:41.156Z",
+      "excerpt": "R_1524307 · Engineering",
+      "workArrangement": "unknown",
+      "tags": [
+        "salesforce"
+      ],
+      "dateSource": "posting:ats-json"
+    },
+    {
+      "id": "workday:moneris.wd3.myworkdayjobs.com/en-us/moneris/job/toronto/analyst--configuration-management_jr106136-1",
+      "source": "workday",
+      "company": "Moneris",
+      "title": "Analyst, Configuration Management",
+      "location": "Toronto",
+      "url": "https://moneris.wd3.myworkdayjobs.com/en-US/Moneris/job/Toronto/Analyst--Configuration-Management_JR106136-1",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T12:00:00.000Z",
+      "scrapedAt": "2026-12-01T21:08:41.156Z",
+      "excerpt": "JR106136",
+      "workArrangement": "unknown",
+      "tags": [
+        "itam"
+      ],
+      "dateSource": "posting:ats-json"
     },
     {
       "id": "readme:ca.linkedin.com/jobs/view/salesforce-developer-at-squadric-4491113332",
@@ -150,6 +153,57 @@
       "salary": null,
       "postedDate": "2026-12-01T12:00:00.000Z",
       "scrapedAt": "2026-12-01T18:52:26.877Z",
+      "excerpt": "via fresh-ca--2026-12-01--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "salesforce"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/salesforce-platform-architect-at-ltm-4494890582",
+      "source": "readme",
+      "company": "LTM",
+      "title": "Salesforce Platform Architect",
+      "location": "Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/salesforce-platform-architect-at-ltm-4494890582",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T12:00:00.000Z",
+      "scrapedAt": "2026-12-01T21:50:23.682Z",
+      "excerpt": "via fresh-ca--2026-12-01--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "salesforce"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/salesforce-integration-architect-at-hays-4497066491",
+      "source": "readme",
+      "company": "Hays",
+      "title": "Salesforce Integration Architect",
+      "location": "Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/salesforce-integration-architect-at-hays-4497066491",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T12:00:00.000Z",
+      "scrapedAt": "2026-12-01T21:50:23.682Z",
+      "excerpt": "via fresh-ca--2026-12-01--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "salesforce"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/leader-principal-ou-leader-principale-architecte-salesforce-at-deloitte-4496643088",
+      "source": "readme",
+      "company": "Deloitte",
+      "title": "Leader principal ou leader principale - architecte Salesforce",
+      "location": "Vancouver, British Columbia, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/leader-principal-ou-leader-principale-architecte-salesforce-at-deloitte-4496643088",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T12:00:00.000Z",
+      "scrapedAt": "2026-12-01T21:50:23.682Z",
       "excerpt": "via fresh-ca--2026-12-01--v1.md",
       "workArrangement": "unknown",
       "tags": [
@@ -9269,6 +9323,23 @@
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173",
+      "source": "readme",
+      "company": "ServiceNow",
+      "title": "Solution Sales Executive - Moveworks",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173?position=10&pageNum=0&refId=Fl37mjQ5r2RDKEw%2BdHEBHA%3D%3D&trackingId=4Q8hxDm4qtzLAq1jt8%2BjNA%3D%3D",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-11-23T12:00:00.000Z",
+      "scrapedAt": "2026-12-01T21:50:23.682Z",
+      "excerpt": "via hermes-desktop--2026-11-23--v21.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
       ]
     },
     {
