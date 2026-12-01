@@ -17,7 +17,7 @@
     "dateFilter": "month",
     "scrapedAt": "2026-12-01T14:08:28.744Z",
     "generatedAt": "2026-12-01T14:08:28.744Z",
-    "total": 4617,
+    "total": 4619,
     "newThisScan": 538,
     "retainedFromPrevious": 4076,
     "sources": {
@@ -32,7 +32,8 @@
     "primaryCounts": {
       "servicenow": 1038,
       "salesforce": 3419
-    }
+    },
+    "undated": 0
   },
   "jobs": [
     {
@@ -5470,6 +5471,23 @@
       ]
     },
     {
+      "id": "readme:ca.linkedin.com/jobs/view/servicenow-developer-irm-security-operations-deloitte-global-technology-at-deloitte-4495554308",
+      "source": "readme",
+      "company": "Deloitte",
+      "title": "ServiceNow Developer, IRM &amp; Security Operations, Deloitte Global Technology",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-developer-irm-security-operations-deloitte-global-technology-at-deloitte-4495554308",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-11-26T12:00:00.000Z",
+      "scrapedAt": "2026-12-01T14:51:00.962Z",
+      "excerpt": "via fresh-ca--2026-11-27--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
       "id": "adzuna:adzuna.ca/details/5979764507",
       "source": "adzuna",
       "company": "IT Accel, Inc",
@@ -8421,6 +8439,23 @@
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173",
+      "source": "readme",
+      "company": "ServiceNow",
+      "title": "Solution Sales Executive - Moveworks",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173?position=10&pageNum=0&refId=Fl37mjQ5r2RDKEw%2BdHEBHA%3D%3D&trackingId=4Q8hxDm4qtzLAq1jt8%2BjNA%3D%3D",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-11-23T12:00:00.000Z",
+      "scrapedAt": "2026-12-01T14:51:00.962Z",
+      "excerpt": "via hermes-desktop--2026-11-23--v21.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
       ]
     },
     {
