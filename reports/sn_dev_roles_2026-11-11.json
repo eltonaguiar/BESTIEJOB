@@ -1,7 +1,7 @@
 {
  "status": {
   "GC Jobs (federal)": {
-   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31624B",
+   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31618B",
    "raw": 0
   },
   "RemoteOK": {
@@ -9,15 +9,15 @@
    "raw": 0
   },
   "Remotive": {
-   "status": "http 200, 15 jobs",
-   "raw": 15
+   "status": "http 200, 16 jobs",
+   "raw": 16
   },
   "Himalayas": {
-   "status": "p0:20/118989, p1:20/118989, p2:20/118989, p3:20/118989, p4:20/118989",
+   "status": "p0:20/116430, p1:20/116318, p2:20/116430, p3:20/116430, p4:20/116430",
    "raw": 0
   },
   "Jobboom (QC)": {
-   "status": "http 403, 6067B; http 403, 6067B",
+   "status": "http 403, 6025B; http 403, 6067B",
    "raw": 0
   },
   "We Work Remotely": {
@@ -33,11 +33,11 @@
    "raw": 0
   },
   "Careerjet CA": {
-   "status": "http 200; http 200",
+   "status": "Timeout; Timeout",
    "raw": 0
   },
   "Jobrapido CA": {
-   "status": "http 429",
+   "status": "http 403",
    "raw": 0
   },
   "Monster.ca": {
@@ -56,6 +56,11 @@
  "dated": [],
  "undated": [],
  "dropped": [
+  {
+   "source": "Remotive",
+   "title": "Full-Stack Developer",
+   "why": "title filter"
+  },
   {
    "source": "Remotive",
    "title": "Produktspezialist:in (German-speaking)",
