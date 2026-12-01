@@ -15,11 +15,11 @@
     ],
     "location": "Toronto, ON",
     "dateFilter": "month",
-    "scrapedAt": "2026-12-01T13:10:10.346Z",
-    "generatedAt": "2026-12-01T13:10:10.346Z",
-    "total": 4616,
-    "newThisScan": 586,
-    "retainedFromPrevious": 4035,
+    "scrapedAt": "2026-12-01T14:08:28.744Z",
+    "generatedAt": "2026-12-01T14:08:28.744Z",
+    "total": 4617,
+    "newThisScan": 538,
+    "retainedFromPrevious": 4076,
     "sources": {
       "smartrecruiters": 9,
       "workday": 18,
@@ -27,11 +27,11 @@
       "linkedin": 271,
       "remoteok": 4,
       "remotive": 6,
-      "adzuna": 271
+      "adzuna": 223
     },
     "primaryCounts": {
       "servicenow": 1038,
-      "salesforce": 3426
+      "salesforce": 3419
     },
     "undated": 0
   },
@@ -45,14 +45,13 @@
       "url": "https://job-boards.greenhouse.io/neuraflash/jobs/6249854004",
       "employmentType": "unknown",
       "salary": null,
-      "postedDate": "2026-12-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "postedDate": "2026-12-01T13:08:58.000Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "",
       "workArrangement": "remote",
       "tags": [
         "salesforce"
-      ],
-      "dateSource": "posting:ats-json"
+      ]
     },
     {
       "id": "readme:ca.linkedin.com/jobs/view/salesforce-developer-at-squadric-4491113332",
@@ -85,19 +84,12 @@
         "currency": "CAD"
       },
       "postedDate": "2026-12-01T08:04:39.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce Industries Cloud Architect (Remote) Duties, responsibilities and tasks of the employee in the role of Salesforce Industries Cloud Architect are as follows: In this role, the Employee will be responsible for leading the architecture, implementation, configuration, customization, and maintenance of Salesforce ",
       "workArrangement": "remote",
       "tags": [
         "salesforce",
         "devops"
-      ],
-      "alternates": [
-        {
-          "source": "adzuna",
-          "url": "https://www.adzuna.ca/details/5981030901",
-          "label": "adzuna"
-        }
       ]
     },
     {
@@ -114,19 +106,12 @@
         "currency": "CAD"
       },
       "postedDate": "2026-12-01T08:04:39.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce Revenue Cloud Architect (Remote) Duties, responsibilities and tasks of the employee in the role of Salesforce Revenue Cloud Architect are as follows: In this role, the Employee will be responsible for leading the architecture, implementation, configuration, customization, and maintenance of Salesforce Revenu",
       "workArrangement": "remote",
       "tags": [
         "salesforce",
         "devops"
-      ],
-      "alternates": [
-        {
-          "source": "adzuna",
-          "url": "https://www.adzuna.ca/details/5981030903",
-          "label": "adzuna"
-        }
       ]
     },
     {
@@ -143,18 +128,11 @@
         "currency": "CAD"
       },
       "postedDate": "2026-12-01T08:04:38.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Senior Salesforce Business Analyst (Remote) Ateko is seeking a Senior Salesforce Business Analyst to work with our clients; understanding their business needs and translating them into functional and technical requirements. Location Halifax, NS (Hybrid/Remote) or Remote within Canada Why Join Us At Ateko you\u2019ll work on",
       "workArrangement": "remote",
       "tags": [
         "salesforce"
-      ],
-      "alternates": [
-        {
-          "source": "adzuna",
-          "url": "https://www.adzuna.ca/details/5981030904",
-          "label": "adzuna"
-        }
       ]
     },
     {
@@ -167,18 +145,11 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T07:56:51.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Calgary, Alberta (Canada) Firm Overview Morgan Stanley is a leading global financial services firm providing a wide range of investment banking, securities, investment management and wealth management services. The Firm's employees serve clients worldwide including corporations, governments, and individuals from more t",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ],
-      "alternates": [
-        {
-          "source": "linkedin",
-          "url": "https://ca.linkedin.com/jobs/view/product-manager-workplace-salesforce-product-team-vice-president-at-morgan-stanley-4480247596",
-          "label": "linkedin"
-        }
       ]
     },
     {
@@ -191,7 +162,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T06:26:11.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Our employees are at the heart of everything we do. Together, we help people, businesses, and society prosper in good times and be resilient in bad times. Our employee promise represents Intact\u2019s commitment to you in exchange for living our Values, striving to do your best work, being open to change and investing in yo",
       "workArrangement": "unknown",
       "tags": [
@@ -208,7 +179,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "R260030992",
       "workArrangement": "unknown",
       "tags": [
@@ -237,7 +208,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce architect \u00b7 LinkedIn guest search",
       "workArrangement": "remote",
       "tags": [
@@ -255,7 +226,24 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
+      "excerpt": "ServiceNow consultant \u00b7 LinkedIn guest search (last 24h)",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/analyste-d%e2%80%99affaires-servicenow-at-cgi-4489402874",
+      "source": "linkedin",
+      "company": "CGI",
+      "title": "Analyste d\u2019affaires (ServiceNow)",
+      "location": "Drummondville, Quebec, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/analyste-d%E2%80%99affaires-servicenow-at-cgi-4489402874",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow consultant \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -272,26 +260,9 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow consultant \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
-      ]
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/servicenow-architect-ftr-burnaby-remote-at-ntt-data-north-america-4413562749",
-      "source": "linkedin",
-      "company": "NTT DATA North America",
-      "title": "ServiceNow Architect - FTR - Burnaby (remote)",
-      "location": "Burnaby, British Columbia, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/servicenow-architect-ftr-burnaby-remote-at-ntt-data-north-america-4413562749",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
-      "excerpt": "ServiceNow consultant \u00b7 LinkedIn guest search (last 24h)",
-      "workArrangement": "remote",
       "tags": [
         "servicenow"
       ]
@@ -306,7 +277,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce developer \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -323,7 +294,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce developer \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -366,6 +337,11 @@
           "source": "linkedin",
           "url": "https://ca.linkedin.com/jobs/view/sr-salesforce-developer-at-genesys-4487960730",
           "label": "linkedin"
+        },
+        {
+          "source": "linkedin",
+          "url": "https://ca.linkedin.com/jobs/view/sr-salesforce-developer-at-genesys-4487960730",
+          "label": "linkedin"
         }
       ],
       "verifiedAt": "2026-12-01T11:09:26.244969+00:00",
@@ -381,7 +357,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "JR106006",
       "workArrangement": "unknown",
       "tags": [
@@ -405,7 +381,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce developer \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -422,7 +398,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce developer \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -439,7 +415,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce developer \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -456,7 +432,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce developer \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -473,7 +449,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce administrator \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -490,7 +466,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce administrator \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -507,7 +483,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce administrator \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -524,7 +500,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce consultant \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -541,11 +517,28 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce consultant \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
+      ]
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/servicenow-architect-ftr-burnaby-remote-at-ntt-data-north-america-4413562749",
+      "source": "linkedin",
+      "company": "NTT DATA North America",
+      "title": "ServiceNow Architect - FTR - Burnaby (remote)",
+      "location": "Burnaby, British Columbia, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-architect-ftr-burnaby-remote-at-ntt-data-north-america-4413562749",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
+      "excerpt": "ServiceNow ITSM \u00b7 LinkedIn guest search (last 24h)",
+      "workArrangement": "remote",
+      "tags": [
+        "servicenow"
       ]
     },
     {
@@ -558,7 +551,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce technical \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -575,7 +568,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce technical \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -662,7 +655,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T23:16:17.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Technical Lead \u2013 ServiceNow ITSM, ITOM, CMDB & SecOps 10-15 Years Roles and Responsibilities: The person will be responsible for leading ServiceNow technical delivery and application management, with expert-level hands-on ownership across ITSM, ITOM, CMDB, SecOps and related platform capabilities. The role requires str",
       "workArrangement": "unknown",
       "tags": [
@@ -680,7 +673,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T23:16:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Solution Architect \u2013 ServiceNow, ITSM, ITOM, CMDB & SecOps Experience Required: 10-15 Years Roles and Responsibilities: The person will be responsible for the end-to-end ServiceNow solution architecture, with expert-level ownership across ITSM, ITOM, CMDB, SecOps and related platform capabilities. The role requires the",
       "workArrangement": "unknown",
       "tags": [
@@ -716,8 +709,8 @@
       "url": "https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/CAN-ON-Mississauga/Salesforce-Delivery-Analyst_JR0156708",
       "employmentType": "unknown",
       "salary": null,
-      "postedDate": "2026-11-30T13:10:10.346Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "postedDate": "2026-11-30T14:08:28.744Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "JR0156708",
       "workArrangement": "unknown",
       "tags": [
@@ -958,7 +951,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T05:56:13.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Responsibility: Responsibilities: ServiceNow Development: Design and develop custom applications, modules, workflows, and configurations on the ServiceNow platform. Implement ServiceNow solutions integrating with TMF APIs and other external systems using Integration Hub. Develop and maintain Service Catalogs, Servi",
       "workArrangement": "unknown",
       "tags": [
@@ -1051,7 +1044,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow developer \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -1068,7 +1061,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow developer \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -1085,7 +1078,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow administrator \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -1102,7 +1095,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow administrator \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -1119,7 +1112,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow administrator \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -1136,7 +1129,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow architect \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -1153,7 +1146,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow architect \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -1284,7 +1277,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce administrator \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -1301,7 +1294,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow developer \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "hybrid",
       "tags": [
@@ -1318,7 +1311,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow developer \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -1335,7 +1328,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow developer \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "hybrid",
       "tags": [
@@ -1352,7 +1345,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow developer \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -1369,7 +1362,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow developer \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "hybrid",
       "tags": [
@@ -1386,7 +1379,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce developer \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -1403,7 +1396,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce developer \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -1420,7 +1413,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce developer \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -1437,7 +1430,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce developer \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -1454,7 +1447,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce developer \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -1471,7 +1464,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce administrator \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -1495,7 +1488,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce administrator \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -1512,7 +1505,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce administrator \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
@@ -1529,7 +1522,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow ITAM \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "hybrid",
       "tags": [
@@ -1547,7 +1540,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow ITAM \u00b7 LinkedIn guest search (last 24h)",
       "workArrangement": "hybrid",
       "tags": [
@@ -1790,7 +1783,7 @@
       "employmentType": "full-time",
       "salary": null,
       "postedDate": "2026-11-29T20:29:12.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Type: Permanent Work Model: Remote Reference code: 136063 Primary Location: Toronto, ON All Available Locations: Calgary, AB; Ottawa, ON; Toronto, ON; Vancouver, BC Our Purpose At Deloitte, our Purpose is to make an impact that matters. We exist to inspire and help our people, organizations, communities, and countr",
       "workArrangement": "remote",
       "tags": [
@@ -1819,7 +1812,7 @@
       "employmentType": "full-time",
       "salary": null,
       "postedDate": "2026-11-29T20:29:12.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Type: Permanent Work Model: Hybrid Reference code: 136060 Primary Location: Toronto, ON All Available Locations: Toronto, ON Our Purpose At Deloitte, our Purpose is to make an impact that matters. We exist to inspire and help our people, organizations, communities, and countries to thrive by building a better futur",
       "workArrangement": "hybrid",
       "tags": [
@@ -1848,7 +1841,7 @@
       "employmentType": "full-time",
       "salary": null,
       "postedDate": "2026-11-29T20:29:12.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Type: Permanent Work Model: Hybrid Reference code: 133346 Primary Location: Toronto, ON All Available Locations: Toronto, ON; Brossard, QC; Burlington, ON; Calgary, AB; Edmonton, AB; Fredericton, NB; Halifax, NS; Kitchener, ON; Laval, QC; Moncton, NB; Montreal, QC; Ottawa, ON; Quebec City, QC; Regina, SK; Saint Joh",
       "workArrangement": "hybrid",
       "tags": [
@@ -1877,7 +1870,7 @@
       "employmentType": "unknown",
       "salary": "$3.5k\u2013$5k/month",
       "postedDate": "2026-11-29T18:56:57.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "We\u2019re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence\u2019s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You\u2019ll work closely with and report to our Senior AI & Design Lead to turn product",
       "workArrangement": "unknown",
       "tags": [
@@ -1934,7 +1927,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-29T08:50:30.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Description Job Description Job Title: Data Analyst / Data Product Analyst Location: Edmonton, AB (Remote within Canada) Job Type: Contract Duration: 9 Months \\n Pay Rate: CAD $38\u2013$48 per hour \\n Note: This job doesn't offer any benefits. \\n Position Overview \\n We are seeking a Data Product Analyst to develop and ",
       "workArrangement": "remote",
       "tags": [
@@ -1972,7 +1965,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-29T08:45:05.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Description Job Description Our client is a global flooring manufacturing company with an office in Montreal. They are looking to add a Salesforce Administrator to their newly formed Salesforce Team. In this role the successful candidate will work closely within the team to support the Salesforce Sales, Service, SF",
       "workArrangement": "unknown",
       "tags": [
@@ -1989,7 +1982,7 @@
       "employmentType": "contract",
       "salary": null,
       "postedDate": "2026-11-29T08:33:34.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Description Job Description Title - Software Developer - Full Stack \\nLocation \u2013 Toronto, ON \\nRate - $85/HR \\n\\n \\n\\n Description \\n\\n Note: This contract will require the consultant to work from the office location 3 days per week with the remaining 2 days being worked remotely. \\n\\n \\n \\n\\n Note: This contract w",
       "workArrangement": "remote",
       "tags": [
@@ -2006,7 +1999,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-29T08:27:01.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Description Job Description This role is open to remote based candidates based in Canada/US with a preference for either PST/EST \\n \\n We\u2019re looking for a Solution Engineer to join our team and be part of our next stage of growth. As our Solution Engineer, your top priority is to support our pre-sales and engagemen",
       "workArrangement": "remote",
       "tags": [
@@ -2023,7 +2016,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-29T05:01:20.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "About the Role We are seeking a Technical Team Lead to own the technical direction and delivery of our Client CI/CD platform. The platform enables customers to build, validate, and deploy CRIMS customizations to their dedicated SaaS-hosted environments. You will combine hands-on engineering with technical leadership, g",
       "workArrangement": "unknown",
       "tags": [
@@ -2067,7 +2060,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-29T04:49:49.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "McKesson is an impact-driven, Fortune 10 company that touches virtually every aspect of healthcare. We are known for delivering insights, products, and services that make quality care more accessible and affordable. Here, we focus on the health, happiness, and well-being of you and those we serve \u2013 we care. What you do",
       "workArrangement": "unknown",
       "tags": [
@@ -2139,7 +2132,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-29T02:20:43.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "programming",
       "workArrangement": "unknown",
       "tags": [
@@ -2156,7 +2149,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-29T00:20:38.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "exec",
       "workArrangement": "unknown",
       "tags": [
@@ -2173,7 +2166,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-29T00:00:47.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "exec",
       "workArrangement": "unknown",
       "tags": [
@@ -2644,7 +2637,7 @@
       "employmentType": "full-time",
       "salary": null,
       "postedDate": "2026-11-28T20:21:43.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Type: Permanent Work Model: Remote Reference code: 133488 Primary Location: Toronto, ON All Available Locations: Toronto, ON; Halifax, NS; Ottawa, ON Our Purpose At Deloitte, our Purpose is to make an impact that matters. We exist to inspire and help our people, organizations, communities, and countries to thrive b",
       "workArrangement": "remote",
       "tags": [
@@ -2661,7 +2654,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-28T09:25:16.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Description Job Description Company Description\\n \\n \\n Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with bo",
       "workArrangement": "unknown",
       "tags": [
@@ -2717,7 +2710,7 @@
       "employmentType": "full-time",
       "salary": null,
       "postedDate": "2026-11-28T09:16:16.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Description Job Description Senior Salesforce Developer \\n Toronto, ON (3 days on site/week) Fulltime \\n One of our financial services clients is seeking a highly skilled and experienced Senior Salesforce Developer \\n to lead the technical design, development, and secure implementation of complex, scalable solution",
       "workArrangement": "unknown",
       "tags": [
@@ -2834,7 +2827,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-28T04:41:44.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Office Focused Toronto, Ontario Mount Laurel, New Jersey Full time R_1502083 Work Location: Toronto, Ontario, Canada Hours: 37.5 Line of Business: Technology Solutions Pay Details: $81,600 - $115,200 CAD This role is eligible for a discretionary variable compensation award that considers business and individual perform",
       "workArrangement": "unknown",
       "tags": [
@@ -2851,7 +2844,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-28T04:41:39.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Standard Job Description Responsible for development of Information Technology (IT) solutions across all components of software systems through design, integration, implementation and support Proficient in infrastructure, security, software development, database management systems, and systems integration Develops usin",
       "workArrangement": "unknown",
       "tags": [
@@ -2868,7 +2861,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-28T01:40:41.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "exec",
       "workArrangement": "remote",
       "tags": [
@@ -2885,7 +2878,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-28T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow developer \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -2902,7 +2895,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-28T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow developer \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -2919,7 +2912,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-28T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow architect \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -3636,8 +3629,8 @@
       "url": "https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/CAN-ON-Mississauga/Sr-DevOps-Specialist_JR0157866",
       "employmentType": "unknown",
       "salary": null,
-      "postedDate": "2026-11-27T13:10:10.346Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "postedDate": "2026-11-27T14:08:28.744Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "JR0157866",
       "workArrangement": "unknown",
       "tags": [
@@ -4615,7 +4608,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-27T09:08:58.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Description Job Description \\n We are looking for a Senior Salesforce Consultant to provide domain, technical and architectural depth on a capability assessment for a large enterprise client. You will evaluate how the Salesforce platform is used across customer engagement, service, commerce and data functions. You ",
       "workArrangement": "unknown",
       "tags": [
@@ -4785,7 +4778,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-27T04:59:16.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Description: Job Title: Salesforce Business Systems Analyst Location: Remote | Canada Reports to: Director and Salesforce Architect Employment Type: Full-time This is an existing vacancy About the Role: We are seeking an experienced Business Systems Analyst with deep Salesforce expertise to gather, analyze, and doc",
       "workArrangement": "remote",
       "tags": [
@@ -4894,7 +4887,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-27T04:38:09.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Onsite Toronto, Ontario Full time R_1522024 Work Location: Toronto, Ontario, Canada Hours: 37.5 Line of Business: Technology Solutions Pay Details: $81,600 - $115,200 CAD TD is committed to providing fair and equitable compensation opportunities to all colleagues. Growth opportunities and skill development are defining",
       "workArrangement": "onsite",
       "tags": [
@@ -4911,7 +4904,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-27T04:37:33.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "As a Salesforce Business Systems Analyst (BSA) , you will make an impact by working closely with business and technical teams to gather requirements, design solutions, and support the successful delivery of Salesforce projects. In this role, you will: Gather, analyze, and document business requirements, user stories, a",
       "workArrangement": "unknown",
       "tags": [
@@ -4945,7 +4938,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-27T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow developer \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -4962,7 +4955,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-27T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow developer \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -4979,7 +4972,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-27T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow administrator \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -4996,7 +4989,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-27T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow administrator \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -5013,7 +5006,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-27T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce developer \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -5037,7 +5030,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-27T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce developer \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -5054,7 +5047,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-27T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce administrator \u00b7 LinkedIn guest search",
       "workArrangement": "hybrid",
       "tags": [
@@ -5071,7 +5064,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-27T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce administrator \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -5374,7 +5367,7 @@
       "employmentType": "full-time",
       "salary": null,
       "postedDate": "2026-11-26T23:03:59.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Type de poste : Permanent Mod\u00e8le de travail : Hybride Num\u00e9ro de demande: 133346 Lieu principal : Toronto, ON Emplacements additionnels : Toronto, ON; Brossard, QC; Burlington, ON; Calgary, AB; Edmonton, AB; Fredericton, NB; Halifax, NS; Kitchener, ON; Laval, QC; Moncton, NB; Montr\u00e9al, QC; Ottawa, ON; R\u00e9gina, SK; Saint ",
       "workArrangement": "hybrid",
       "tags": [
@@ -5506,7 +5499,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-26T09:07:21.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Description Job Description \\n\\n We are hiring for a Salesforce LWC / OmniStudio Developer . This role focuses on Salesforce development, production support, and vulnerability remediation. \\n\\n \\nThe ideal candidate has 8\u201310 years of experience with LWC, OmniStudio, and Salesforce security operations. \\n\\n What you",
       "workArrangement": "unknown",
       "tags": [
@@ -5573,7 +5566,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-26T05:04:49.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Who We Are For more than 130 years, The Salvation Army has served people in need in communities across Canada and Bermuda. Building on our roots as a world-wide Christian church, each year we help more than 2 million people, providing necessities such as food, clothing and shelter. In addition, we support people experi",
       "workArrangement": "unknown",
       "tags": [
@@ -5664,7 +5657,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-26T04:59:58.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Reference No. R2879457 Position Title: Salesforce Health Cloud Engineer Location: Toronto, ON - Hybrid - 3 days per week onsite - required. About the Job Ready to push the limits of what\u2019s possible? Join Sanofi in one of our corporate functions and you can play a vital part in the performance of our entire business whi",
       "workArrangement": "hybrid",
       "tags": [
@@ -5734,7 +5727,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-26T04:38:33.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "R_1509038 \u00b7 Engineering",
       "workArrangement": "unknown",
       "tags": [
@@ -5758,7 +5751,7 @@
       "employmentType": "full-time",
       "salary": null,
       "postedDate": "2026-11-26T04:38:29.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Toronto, ON Full time R2879457 Reference No. R2879457 Position Title: Salesforce Health Cloud Engineer Location: Toronto, ON - Hybrid - 3 days per week onsite - required. About the Job Ready to push the limits of what's possible? Join Sanofi in one of our corporate functions and you can play a vital part in the perform",
       "workArrangement": "hybrid",
       "tags": [
@@ -5864,7 +5857,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-26T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow developer \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -5881,7 +5874,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-26T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow administrator \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -5898,7 +5891,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-26T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow architect \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -5915,7 +5908,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-26T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow architect \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -5932,7 +5925,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-26T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow architect \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -5949,7 +5942,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-26T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow architect \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -5966,7 +5959,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-26T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce administrator \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -6539,7 +6532,7 @@
       "employmentType": "full-time",
       "salary": null,
       "postedDate": "2026-11-25T20:21:27.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Type: Permanent Work Model: Hybrid Reference code: 135627 Primary Location: Toronto, ON All Available Locations: Toronto, ON; Burlington, ON; Calgary, AB; Edmonton, AB; Fredericton, NB; Halifax, NS; Kitchener, ON; Moncton, NB; Montreal, QC; Ottawa, ON; Regina, SK; Saint John, NB; Saskatoon, SK; St. John's, NL; Vanc",
       "workArrangement": "hybrid",
       "tags": [
@@ -6574,8 +6567,8 @@
       "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Senior-Solution-Architect--ServiceNow-_R_1521185",
       "employmentType": "unknown",
       "salary": null,
-      "postedDate": "2026-11-25T13:10:10.346Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "postedDate": "2026-11-25T14:08:28.744Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "R_1521185 \u00b7 Engineering",
       "workArrangement": "unknown",
       "tags": [
@@ -6775,7 +6768,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-25T09:16:28.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Description Job Description Hi, Please let me know if interested in any opportunity. \\n\\n Full Stack Developer \\n\\n Toronto, ON \\n\\n Skills and Responsibilities: \\n\u2022 10 years of experience in full-stack development. \\n\u2022 Strong proficiency in React.js, Node.js, JavaScript, and TypeScript. \\n\u2022 Experience with RESTful",
       "workArrangement": "unknown",
       "tags": [
@@ -6813,7 +6806,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-25T09:08:36.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Description Job Description ServiceNow technical consultants/developers. \\n\\n \\n\\n Job description : The scope of this engagement encompasses the full lifecycle of solution design, configuration, testing, deployment, and transition to sustainment a migration to ServiceNow CSM. \\n\\n ServiceNow technical consultant \\",
       "workArrangement": "unknown",
       "tags": [
@@ -6830,7 +6823,7 @@
       "employmentType": "contract",
       "salary": null,
       "postedDate": "2026-11-25T08:17:24.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Title: RQ00811 - Software Developer - Full Stack - Senior Location: Toronto ON , Hybrid Pay Rate:95-104/hr Description The Agency requires a Senior Fullstack Developer contract resource to support the Ontario Clinical Report Exchange (OCRE) project. The resource will help design and build a Java Spring Boot server ",
       "workArrangement": "hybrid",
       "tags": [
@@ -6912,7 +6905,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-25T04:36:43.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "About the role As a Salesforce Business Analyst Manager , you will make an impact by translating business needs into clear user stories, functional requirements, and effective Salesforce solutions. You will be a valued member of the Salesforce project team and work collaboratively with business stakeholders, Salesforce",
       "workArrangement": "unknown",
       "tags": [
@@ -6929,7 +6922,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-25T04:36:43.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce QA Automation Engineer Location: Canada Remote, Ontario preferred About the role As a Salesforce QA Automation Lead, you will make an impact by leading end-to-end testing and automation activities that support the successful implementation of Salesforce solutions. You will collaborate with Salesforce Develop",
       "workArrangement": "remote",
       "tags": [
@@ -6946,7 +6939,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-25T04:36:43.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Senior Salesforce Tech Lead About the role We are seeking an experienced Salesforce Technical Lead with strong hands-on expertise in Apex, Lightning Web Components (LWC), Aura Components, and Salesforce integrations. The ideal candidate will lead a development team, design and implement scalable Salesforce solutions, a",
       "workArrangement": "unknown",
       "tags": [
@@ -7075,7 +7068,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-25T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow developer \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -7092,7 +7085,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-25T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow developer \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -7109,7 +7102,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-25T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow administrator \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -7691,7 +7684,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-24T15:55:36.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "",
       "workArrangement": "remote",
       "tags": [
@@ -7712,7 +7705,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-24T13:55:19.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Role: Salesforce Business Analyst Location: Canada (Remote) Employment Type: Full-Time Visa Status: Canadian Citizen / Permanent Resident (PR) / Valid Canadian Work Permit Pay Rate: CAD $80,000 $105,000 per year Travel: Not Required Who Should Apply: CRM Business Analysts, Junior Business Analysts, Associate Business A",
       "workArrangement": "remote",
       "tags": [
@@ -7867,7 +7860,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-24T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow architect \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -8441,7 +8434,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-23T09:10:43.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Description Job Description \u201cJoin us in building Careers and shaping Experiences Beyond the Box\u201d \\n About Us \\n At Atlantic Packaging, every box tells a story and yours begins here. As a proudly Canadian-owned company with over 80 years of excellence in the corrugated packaging industry with operations within North",
       "workArrangement": "unknown",
       "tags": [
@@ -8479,7 +8472,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-23T09:05:55.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Description Job Description Location: Toronto, ON (Hybrid \u2014 2\u20133 days in-office)\\n Type: Full-Time\\n Salary Range: $90,000 \u2013 $135,000 CAD per year\\n Role Overview \\n \\n \\nWe are hiring a Salesforce Developer based in Toronto to design, build, and optimize scalable solutions across our Salesforce ecosystem (Sales Clo",
       "workArrangement": "hybrid",
       "tags": [
@@ -8496,7 +8489,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-23T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow administrator \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -8513,7 +8506,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-23T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow administrator \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -8530,7 +8523,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-23T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce administrator \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -8981,7 +8974,7 @@
       "employmentType": "full-time",
       "salary": null,
       "postedDate": "2026-11-22T20:20:08.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Type: Permanent Work Model: Remote Reference code: 135632 Primary Location: Toronto, ON All Available Locations: Ottawa, ON; Halifax, NS; Saint John, NB; St. John's, NL; Toronto, ON; Vancouver, BC Our Purpose At Deloitte, our Purpose is to make an impact that matters. We exist to inspire and help our people, organi",
       "workArrangement": "remote",
       "tags": [
@@ -8998,7 +8991,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-22T14:18:49.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Our employees are at the heart of everything we do. Together, we help people, businesses, and society prosper in good times and be resilient in bad times. Our employee promise represents Intact\u2019s commitment to you in exchange for living our Values, striving to do your best work, being open to change and investing in yo",
       "workArrangement": "unknown",
       "tags": [
@@ -9015,7 +9008,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-22T14:18:48.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Nos \u00e9quipes sont au coeur de tout ce que nous faisons. Ensemble, nous aidons les gens, les entreprises et la soci\u00e9t\u00e9 \u00e0 aller de l\u2019avant dans les bons moments et \u00e0 \u00eatre r\u00e9silients dans les moments difficiles. Notre promesse aux employ\u00e9s, c\u2019est ce qu\u2019Intact vous promet en \u00e9change de votre engagement \u00e0 vivre nos valeurs, ",
       "workArrangement": "unknown",
       "tags": [
@@ -9031,8 +9024,8 @@
       "url": "https://gdit.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Any-Location--Remote/ServiceNow-Developer_RQ232563-1",
       "employmentType": "unknown",
       "salary": null,
-      "postedDate": "2026-11-22T13:10:10.346Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "postedDate": "2026-11-22T14:08:28.744Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "RQ232563",
       "workArrangement": "remote",
       "tags": [
@@ -9178,7 +9171,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-22T05:06:03.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "We are the leading provider of professional services to the middle market globally, our purpose is to instill confidence in a world of change, empowering our clients and people to realize their full potential. Our exceptional people are the key to our unrivaled, inclusive culture and talent experience and our ability t",
       "workArrangement": "unknown",
       "tags": [
@@ -9392,7 +9385,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-22T04:36:14.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce Tech Lead (Remote) Location: Remote in Canada Roles/Responsibilities: \u00b7 8 years of Salesforce development experience, including Apex, Visualforce, and Lightning Web Components. \u00b7 SF Integration, API, Platform events, SF Customization. \u00b7 Strong understanding of Salesforce data model, security model, and gover",
       "workArrangement": "remote",
       "tags": [
@@ -10352,7 +10345,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-21T10:22:43.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Description Job Description Job Description\\n \\n \\n We are currently looking for a Salesforce Developer to join a growing technology and ERP implementation company. This is a 100% remote opportunity for a developer based in Canada who will work on Salesforce development, customization, and integration projects. \\n ",
       "workArrangement": "remote",
       "tags": [
@@ -10373,7 +10366,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-21T10:20:22.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Description Job Description Description Blue Mantis is Looking for an experienced ServiceNow Business Process Consultant to join our dynamic team to deliver innovative ServiceNow solutions to our internal and external clients. This is a remote role with the exception of being able to work out of our onsite office i",
       "workArrangement": "remote",
       "tags": [
@@ -10390,7 +10383,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-21T10:18:57.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Description Job Description Company Description\\n \\n \\n Shore is an IT and strategy consulting firm focusing on innovation in the public sector. We deliver services and tools that advance public sector organizations and the services they provide. \\n Shore\u2019s working environment is flexible, collaborative, and down t",
       "workArrangement": "unknown",
       "tags": [
@@ -10702,7 +10695,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-21T04:36:23.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the",
       "workArrangement": "hybrid",
       "tags": [
@@ -10755,7 +10748,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-21T04:36:08.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "About the role As a Salesforce Tech Lead , you will make an impact by designing, developing, integrating, and optimizing Salesforce applications to support business requirements. You will work collaboratively with cross-functional teams, including Salesforce Administrators, Business Analysts, and QA, to translate busin",
       "workArrangement": "remote",
       "tags": [
@@ -11432,7 +11425,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-20T09:15:35.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Description Job Description Job Title: ServiceNow Business Analyst - Senior \\n\\n \\n Location: Toronto, ON (3 days onsite) \\n\\n Duration: 6 Months \\n\\n Client: OPS \\n\\n \\n\\n Description \\n\\n \\n\\t \\n\\t Responsibilities Provides a comprehensive range of I&IT business analysis services for clients with diverse business",
       "workArrangement": "onsite",
       "tags": [
@@ -11623,7 +11616,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-20T05:08:11.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ABOUT US SickKids Foundation, with over 50 years of philanthropic impact is Canada's largest charitable funder of child health research, learning and care, raising over $200 million last year. As a national charity, SickKids Foundation invests in national and international initiatives to benefit children in Canada and ",
       "workArrangement": "unknown",
       "tags": [
@@ -12030,7 +12023,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-20T00:08:13.739Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Req JB0078172",
       "workArrangement": "unknown",
       "tags": [
@@ -12047,7 +12040,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-20T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce administrator \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -12064,7 +12057,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-20T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce architect \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -12081,7 +12074,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-20T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce architect \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -12482,7 +12475,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-19T23:49:04.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "At Bridgenext, we engineer Growth Operating Systems. Most enterprises have spent millions on their revenue stack and still aren't seeing the growth they expected.They have tools that function, but no system that wins. We help growth-hungry companies close that gap by turning fragmented platforms, siloed teams, and disc",
       "workArrangement": "unknown",
       "tags": [
@@ -13227,7 +13220,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-19T05:00:13.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Position Description: We are seeking a Senior Business System Analyst (Salesforce) with experience in Salesforce Financial Services Cloud (FSC) to translate business needs into prioritized requirements and Agile backlogs. The successful candidate will work closely with business stakeholders and Salesforce delivery team",
       "workArrangement": "hybrid",
       "tags": [
@@ -13326,7 +13319,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-19T04:55:54.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Position Description: We are seeking an experienced Salesforce Developer to contribute to the design, development, implementation, integration, testing, and support of Salesforce solutions. This is a hands-on development role requiring strong Salesforce technical expertise, with particular emphasis on Salesforce Financ",
       "workArrangement": "unknown",
       "tags": [
@@ -13373,7 +13366,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-19T04:52:50.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "About the Role We are looking for a Salesforce DevOps Engineer to own and evolve our Salesforce deployment processes, CI/CD pipelines, and release management practices while supporting broader DevOps initiatives across our technology ecosystem. This role sits at the center of our Salesforce development lifecycle. You w",
       "workArrangement": "unknown",
       "tags": [
@@ -13599,7 +13592,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-19T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow developer \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -13616,7 +13609,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-19T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow architect \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -13633,7 +13626,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-19T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce developer \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -13650,7 +13643,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-19T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce architect \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -14518,7 +14511,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-18T23:48:52.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Referral Level: Level 1 Mackenzie Investments IGM Financial Inc. is a leading wealth and asset management company in Canada, managing approximately $ 310 billion in assets as of December 31, 2025 . It offers financial planning and investment services to over two million Canadians through IG Wealth Management and Macken",
       "workArrangement": "unknown",
       "tags": [
@@ -14563,7 +14556,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-18T22:00:29.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "",
       "workArrangement": "remote",
       "tags": [
@@ -14580,7 +14573,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-18T21:57:37.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "",
       "workArrangement": "remote",
       "tags": [
@@ -14611,6 +14604,23 @@
       },
       "tags": [
         "salesforce"
+      ]
+    },
+    {
+      "id": "workday:resolvetech.wd1.myworkdayjobs.com/en-us/rts/job/us-remote---fl/sr-servicenow-architect_r1300",
+      "source": "workday",
+      "company": "Resolve Tech Solutions",
+      "title": "Sr. ServiceNow Architect",
+      "location": "US Remote - FL",
+      "url": "https://resolvetech.wd1.myworkdayjobs.com/en-US/RTS/job/US-Remote---FL/Sr-ServiceNow-Architect_R1300",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-11-18T14:08:28.744Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
+      "excerpt": "R1300",
+      "workArrangement": "remote",
+      "tags": [
+        "servicenow"
       ]
     },
     {
@@ -14646,23 +14656,6 @@
       "postedDate": "2026-11-18T13:55:29.000Z",
       "scrapedAt": "2026-11-26T19:10:06.729Z",
       "excerpt": "Role: Business Analyst ServiceNow Strategic Portfolio Management (SPM) Location: Remote Type: Contract Day to Day Job Duties: Partner with business stakeholders, product owners, process owners, and technical teams to gather, analyze, and document business requirements and functional needs. Translate business requiremen",
-      "workArrangement": "remote",
-      "tags": [
-        "servicenow"
-      ]
-    },
-    {
-      "id": "workday:resolvetech.wd1.myworkdayjobs.com/en-us/rts/job/us-remote---fl/sr-servicenow-architect_r1300",
-      "source": "workday",
-      "company": "Resolve Tech Solutions",
-      "title": "Sr. ServiceNow Architect",
-      "location": "US Remote - FL",
-      "url": "https://resolvetech.wd1.myworkdayjobs.com/en-US/RTS/job/US-Remote---FL/Sr-ServiceNow-Architect_R1300",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-11-18T13:10:10.346Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
-      "excerpt": "R1300",
       "workArrangement": "remote",
       "tags": [
         "servicenow"
@@ -15203,7 +15196,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-18T04:51:13.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Description About Citco Since the 1940s Citco has provided specialist financial services to alternative investment funds, investors, multinationals and private clients worldwide. With over 6,000 employees in 45 countries, we pioneer innovative solutions that meet our clients\u2019 evolving needs, and deliver exceptional ser",
       "workArrangement": "unknown",
       "tags": [
@@ -15266,7 +15259,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-18T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce developer \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -15832,7 +15825,7 @@
       "employmentType": "contract",
       "salary": null,
       "postedDate": "2026-11-17T20:18:56.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Job Type: DTTL - Secondment Work Model: Remote Reference code: 135047 Primary Location: Toronto, ON All Available Locations: Toronto, ON; Calgary, AB; Edmonton, AB; Fredericton, NB; Halifax, NS; Moncton, NB; Ottawa, ON; Saint John, NB Our Purpose At Deloitte, our Purpose is to make an impact that matters. We exist to i",
       "workArrangement": "remote",
       "tags": [
@@ -15866,7 +15859,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-17T18:09:38.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "The world of payment processing is rapidly evolving, and businesses are looking for loyal and strategic partners, to help them grow. Meet Nuvei , the Canadian fintech company accelerating the business of clients around the world. Nuvei's modular, flexible and scalable technology allows leading companies to accept next-",
       "workArrangement": "unknown",
       "tags": [
@@ -16852,7 +16845,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-17T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce architect \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -20111,7 +20104,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-16T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce administrator \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -22146,7 +22139,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-15T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce architect \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -25808,7 +25801,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-14T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow architect \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -25859,8 +25852,8 @@
       "url": "https://gdit.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Any-Location--Remote/ServiceNow-System-Administrator_RQ230636",
       "employmentType": "unknown",
       "salary": null,
-      "postedDate": "2026-11-13T13:10:10.346Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "postedDate": "2026-11-13T14:08:28.744Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "RQ230636",
       "workArrangement": "remote",
       "tags": [
@@ -27876,7 +27869,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-12T13:17:02.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "",
       "workArrangement": "remote",
       "tags": [
@@ -34318,8 +34311,8 @@
       "url": "https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/CAN-ON-Mississauga/Lead-Salesforce-Solution-Architect_JR0154441",
       "employmentType": "unknown",
       "salary": null,
-      "postedDate": "2026-11-10T13:10:10.346Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "postedDate": "2026-11-10T14:08:28.744Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "JR0154441",
       "workArrangement": "unknown",
       "tags": [
@@ -35057,7 +35050,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-10T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce developer \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -35074,7 +35067,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-10T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce architect \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -35091,7 +35084,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-10T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce architect \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -35108,7 +35101,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-10T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce architect \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -38337,7 +38330,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-09T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Salesforce architect \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -40594,7 +40587,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-08T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow architect \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -40935,6 +40928,23 @@
       "verifyState": "live"
     },
     {
+      "id": "workday:gdit.wd5.myworkdayjobs.com/en-us/external_career_site/job/any-location--remote/servicenow-developer-senior---electronic-health-records---remote-_rq231413",
+      "source": "workday",
+      "company": "GDIT",
+      "title": "ServiceNow Developer Senior \u2013 Electronic Health Records \u2013 Remote!",
+      "location": "Any Location / Remote",
+      "url": "https://gdit.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Any-Location--Remote/ServiceNow-Developer-Senior---Electronic-Health-Records---Remote-_RQ231413",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-11-07T14:08:28.744Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
+      "excerpt": "RQ231413",
+      "workArrangement": "remote",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
       "id": "adzuna:adzuna.ca/details/5957374318",
       "source": "adzuna",
       "company": "Wipro",
@@ -40996,23 +41006,6 @@
       "scrapedAt": "2026-11-19T17:10:28.720Z",
       "excerpt": "Job Description Job Description You are the technical and process authority on a small delivery team, and the person the customer trusts on how the solution should work. You decide the design, set how the team builds it, and explain it to customer leaders and engineers. This is an implementation role, not a sales role.",
       "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
-      ]
-    },
-    {
-      "id": "workday:gdit.wd5.myworkdayjobs.com/en-us/external_career_site/job/any-location--remote/servicenow-developer-senior---electronic-health-records---remote-_rq231413",
-      "source": "workday",
-      "company": "GDIT",
-      "title": "ServiceNow Developer Senior \u2013 Electronic Health Records \u2013 Remote!",
-      "location": "Any Location / Remote",
-      "url": "https://gdit.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Any-Location--Remote/ServiceNow-Developer-Senior---Electronic-Health-Records---Remote-_RQ231413",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-11-07T13:10:10.346Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
-      "excerpt": "RQ231413",
-      "workArrangement": "remote",
       "tags": [
         "servicenow"
       ]
@@ -42673,7 +42666,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-06T20:43:47.806Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Req JB0076455",
       "workArrangement": "remote",
       "tags": [
@@ -42690,7 +42683,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-06T20:28:28.787Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Req JB0076454",
       "workArrangement": "remote",
       "tags": [
@@ -42707,7 +42700,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-06T20:27:01.350Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Req JB0076457",
       "workArrangement": "remote",
       "tags": [
@@ -46847,7 +46840,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-05T15:58:07.255Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Req JB0076846",
       "workArrangement": "unknown",
       "tags": [
@@ -46864,7 +46857,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-05T15:55:56.650Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "Req JB0076847",
       "workArrangement": "unknown",
       "tags": [
@@ -64271,7 +64264,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-03T16:10:48.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "",
       "workArrangement": "remote",
       "tags": [
@@ -68123,7 +68116,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-03T00:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "ServiceNow administrator \u00b7 LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -83059,8 +83052,8 @@
       "url": "https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/CAN-ON-Mississauga/Job-Description-Salesforce-Marketing-Cloud-Developer_JR0147159",
       "employmentType": "unknown",
       "salary": null,
-      "postedDate": "2026-11-01T13:10:10.346Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "postedDate": "2026-11-01T14:08:28.744Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "JR0147159",
       "workArrangement": "unknown",
       "tags": [
@@ -83076,8 +83069,8 @@
       "url": "https://resolvetech.wd1.myworkdayjobs.com/en-US/RTS/job/US-Remote---TX/Senior-ServiceNow-Developer_R1280",
       "employmentType": "unknown",
       "salary": null,
-      "postedDate": "2026-11-01T13:10:10.346Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "postedDate": "2026-11-01T14:08:28.744Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "R1280",
       "workArrangement": "remote",
       "tags": [
@@ -83093,8 +83086,8 @@
       "url": "https://resolvetech.wd1.myworkdayjobs.com/en-US/RTS/job/US-Remote---FL/Senior-ServiceNow-Engineer_R1213",
       "employmentType": "unknown",
       "salary": null,
-      "postedDate": "2026-11-01T13:10:10.346Z",
-      "scrapedAt": "2026-12-01T13:10:10.346Z",
+      "postedDate": "2026-11-01T14:08:28.744Z",
+      "scrapedAt": "2026-12-01T14:08:28.744Z",
       "excerpt": "R1213",
       "workArrangement": "remote",
       "tags": [
@@ -83111,7 +83104,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via canada-index--2026-11-06--v95.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83129,7 +83122,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via canada-index--2026-11-06--v95.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83146,7 +83139,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via peer-bestiejob-scan-refresh-20261102--2026-11-02--v144.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83163,7 +83156,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via peer-bestiejob-scan-refresh-20261102--2026-11-02--v144.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83180,7 +83173,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via peer-bestiejob-scan-refresh-20261102--2026-11-02--v144.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83197,7 +83190,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via peer-bestiejob-scan-refresh-20261102--2026-11-02--v144.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83214,7 +83207,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via peer-bestiejob-scan-refresh-20261102--2026-11-02--v144.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83232,7 +83225,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via round11-cached--2026-11-05--v99.md",
       "workArrangement": "remote",
       "tags": [
@@ -83249,7 +83242,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via round11-cached--2026-11-05--v99.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83266,7 +83259,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via round11-cached--2026-11-05--v99.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83283,7 +83276,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via round11-cached--2026-11-05--v99.md",
       "workArrangement": "remote",
       "tags": [
@@ -83300,7 +83293,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "full-time permanent",
       "workArrangement": "unknown",
       "tags": [
@@ -83317,7 +83310,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via adzuna-autonomous--2026-11-05--v102.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83334,7 +83327,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via adzuna-autonomous--2026-11-05--v102.md",
       "workArrangement": "hybrid",
       "tags": [
@@ -83351,7 +83344,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via adzuna-round12--2026-11-06--v95.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83368,7 +83361,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via Dice",
       "workArrangement": "remote",
       "tags": [
@@ -83385,7 +83378,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via buffy-round16--2026-11-07--v90.md",
       "workArrangement": "remote",
       "tags": [
@@ -83402,7 +83395,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via buffy-round16--2026-11-07--v90.md",
       "workArrangement": "remote",
       "tags": [
@@ -83419,7 +83412,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via canada-index--2026-11-06--v95.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83436,7 +83429,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via canada-index--2026-11-06--v95.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83453,7 +83446,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "employer careers site; Salesforce BA 4+ yrs",
       "workArrangement": "hybrid",
       "tags": [
@@ -83470,7 +83463,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via peer-bestiejob-scan-refresh-20261102--2026-11-02--v144.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83487,7 +83480,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via peer-bestiejob-scan-refresh-20261102--2026-11-02--v144.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83504,7 +83497,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via peer-bestiejob-scan-refresh-20261102--2026-11-02--v144.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83521,7 +83514,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via peer-bestiejob-scan-refresh-20261102--2026-11-02--v144.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83538,7 +83531,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via peer-bestiejob-scan-refresh-20261102--2026-11-02--v144.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83555,7 +83548,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via peer-bestiejob-scan-refresh-20261102--2026-11-02--v144.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83572,7 +83565,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via peer-bestiejob-scan-refresh-20261102--2026-11-02--v144.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83589,7 +83582,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via peer-bestiejob-scan-refresh-20261102--2026-11-02--v144.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83606,7 +83599,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via round11-cached--2026-11-05--v99.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83623,7 +83616,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via round11-cached--2026-11-05--v99.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83640,7 +83633,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via round11-cached--2026-11-05--v99.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83657,7 +83650,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via round11-cached--2026-11-05--v99.md",
       "workArrangement": "remote",
       "tags": [
@@ -83674,7 +83667,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via round11-cached--2026-11-05--v99.md",
       "workArrangement": "unknown",
       "tags": [
@@ -83691,7 +83684,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-01T12:00:00.000Z",
-      "scrapedAt": "2026-12-01T13:12:07.294Z",
+      "scrapedAt": "2026-12-01T14:10:29.898Z",
       "excerpt": "via round11-cached--2026-11-05--v99.md",
       "workArrangement": "unknown",
       "tags": [
