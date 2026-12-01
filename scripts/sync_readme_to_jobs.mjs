@@ -110,7 +110,7 @@ function identKey(job) {
   return `${(job.company || "").toLowerCase().trim()}|${(job.title || "")
     .toLowerCase()
     .replace(/\s+/g, " ")
-    .trim()}`;
+    .trim()}|${cityOf(job.location)}`;
 }
 
 /**
