@@ -5,3 +5,6 @@ node_modules
 logs/
 __pycache__/
 *.pyc
+
+# Third-party job-board HTML can contain embedded Maps keys; never commit it.
+raw/builtin_job_11971031.html
