@@ -1,7 +1,7 @@
 {
  "status": {
   "GC Jobs (federal)": {
-   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31618B",
+   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31621B",
    "raw": 0
   },
   "RemoteOK": {
@@ -13,15 +13,15 @@
    "raw": 16
   },
   "Himalayas": {
-   "status": "p0:20/116430, p1:20/116318, p2:20/116430, p3:20/116430, p4:20/116430",
+   "status": "p0:20/118088, p1:20/118100, p2:20/118088, p3:20/118088, p4:20/118088",
    "raw": 0
   },
   "Jobboom (QC)": {
-   "status": "http 403, 6025B; http 403, 6067B",
+   "status": "http 403, 6046B; http 403, 6067B",
    "raw": 0
   },
   "We Work Remotely": {
-   "status": "http 200; http 200",
+   "status": "Timeout; http 200",
    "raw": 0
   },
   "Hacker News hiring": {
@@ -33,11 +33,11 @@
    "raw": 0
   },
   "Careerjet CA": {
-   "status": "Timeout; Timeout",
+   "status": "http 200; http 200",
    "raw": 0
   },
   "Jobrapido CA": {
-   "status": "http 403",
+   "status": "http 200, 0 SN links",
    "raw": 0
   },
   "Monster.ca": {
