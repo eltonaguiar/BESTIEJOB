@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: undated-recheck
+  group: bestiejob-main-write
   cancel-in-progress: false
 
 jobs:

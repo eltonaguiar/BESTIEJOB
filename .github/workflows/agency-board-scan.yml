@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: agency-board-scan
+  group: bestiejob-main-write
   cancel-in-progress: false
 jobs:
   scan:
