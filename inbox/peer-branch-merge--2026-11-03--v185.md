@@ -25,7 +25,6 @@ notes: 166 rows recovered from aicert-harvest-2026-11-03 / kilo-deep-scan-2026-1
 | 2026-11-01 | [Salesforce Platform Developer](https://www.adzuna.ca/details/5949004280) | Altus Group | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-11-01 | [Salesforce Administrator \/ Natural Health \/ Hybrid in Toronto \/ $60-75k Benefits](https://www.adzuna.ca/details/5948993217) | White Bay | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-11-01 | [Salesforce Business Analyst](https://www.adzuna.ca/details/5948973102) | Altus Group | Canada | via aicert-harvest-2026-11-03 |
-| 2026-11-01 | [Salesforce Revenue Cloud Architect](https://www.adzuna.ca/details/5949286084?utm_medium=api&utm_source=54ce986e) | CloudKettle Inc | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-31 | [Business Analyst - ServiceNow](https://www.adzuna.ca/details/5948025863) | Artech LLC | Ottawa, Ottawa region | via aicert-harvest-2026-11-03 |
 | 2026-10-31 | [ServiceNow Consultant - REMOTE](https://www.adzuna.ca/details/5948024837) | NTT DATA | Ottawa, Ottawa region | via aicert-harvest-2026-11-03 |
 | 2026-10-31 | [ServiceNow Developer- 26-16925](https://www.adzuna.ca/details/5948016541) | US Tech Solutions, Inc. | Ottawa, Ottawa region | via aicert-harvest-2026-11-03 |
