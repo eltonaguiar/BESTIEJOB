@@ -1,3 +1,4 @@
+<!-- merged 2026-12-02T185650Z: +7 new, 1 duplicate, version 2 -->
 | Posted | Role | Company | Location | URL |
 |---|---|---|---|---|
 | 2026-11-30 | Software Architect | HCLTech | Toronto, ON | https://www.linkedin.com/jobs/view/4496235319 |
