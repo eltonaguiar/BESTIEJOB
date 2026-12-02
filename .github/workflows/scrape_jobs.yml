@@ -20,7 +20,7 @@ on:
       - 'scripts/daily_job_scan.mjs'
 
 concurrency:
-  group: scrape-jobs
+  group: bestiejob-main-write
   cancel-in-progress: false
 
 jobs:
