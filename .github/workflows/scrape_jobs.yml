@@ -20,7 +20,7 @@ on:
       - 'scripts/daily_job_scan.mjs'
 
 concurrency:
-  group: scrape-jobs
+  group: bestiejob-main-write
   cancel-in-progress: false
 
 jobs:
@@ -74,7 +74,7 @@ jobs:
 
           JOB_COUNT=$(node -e "console.log(JSON.parse(require('fs').readFileSync('jobs.json','utf8')).jobs.length)")
           git commit -m "chore(jobs): daily scan refresh (${JOB_COUNT} listings, $(date -u +%Y-%m-%d))"
-          git push
+          bash .github/scripts/safe_push.sh
 
       - name: Deploy to FTP (optional)
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'

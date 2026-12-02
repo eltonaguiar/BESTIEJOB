@@ -110,13 +110,4 @@ jobs:
 
       - name: Push
         if: steps.commit.outputs.changed == '1'
-        run: |
-          set -euo pipefail
-          for attempt in 1 2 3 4 5; do
-            if git push; then exit 0; fi
-            echo "push rejected (attempt $attempt) — rebasing onto origin/main"
-            git fetch origin main
-            git rebase origin/main || { git rebase --abort; echo "rebase conflicted; failing loudly"; exit 1; }
-            sleep 15
-          done
-          exit 1
+        run: bash .github/scripts/safe_push.sh

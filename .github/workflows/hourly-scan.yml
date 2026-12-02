@@ -150,11 +150,4 @@ jobs:
           fi
           echo "deletion guard: ${DELETED:-0} staged deletion(s)"
           git commit -m "chore(jobs): hourly scan refresh (${JOB_COUNT} listings, $(date -u +%Y-%m-%dT%H:%M:%SZ))${MARK} [skip ci]"
-          # Peer agents push to main constantly, so a bare `git push` is rejected
-          # with "fetch first" and the whole run fails with the work stranded
-          # locally (run 41543335815, 2026-11-02). Rebase once and retry.
-          git push || {
-            echo "push rejected — rebasing onto origin/main and retrying"
-            git pull --rebase --autostash origin main
-            git push
-          }
+          bash .github/scripts/safe_push.sh
