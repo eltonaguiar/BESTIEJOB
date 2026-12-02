@@ -54,24 +54,4 @@ jobs:
             exit 0
           fi
           git commit -m "chore(scan): daily LinkedIn sweep $(date -u +%Y-%m-%d) [skip ci]"
-          for i in 1 2 3 4; do
-            git fetch -q origin main
-            git rebase -q origin/main || {
-              git checkout origin/main -- README.md
-              # The board holds more than 400 rows per family inside the 30-day
-              # window (2026-11-09: 757 ServiceNow / 794 Salesforce / 2,945
-              # other). A 400 cap silently archives live postings into
-              # README.BAK_*.md, so the cap must stay well above the real count.
-              python3 tools/jobs_merge_inbox.py --max-per-table 5000 --bump-inbox
-              python3 tools/build_site.py
-              git add README.md public inbox tools
-              GIT_EDITOR=true git rebase --continue
-            }
-            if git push -q origin HEAD:main; then
-              echo "pushed on attempt $i"
-              exit 0
-            fi
-            sleep 5
-          done
-          echo "::error::could not push after retries"
-          exit 1
+          bash .github/scripts/safe_push.sh

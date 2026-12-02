@@ -62,4 +62,4 @@ jobs:
           fi
 
           git commit -m "chore(jobs): monthly undated re-check promoted postings [skip ci]"
-          git push
+          bash .github/scripts/safe_push.sh
