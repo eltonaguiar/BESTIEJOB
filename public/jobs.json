@@ -15,43 +15,26 @@
     ],
     "location": "Toronto, ON",
     "dateFilter": "month",
-    "scrapedAt": "2026-12-02T08:11:04.699Z",
-    "generatedAt": "2026-12-02T08:11:04.699Z",
+    "scrapedAt": "2026-12-02T09:09:07.359Z",
+    "generatedAt": "2026-12-02T09:09:07.359Z",
     "total": 4626,
-    "newThisScan": 540,
-    "retainedFromPrevious": 4118,
+    "newThisScan": 512,
+    "retainedFromPrevious": 4147,
     "sources": {
       "smartrecruiters": 9,
-      "workday": 5,
+      "workday": 1,
       "greenhouse": 7,
-      "linkedin": 294,
+      "linkedin": 270,
       "remoteok": 4,
       "remotive": 6,
       "adzuna": 215
     },
     "primaryCounts": {
       "servicenow": 1059,
-      "salesforce": 3441
+      "salesforce": 3442
     }
   },
   "jobs": [
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/servicenow-specialist-lead-at-jade-global-4497259228",
-      "source": "linkedin",
-      "company": "Jade Global",
-      "title": "ServiceNow Specialist / Lead",
-      "location": "Toronto, Ontario, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/servicenow-specialist-lead-at-jade-global-4497259228",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-02T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "ServiceNow administrator · LinkedIn guest search (last 24h)",
-      "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
-      ]
-    },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/junior-servicenow-developer-at-ledcor-4497261124",
       "source": "linkedin",
@@ -62,12 +45,33 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-02T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "ServiceNow developer · LinkedIn guest search (last 24h)",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/servicenow-specialist-lead-at-jade-global-4497259228",
+      "source": "linkedin",
+      "company": "Jade Global",
+      "title": "ServiceNow Specialist / Lead",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-specialist-lead-at-jade-global-4497259228",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-02T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow administrator · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "servicenow"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/senior-product-manager-salesforce-at-unified-procurement-services-team-upst-4497272616",
@@ -117,13 +121,15 @@
       "employmentType": "full-time",
       "salary": null,
       "postedDate": "2026-12-01T20:23:25.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Job Type: Permanent Work Model: Remote Reference code: 135342 Primary Location: Toronto, ON All Available Locations: Toronto, ON; Ottawa, ON Our Purpose At Deloitte, our Purpose is to make an impact that matters. We exist to inspire and help our people, organizations, communities, and countries to thrive by building a ",
       "workArrangement": "remote",
       "tags": [
         "servicenow",
         "itam"
       ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown",
       "alternates": [
         {
           "source": "linkedin",
@@ -161,12 +167,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T13:08:58.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "",
       "workArrangement": "remote",
       "tags": [
         "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "live"
     },
     {
       "id": "adzuna:adzuna.ca/details/5984970656",
@@ -411,7 +419,9 @@
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "live"
     },
     {
       "id": "workday:moneris.wd3.myworkdayjobs.com/en-us/moneris/job/toronto/analyst--configuration-management_jr106136-1",
@@ -434,8 +444,15 @@
           "source": "linkedin",
           "url": "https://ca.linkedin.com/jobs/view/analyst-configuration-management-at-moneris-4495112236",
           "label": "linkedin"
+        },
+        {
+          "source": "linkedin",
+          "url": "https://ca.linkedin.com/jobs/view/analyst-configuration-management-at-moneris-4495112236",
+          "label": "linkedin"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "live"
     },
     {
       "id": "adzuna:adzuna.ca/land/ad/5984647979",
@@ -451,13 +468,15 @@
         "currency": "CAD"
       },
       "postedDate": "2026-12-01T08:04:39.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce Industries Cloud Architect (Remote) Duties, responsibilities and tasks of the employee in the role of Salesforce Industries Cloud Architect are as follows: In this role, the Employee will be responsible for leading the architecture, implementation, configuration, customization, and maintenance of Salesforce ",
       "workArrangement": "remote",
       "tags": [
         "salesforce",
         "devops"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "adzuna:adzuna.ca/land/ad/5984647973",
@@ -473,13 +492,15 @@
         "currency": "CAD"
       },
       "postedDate": "2026-12-01T08:04:39.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce Revenue Cloud Architect (Remote) Duties, responsibilities and tasks of the employee in the role of Salesforce Revenue Cloud Architect are as follows: In this role, the Employee will be responsible for leading the architecture, implementation, configuration, customization, and maintenance of Salesforce Revenu",
       "workArrangement": "remote",
       "tags": [
         "salesforce",
         "devops"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "adzuna:adzuna.ca/land/ad/5984647890",
@@ -495,12 +516,14 @@
         "currency": "CAD"
       },
       "postedDate": "2026-12-01T08:04:38.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Senior Salesforce Business Analyst (Remote) Ateko is seeking a Senior Salesforce Business Analyst to work with our clients; understanding their business needs and translating them into functional and technical requirements. Location Halifax, NS (Hybrid/Remote) or Remote within Canada Why Join Us At Ateko you’ll work on",
       "workArrangement": "remote",
       "tags": [
         "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "adzuna:adzuna.ca/details/5984624786",
@@ -554,12 +577,14 @@
         "currency": "CAD"
       },
       "postedDate": "2026-12-01T05:56:29.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Job Responsibility: Job Title: Lead Python Developer Job Location: Toronto, ON (2 days/week onsite) Key Technology: Python, Jenkins, Terraform, Nexus / Artifactory, Docker/Kubernetes Physical Requirements: Prolonged periods of remaining stationary at a desk and working on a computer Must be able to lift to 15 lbs., as ",
       "workArrangement": "remote",
       "tags": [
         "python"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "adzuna:adzuna.ca/details/5984428887",
@@ -654,12 +679,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow developer · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
         "servicenow"
       ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown",
       "alternates": [
         {
           "source": "adzuna",
@@ -672,6 +699,25 @@
           "label": "adzuna"
         }
       ]
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/servicenow-developer-irm-security-operations-deloitte-global-technology-at-deloitte-4496765778",
+      "source": "linkedin",
+      "company": "Deloitte",
+      "title": "ServiceNow Developer, IRM & Security Operations, Deloitte Global Technology",
+      "location": "Ottawa, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-developer-irm-security-operations-deloitte-global-technology-at-deloitte-4496765778",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "ServiceNow developer · LinkedIn guest search",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "workday:bmo.wd3.myworkdayjobs.com/en-us/external/job/toronto-on-can/servicenow-cmdb-administrator_r260030992",
@@ -699,8 +745,20 @@
           "source": "adzuna",
           "url": "https://www.adzuna.ca/details/5983727388",
           "label": "adzuna"
+        },
+        {
+          "source": "linkedin",
+          "url": "https://ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+          "label": "linkedin"
+        },
+        {
+          "source": "adzuna",
+          "url": "https://www.adzuna.ca/details/5983727388",
+          "label": "adzuna"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "live"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496767711",
@@ -712,12 +770,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow administrator · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
         "servicenow"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496766755",
@@ -729,12 +789,34 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow administrator · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
         "servicenow"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/lead-specialist-servicenow-cmdb-solution-architect-deloitte-global-technology-at-deloitte-4496759924",
+      "source": "linkedin",
+      "company": "Deloitte",
+      "title": "Lead Specialist, ServiceNow CMDB Solution Architect, Deloitte Global Technology",
+      "location": "Ottawa, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/lead-specialist-servicenow-cmdb-solution-architect-deloitte-global-technology-at-deloitte-4496759924",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "ServiceNow architect · LinkedIn guest search",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow",
+        "itam"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "live"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/salesforce-administrator-sfmc-%2b-data-cloud-natural-health-hybrid-in-toronto-%2460-75k-%2b-benefits-at-white-bay-4496693008",
@@ -746,12 +828,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce administrator · LinkedIn guest search",
       "workArrangement": "hybrid",
       "tags": [
         "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "live"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/salesforce-delivery-leader-architect-at-deloitte-4496768604",
@@ -763,12 +847,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce architect · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
       ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "live",
       "alternates": [
         {
           "source": "adzuna",
@@ -787,12 +873,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce architect · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/salesforce-delivery-leader-architect-at-deloitte-4496765736",
@@ -804,189 +892,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce architect · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ]
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/conseiller-principal-ou-conseill%c3%a8re-principale-itom-servicenow-at-deloitte-4496638227",
-      "source": "linkedin",
-      "company": "Deloitte",
-      "title": "Conseiller principal ou conseillère principale, ITOM, ServiceNow",
-      "location": "Burlington, Ontario, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/conseiller-principal-ou-conseill%C3%A8re-principale-itom-servicenow-at-deloitte-4496638227",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "ServiceNow developer · LinkedIn guest search (last 24h)",
-      "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
-      ]
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/servicenow-developer-irm-security-operations-deloitte-global-technology-at-deloitte-4496765778",
-      "source": "linkedin",
-      "company": "Deloitte",
-      "title": "ServiceNow Developer, IRM & Security Operations, Deloitte Global Technology",
-      "location": "Ottawa, Ontario, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/servicenow-developer-irm-security-operations-deloitte-global-technology-at-deloitte-4496765778",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "ServiceNow developer · LinkedIn guest search (last 24h)",
-      "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
-      ]
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/servicenow-developer-irm-security-operations-deloitte-global-technology-at-deloitte-4496761866",
-      "source": "linkedin",
-      "company": "Deloitte",
-      "title": "ServiceNow Developer, IRM & Security Operations, Deloitte Global Technology",
-      "location": "Calgary, Alberta, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/servicenow-developer-irm-security-operations-deloitte-global-technology-at-deloitte-4496761866",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "ServiceNow developer · LinkedIn guest search (last 24h)",
-      "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
-      ]
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/servicenow-developer-irm-security-operations-deloitte-global-technology-at-deloitte-4496761865",
-      "source": "linkedin",
-      "company": "Deloitte",
-      "title": "ServiceNow Developer, IRM & Security Operations, Deloitte Global Technology",
-      "location": "Vancouver, British Columbia, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/servicenow-developer-irm-security-operations-deloitte-global-technology-at-deloitte-4496761865",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "ServiceNow developer · LinkedIn guest search (last 24h)",
-      "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
-      ]
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496778055",
-      "source": "linkedin",
-      "company": "Deloitte",
-      "title": "Senior Consultant, ServiceNow Platform - Deloitte Technology Canada (DTC), Platform Team",
-      "location": "Ottawa, Ontario, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496778055",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "ServiceNow developer · LinkedIn guest search (last 24h)",
-      "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
-      ]
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496777061",
-      "source": "linkedin",
-      "company": "Deloitte",
-      "title": "Senior Consultant, ServiceNow Platform - Deloitte Technology Canada (DTC), Platform Team",
-      "location": "Moncton, New Brunswick, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496777061",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "ServiceNow developer · LinkedIn guest search (last 24h)",
-      "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
-      ]
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496772381",
-      "source": "linkedin",
-      "company": "Deloitte",
-      "title": "Senior Consultant, ServiceNow Platform - Deloitte Technology Canada (DTC), Platform Team",
-      "location": "Halifax, Nova Scotia, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496772381",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "ServiceNow developer · LinkedIn guest search (last 24h)",
-      "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
-      ]
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496783002",
-      "source": "linkedin",
-      "company": "Deloitte",
-      "title": "Senior Consultant, ServiceNow Platform - Deloitte Technology Canada (DTC), Platform Team",
-      "location": "Saskatoon, Saskatchewan, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496783002",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "ServiceNow developer · LinkedIn guest search (last 24h)",
-      "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
-      ]
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/cmdb-consultant-at-spectraforce-4492200627",
-      "source": "linkedin",
-      "company": "SPECTRAFORCE",
-      "title": "CMDB Consultant",
-      "location": "Toronto, Ontario, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/cmdb-consultant-at-spectraforce-4492200627",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "ServiceNow administrator · LinkedIn guest search (last 24h)",
-      "workArrangement": "unknown",
-      "tags": [
-        "itam"
-      ]
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/technical-delivery-mgr-servicenow-irm-sec-ops-deloitte-global-technology-at-deloitte-4496764759",
-      "source": "linkedin",
-      "company": "Deloitte",
-      "title": "Technical Delivery Mgr, ServiceNow IRM/Sec Ops, Deloitte Global Technology",
-      "location": "Toronto, Ontario, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/technical-delivery-mgr-servicenow-irm-sec-ops-deloitte-global-technology-at-deloitte-4496764759",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "ServiceNow consultant · LinkedIn guest search (last 24h)",
-      "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
       ],
-      "alternates": [
-        {
-          "source": "adzuna",
-          "url": "https://www.adzuna.ca/details/5975652935",
-          "label": "adzuna"
-        }
-      ]
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "live"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/consultant-senior-consultant-service-now-at-kpmg-canada-4377539863",
@@ -998,12 +911,166 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "ServiceNow consultant · LinkedIn guest search (last 24h)",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "ServiceNow developer · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "servicenow"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "live"
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/servicenow-architect-ftr-burnaby-remote-at-ntt-data-north-america-4413562749",
+      "source": "linkedin",
+      "company": "NTT DATA North America",
+      "title": "ServiceNow Architect - FTR - Burnaby (remote)",
+      "location": "Burnaby, British Columbia, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-architect-ftr-burnaby-remote-at-ntt-data-north-america-4413562749",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "ServiceNow developer · LinkedIn guest search (last 24h)",
+      "workArrangement": "remote",
+      "tags": [
+        "servicenow"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "live"
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/conseiller-principal-ou-conseill%c3%a8re-principale-itom-servicenow-at-deloitte-4496623753",
+      "source": "linkedin",
+      "company": "Deloitte",
+      "title": "Conseiller principal ou conseillère principale, ITOM, ServiceNow",
+      "location": "Edmonton, Alberta, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/conseiller-principal-ou-conseill%C3%A8re-principale-itom-servicenow-at-deloitte-4496623753",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "ServiceNow developer · LinkedIn guest search (last 24h)",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/conseiller-principal-ou-conseill%c3%a8re-principale-itom-servicenow-at-deloitte-4496638227",
+      "source": "linkedin",
+      "company": "Deloitte",
+      "title": "Conseiller principal ou conseillère principale, ITOM, ServiceNow",
+      "location": "Burlington, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/conseiller-principal-ou-conseill%C3%A8re-principale-itom-servicenow-at-deloitte-4496638227",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "ServiceNow administrator · LinkedIn guest search (last 24h)",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "live"
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496783002",
+      "source": "linkedin",
+      "company": "Deloitte",
+      "title": "Senior Consultant, ServiceNow Platform - Deloitte Technology Canada (DTC), Platform Team",
+      "location": "Saskatoon, Saskatchewan, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496783002",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "ServiceNow administrator · LinkedIn guest search (last 24h)",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496778055",
+      "source": "linkedin",
+      "company": "Deloitte",
+      "title": "Senior Consultant, ServiceNow Platform - Deloitte Technology Canada (DTC), Platform Team",
+      "location": "Ottawa, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496778055",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "ServiceNow administrator · LinkedIn guest search (last 24h)",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "live"
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496777061",
+      "source": "linkedin",
+      "company": "Deloitte",
+      "title": "Senior Consultant, ServiceNow Platform - Deloitte Technology Canada (DTC), Platform Team",
+      "location": "Moncton, New Brunswick, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496777061",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "ServiceNow administrator · LinkedIn guest search (last 24h)",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496772381",
+      "source": "linkedin",
+      "company": "Deloitte",
+      "title": "Senior Consultant, ServiceNow Platform - Deloitte Technology Canada (DTC), Platform Team",
+      "location": "Halifax, Nova Scotia, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496772381",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "ServiceNow administrator · LinkedIn guest search (last 24h)",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "live"
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/cmdb-consultant-at-spectraforce-4492200627",
+      "source": "linkedin",
+      "company": "SPECTRAFORCE",
+      "title": "CMDB Consultant",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/cmdb-consultant-at-spectraforce-4492200627",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "ServiceNow consultant · LinkedIn guest search (last 24h)",
+      "workArrangement": "unknown",
+      "tags": [
+        "itam"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "live"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/conseiller-principal-ou-conseill%c3%a8re-principale-itom-servicenow-at-deloitte-4496625723",
@@ -1015,12 +1082,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow consultant · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "servicenow"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "live"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496766754",
@@ -1032,12 +1101,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow consultant · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "servicenow"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/salesforce-developer-at-pacer-group-4494875074",
@@ -1049,12 +1120,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce developer · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/sr-salesforce-developer-%e2%80%93-financial-services-cloud-at-sagen-4480274599",
@@ -1066,12 +1139,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce developer · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "live"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/senior-salesforce-developer-at-cgi-4408542861",
@@ -1083,12 +1158,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce developer · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "readme:builtintoronto.com/job/sr-salesforce-developer/12147425",
@@ -1151,12 +1228,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce developer · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "workday:moneris.wd3.myworkdayjobs.com/en-us/moneris/job/toronto/principle-software-developer_jr106006-2",
@@ -1189,6 +1268,11 @@
           "source": "linkedin",
           "url": "https://ca.linkedin.com/jobs/view/principle-salesforce-developer-at-moneris-4466619394",
           "label": "linkedin"
+        },
+        {
+          "source": "linkedin",
+          "url": "https://ca.linkedin.com/jobs/view/principle-salesforce-developer-at-moneris-4466619394",
+          "label": "linkedin"
         }
       ],
       "verifiedAt": "2026-12-02T07:14:51.585006+00:00",
@@ -1204,12 +1288,33 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce developer · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/sr-salesforce-developer-at-genesys-4487972526",
+      "source": "linkedin",
+      "company": "Genesys",
+      "title": "Sr. Salesforce Developer",
+      "location": "Quebec, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/sr-salesforce-developer-at-genesys-4487972526",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "Salesforce developer · LinkedIn guest search (last 24h)",
+      "workArrangement": "unknown",
+      "tags": [
+        "salesforce"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/senior-salesforce-developer-apex-performance-data-cloud-at-astek-4496623397",
@@ -1221,12 +1326,71 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce developer · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/sr-salesforce-developer-at-genesys-4487973509",
+      "source": "linkedin",
+      "company": "Genesys",
+      "title": "Sr. Salesforce Developer",
+      "location": "Alberta, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/sr-salesforce-developer-at-genesys-4487973509",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "Salesforce developer · LinkedIn guest search (last 24h)",
+      "workArrangement": "unknown",
+      "tags": [
+        "salesforce"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "live"
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/sr-salesforce-developer-at-genesys-4487961716",
+      "source": "linkedin",
+      "company": "Genesys",
+      "title": "Sr. Salesforce Developer",
+      "location": "British Columbia, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/sr-salesforce-developer-at-genesys-4487961716",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "Salesforce developer · LinkedIn guest search (last 24h)",
+      "workArrangement": "unknown",
+      "tags": [
+        "salesforce"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/sr-salesforce-developer-at-genesys-4487963660",
+      "source": "linkedin",
+      "company": "Genesys",
+      "title": "Sr. Salesforce Developer",
+      "location": "Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/sr-salesforce-developer-at-genesys-4487963660",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "Salesforce developer · LinkedIn guest search (last 24h)",
+      "workArrangement": "unknown",
+      "tags": [
+        "salesforce"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/senior-salesforce-developer-at-webflow-4488879234",
@@ -1238,29 +1402,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce developer · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ]
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/technical-salesforce-associate-bilingual-fr-en-at-pwc-canada-4496718976",
-      "source": "linkedin",
-      "company": "PwC Canada",
-      "title": "Technical Salesforce Associate (Bilingual FR/EN)",
-      "location": "Montreal, Quebec, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/technical-salesforce-associate-bilingual-fr-en-at-pwc-canada-4496718976",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "Salesforce developer · LinkedIn guest search (last 24h)",
-      "workArrangement": "unknown",
-      "tags": [
-        "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/salesforce-delivery-analyst-at-mckesson-4496722640",
@@ -1272,12 +1421,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce administrator · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/senior-consultant-salesforce-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496766701",
@@ -1289,12 +1440,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce administrator · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/senior-consultant-salesforce-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496769513",
@@ -1306,12 +1459,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce administrator · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/salesforce-data-migration-specialist-at-tamanna-technology-4496771665",
@@ -1323,12 +1478,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce administrator · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/senior-bsa-data-migration-specialist-salesforce-at-tamanna-technology-4494413021",
@@ -1340,12 +1497,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce administrator · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/salesforce-developer-digital-customer-future-opportunities-at-deloitte-4496763758",
@@ -1357,12 +1516,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce administrator · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/senior-consultant-salesforce-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496762782",
@@ -1374,12 +1535,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce administrator · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/senior-consultant-salesforce-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496769509",
@@ -1391,12 +1554,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce administrator · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/senior-consultant-salesforce-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496765754",
@@ -1408,12 +1573,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce administrator · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/senior-consultant-salesforce-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496758967",
@@ -1425,12 +1592,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce administrator · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "live"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/leader-principal-ou-leader-principale-architecte-salesforce-at-deloitte-4496645035",
@@ -1442,12 +1611,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce consultant · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
       ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown",
       "alternates": [
         {
           "source": "adzuna",
@@ -1466,12 +1637,14 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce consultant · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/senior-consultant-salesforce-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496762786",
@@ -1483,80 +1656,199 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce consultant · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/senior-manager-servicenow-operate-at-deloitte-4496773374",
+      "source": "linkedin",
+      "company": "Deloitte",
+      "title": "Senior Manager, ServiceNow - Operate",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/senior-manager-servicenow-operate-at-deloitte-4496773374",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "ServiceNow ITSM · LinkedIn guest search (last 24h)",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown",
+      "alternates": [
+        {
+          "source": "adzuna",
+          "url": "https://www.adzuna.ca/details/5978947834",
+          "label": "adzuna"
+        }
       ]
     },
     {
-      "id": "linkedin:ca.linkedin.com/jobs/view/sr-salesforce-developer-at-genesys-4487972526",
+      "id": "linkedin:ca.linkedin.com/jobs/view/technical-delivery-mgr-servicenow-irm-sec-ops-deloitte-global-technology-at-deloitte-4496764759",
       "source": "linkedin",
-      "company": "Genesys",
-      "title": "Sr. Salesforce Developer",
-      "location": "Quebec, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/sr-salesforce-developer-at-genesys-4487972526",
+      "company": "Deloitte",
+      "title": "Technical Delivery Mgr, ServiceNow IRM/Sec Ops, Deloitte Global Technology",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/technical-delivery-mgr-servicenow-irm-sec-ops-deloitte-global-technology-at-deloitte-4496764759",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "ServiceNow ITSM · LinkedIn guest search (last 24h)",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown",
+      "alternates": [
+        {
+          "source": "adzuna",
+          "url": "https://www.adzuna.ca/details/5975652935",
+          "label": "adzuna"
+        }
+      ]
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496773367",
+      "source": "linkedin",
+      "company": "Deloitte",
+      "title": "Senior Consultant, ServiceNow Platform - Deloitte Technology Canada (DTC), Platform Team",
+      "location": "Saint John, New Brunswick, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496773367",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "ServiceNow platform · LinkedIn guest search (last 24h)",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/technical-salesforce-senior-associate-bilingual-fr-en-at-pwc-canada-4496733225",
+      "source": "linkedin",
+      "company": "PwC Canada",
+      "title": "Technical Salesforce Senior Associate (Bilingual FR/EN)",
+      "location": "Montreal, Quebec, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/technical-salesforce-senior-associate-bilingual-fr-en-at-pwc-canada-4496733225",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "Salesforce technical · LinkedIn guest search (last 24h)",
+      "workArrangement": "unknown",
+      "tags": [
+        "salesforce"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/technical-salesforce-associate-bilingual-fr-en-at-pwc-canada-4496718976",
+      "source": "linkedin",
+      "company": "PwC Canada",
+      "title": "Technical Salesforce Associate (Bilingual FR/EN)",
+      "location": "Montreal, Quebec, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/technical-salesforce-associate-bilingual-fr-en-at-pwc-canada-4496718976",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "Salesforce technical · LinkedIn guest search (last 24h)",
+      "workArrangement": "unknown",
+      "tags": [
+        "salesforce"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/senior-back-end-email-developer-salesforce-marketing-cloud-at-intact-4487995054",
+      "source": "linkedin",
+      "company": "Intact",
+      "title": "Senior Back-End Email Developer (Salesforce Marketing Cloud)",
+      "location": "Montreal, Quebec, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/senior-back-end-email-developer-salesforce-marketing-cloud-at-intact-4487995054",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "CRM developer · LinkedIn guest search (last 24h)",
+      "workArrangement": "unknown",
+      "tags": [
+        "salesforce"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/d%c3%a9veloppeur-euse-principal-e-en-d%c3%a9veloppement-de-courriels-dorsaux-salesforce-marketing-cloud-at-intact-4487983304",
+      "source": "linkedin",
+      "company": "Intact",
+      "title": "Développeur(euse) principal(e) en développement de courriels dorsaux (Salesforce Marketing Cloud)",
+      "location": "Montreal, Quebec, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/d%C3%A9veloppeur-euse-principal-e-en-d%C3%A9veloppement-de-courriels-dorsaux-salesforce-marketing-cloud-at-intact-4487983304",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "CRM developer · LinkedIn guest search (last 24h)",
+      "workArrangement": "unknown",
+      "tags": [
+        "salesforce"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/servicenow-developer-irm-security-operations-deloitte-global-technology-at-deloitte-4496761866",
+      "source": "linkedin",
+      "company": "Deloitte",
+      "title": "ServiceNow Developer, IRM & Security Operations, Deloitte Global Technology",
+      "location": "Calgary, Alberta, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-developer-irm-security-operations-deloitte-global-technology-at-deloitte-4496761866",
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
       "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "Salesforce CPQ · LinkedIn guest search (last 24h)",
+      "excerpt": "ServiceNow developer · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
-        "salesforce"
-      ]
+        "servicenow"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
-      "id": "linkedin:ca.linkedin.com/jobs/view/sr-salesforce-developer-at-genesys-4487973509",
+      "id": "linkedin:ca.linkedin.com/jobs/view/servicenow-developer-irm-security-operations-deloitte-global-technology-at-deloitte-4496761865",
       "source": "linkedin",
-      "company": "Genesys",
-      "title": "Sr. Salesforce Developer",
-      "location": "Alberta, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/sr-salesforce-developer-at-genesys-4487973509",
+      "company": "Deloitte",
+      "title": "ServiceNow Developer, IRM & Security Operations, Deloitte Global Technology",
+      "location": "Vancouver, British Columbia, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-developer-irm-security-operations-deloitte-global-technology-at-deloitte-4496761865",
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-12-01T00:00:00.000Z",
       "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "Salesforce CPQ · LinkedIn guest search (last 24h)",
+      "excerpt": "ServiceNow developer · LinkedIn guest search (last 24h)",
       "workArrangement": "unknown",
       "tags": [
-        "salesforce"
-      ]
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/sr-salesforce-developer-at-genesys-4487963660",
-      "source": "linkedin",
-      "company": "Genesys",
-      "title": "Sr. Salesforce Developer",
-      "location": "Ontario, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/sr-salesforce-developer-at-genesys-4487963660",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "Salesforce CPQ · LinkedIn guest search (last 24h)",
-      "workArrangement": "unknown",
-      "tags": [
-        "salesforce"
-      ]
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/sr-salesforce-developer-at-genesys-4487961716",
-      "source": "linkedin",
-      "company": "Genesys",
-      "title": "Sr. Salesforce Developer",
-      "location": "British Columbia, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/sr-salesforce-developer-at-genesys-4487961716",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "Salesforce CPQ · LinkedIn guest search (last 24h)",
-      "workArrangement": "unknown",
-      "tags": [
-        "salesforce"
-      ]
+        "servicenow"
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/senior-manager-servicenow-operate-at-deloitte-4496783013",
@@ -1573,7 +1865,9 @@
       "workArrangement": "unknown",
       "tags": [
         "servicenow"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/conseiller-principal-ou-conseill%c3%a8re-principale-itom-servicenow-at-deloitte-4496635407",
@@ -1590,24 +1884,9 @@
       "workArrangement": "unknown",
       "tags": [
         "servicenow"
-      ]
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/conseiller-principal-ou-conseill%c3%a8re-principale-itom-servicenow-at-deloitte-4496623753",
-      "source": "linkedin",
-      "company": "Deloitte",
-      "title": "Conseiller principal ou conseillère principale, ITOM, ServiceNow",
-      "location": "Edmonton, Alberta, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/conseiller-principal-ou-conseill%C3%A8re-principale-itom-servicenow-at-deloitte-4496623753",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "ServiceNow ITSM · LinkedIn guest search (last 24h)",
-      "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/conseiller-principal-ou-conseill%c3%a8re-principale-itom-servicenow-at-deloitte-4496628670",
@@ -1624,24 +1903,9 @@
       "workArrangement": "unknown",
       "tags": [
         "servicenow"
-      ]
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/servicenow-architect-ftr-burnaby-remote-at-ntt-data-north-america-4413562749",
-      "source": "linkedin",
-      "company": "NTT DATA North America",
-      "title": "ServiceNow Architect - FTR - Burnaby (remote)",
-      "location": "Burnaby, British Columbia, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/servicenow-architect-ftr-burnaby-remote-at-ntt-data-north-america-4413562749",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "ServiceNow ITSM · LinkedIn guest search (last 24h)",
-      "workArrangement": "remote",
-      "tags": [
-        "servicenow"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/conseiller-principal-ou-conseill%c3%a8re-principale-itom-servicenow-at-deloitte-4496631469",
@@ -1658,7 +1922,9 @@
       "workArrangement": "unknown",
       "tags": [
         "servicenow"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/servicenow-technical-consultant-at-agility-it-4496774586",
@@ -1675,94 +1941,8 @@
       "workArrangement": "unknown",
       "tags": [
         "servicenow"
-      ]
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496773367",
-      "source": "linkedin",
-      "company": "Deloitte",
-      "title": "Senior Consultant, ServiceNow Platform - Deloitte Technology Canada (DTC), Platform Team",
-      "location": "Saint John, New Brunswick, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4496773367",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "ServiceNow platform · LinkedIn guest search (last 24h)",
-      "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
-      ]
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/technical-salesforce-senior-associate-bilingual-fr-en-at-pwc-canada-4496733225",
-      "source": "linkedin",
-      "company": "PwC Canada",
-      "title": "Technical Salesforce Senior Associate (Bilingual FR/EN)",
-      "location": "Montreal, Quebec, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/technical-salesforce-senior-associate-bilingual-fr-en-at-pwc-canada-4496733225",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "Salesforce technical · LinkedIn guest search (last 24h)",
-      "workArrangement": "unknown",
-      "tags": [
-        "salesforce"
-      ]
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/senior-back-end-email-developer-salesforce-marketing-cloud-at-intact-4487995054",
-      "source": "linkedin",
-      "company": "Intact",
-      "title": "Senior Back-End Email Developer (Salesforce Marketing Cloud)",
-      "location": "Montreal, Quebec, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/senior-back-end-email-developer-salesforce-marketing-cloud-at-intact-4487995054",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "CRM developer · LinkedIn guest search (last 24h)",
-      "workArrangement": "unknown",
-      "tags": [
-        "salesforce"
-      ]
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/d%c3%a9veloppeur-euse-principal-e-en-d%c3%a9veloppement-de-courriels-dorsaux-salesforce-marketing-cloud-at-intact-4487983304",
-      "source": "linkedin",
-      "company": "Intact",
-      "title": "Développeur(euse) principal(e) en développement de courriels dorsaux (Salesforce Marketing Cloud)",
-      "location": "Montreal, Quebec, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/d%C3%A9veloppeur-euse-principal-e-en-d%C3%A9veloppement-de-courriels-dorsaux-salesforce-marketing-cloud-at-intact-4487983304",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
-      "excerpt": "CRM developer · LinkedIn guest search (last 24h)",
-      "workArrangement": "unknown",
-      "tags": [
-        "salesforce"
-      ]
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/lead-specialist-servicenow-cmdb-solution-architect-deloitte-global-technology-at-deloitte-4496759924",
-      "source": "linkedin",
-      "company": "Deloitte",
-      "title": "Lead Specialist, ServiceNow CMDB Solution Architect, Deloitte Global Technology",
-      "location": "Ottawa, Ontario, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/lead-specialist-servicenow-cmdb-solution-architect-deloitte-global-technology-at-deloitte-4496759924",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T07:13:46.998Z",
-      "excerpt": "ServiceNow architect · LinkedIn guest search",
-      "workArrangement": "unknown",
-      "tags": [
-        "servicenow",
-        "itam"
       ],
-      "verifiedAt": "2026-12-02T07:14:51.585006+00:00",
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
       "verifyState": "live"
     },
     {
@@ -1818,42 +1998,6 @@
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ],
-      "verifiedAt": "2026-12-02T07:14:51.585006+00:00",
-      "verifyState": "unknown"
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/senior-manager-servicenow-operate-at-deloitte-4496773374",
-      "source": "linkedin",
-      "company": "Deloitte",
-      "title": "Senior Manager, ServiceNow - Operate",
-      "location": "Toronto, Ontario, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/senior-manager-servicenow-operate-at-deloitte-4496773374",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-01T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T06:16:50.859Z",
-      "excerpt": "ServiceNow ITSM · LinkedIn guest search (last 24h)",
-      "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
-      ],
-      "alternates": [
-        {
-          "source": "adzuna",
-          "url": "https://www.adzuna.ca/details/5978947834",
-          "label": "adzuna"
-        },
-        {
-          "source": "adzuna",
-          "url": "https://www.adzuna.ca/details/5978947834",
-          "label": "adzuna"
-        },
-        {
-          "source": "adzuna",
-          "url": "https://www.adzuna.ca/details/5978947834",
-          "label": "adzuna"
-        }
       ],
       "verifiedAt": "2026-12-02T07:14:51.585006+00:00",
       "verifyState": "unknown"
@@ -2123,13 +2267,15 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T23:16:17.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Technical Lead – ServiceNow ITSM, ITOM, CMDB & SecOps 10-15 Years Roles and Responsibilities: The person will be responsible for leading ServiceNow technical delivery and application management, with expert-level hands-on ownership across ITSM, ITOM, CMDB, SecOps and related platform capabilities. The role requires str",
       "workArrangement": "unknown",
       "tags": [
         "servicenow",
         "itam"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "adzuna:adzuna.ca/details/5983884464",
@@ -2141,13 +2287,15 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T23:16:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Solution Architect – ServiceNow, ITSM, ITOM, CMDB & SecOps Experience Required: 10-15 Years Roles and Responsibilities: The person will be responsible for the end-to-end ServiceNow solution architecture, with expert-level ownership across ITSM, ITOM, CMDB, SecOps and related platform capabilities. The role requires the",
       "workArrangement": "unknown",
       "tags": [
         "servicenow",
         "itam"
-      ]
+      ],
+      "verifiedAt": "2026-12-02T09:10:11.396259+00:00",
+      "verifyState": "unknown"
     },
     {
       "id": "adzuna:adzuna.ca/details/5983727164",
@@ -2408,7 +2556,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T12:00:00.000Z",
-      "scrapedAt": "2026-12-02T07:15:51.050Z",
+      "scrapedAt": "2026-12-02T09:11:17.710Z",
       "excerpt": "via linkedin-guest--2026-12-01--v1.md",
       "workArrangement": "unknown",
       "tags": [
@@ -2425,7 +2573,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T05:56:13.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Job Responsibility: Responsibilities: ServiceNow Development: Design and develop custom applications, modules, workflows, and configurations on the ServiceNow platform. Implement ServiceNow solutions integrating with TMF APIs and other external systems using Integration Hub. Develop and maintain Service Catalogs, Servi",
       "workArrangement": "unknown",
       "tags": [
@@ -2522,7 +2670,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow developer · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -2539,7 +2687,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow developer · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -2556,7 +2704,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow administrator · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -2573,7 +2721,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow administrator · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -2590,7 +2738,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow administrator · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -2607,7 +2755,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow architect · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -2624,7 +2772,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow architect · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -2704,7 +2852,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce administrator · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -2721,7 +2869,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-30T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce administrator · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -3219,7 +3367,7 @@
       "employmentType": "full-time",
       "salary": null,
       "postedDate": "2026-11-29T20:29:12.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Job Type: Permanent Work Model: Hybrid Reference code: 136060 Primary Location: Toronto, ON All Available Locations: Toronto, ON Our Purpose At Deloitte, our Purpose is to make an impact that matters. We exist to inspire and help our people, organizations, communities, and countries to thrive by building a better futur",
       "workArrangement": "hybrid",
       "tags": [
@@ -3248,7 +3396,7 @@
       "employmentType": "unknown",
       "salary": "$3.5k–$5k/month",
       "postedDate": "2026-11-29T18:56:57.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our Senior AI & Design Lead to turn product",
       "workArrangement": "unknown",
       "tags": [
@@ -3305,7 +3453,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-29T08:50:30.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Job Description Job Description Job Title: Data Analyst / Data Product Analyst Location: Edmonton, AB (Remote within Canada) Job Type: Contract Duration: 9 Months \\n Pay Rate: CAD $38–$48 per hour \\n Note: This job doesn't offer any benefits. \\n Position Overview \\n We are seeking a Data Product Analyst to develop and ",
       "workArrangement": "remote",
       "tags": [
@@ -3343,7 +3491,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-29T08:45:05.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Job Description Job Description Our client is a global flooring manufacturing company with an office in Montreal. They are looking to add a Salesforce Administrator to their newly formed Salesforce Team. In this role the successful candidate will work closely within the team to support the Salesforce Sales, Service, SF",
       "workArrangement": "unknown",
       "tags": [
@@ -3360,7 +3508,7 @@
       "employmentType": "contract",
       "salary": null,
       "postedDate": "2026-11-29T08:33:34.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Job Description Job Description Title - Software Developer - Full Stack \\nLocation – Toronto, ON \\nRate - $85/HR \\n\\n \\n\\n Description \\n\\n Note: This contract will require the consultant to work from the office location 3 days per week with the remaining 2 days being worked remotely. \\n\\n \\n \\n\\n Note: This contract w",
       "workArrangement": "remote",
       "tags": [
@@ -3377,7 +3525,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-29T08:27:01.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Job Description Job Description This role is open to remote based candidates based in Canada/US with a preference for either PST/EST \\n \\n We’re looking for a Solution Engineer to join our team and be part of our next stage of growth. As our Solution Engineer, your top priority is to support our pre-sales and engagemen",
       "workArrangement": "remote",
       "tags": [
@@ -3394,7 +3542,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-29T05:01:20.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "About the Role We are seeking a Technical Team Lead to own the technical direction and delivery of our Client CI/CD platform. The platform enables customers to build, validate, and deploy CRIMS customizations to their dedicated SaaS-hosted environments. You will combine hands-on engineering with technical leadership, g",
       "workArrangement": "unknown",
       "tags": [
@@ -3438,7 +3586,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-29T04:49:49.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "McKesson is an impact-driven, Fortune 10 company that touches virtually every aspect of healthcare. We are known for delivering insights, products, and services that make quality care more accessible and affordable. Here, we focus on the health, happiness, and well-being of you and those we serve – we care. What you do",
       "workArrangement": "unknown",
       "tags": [
@@ -3510,7 +3658,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-29T02:20:43.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "programming",
       "workArrangement": "unknown",
       "tags": [
@@ -3527,7 +3675,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-29T00:20:38.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "exec",
       "workArrangement": "unknown",
       "tags": [
@@ -3544,7 +3692,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-29T00:00:47.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "exec",
       "workArrangement": "unknown",
       "tags": [
@@ -4015,7 +4163,7 @@
       "employmentType": "full-time",
       "salary": null,
       "postedDate": "2026-11-28T20:21:43.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Job Type: Permanent Work Model: Remote Reference code: 133488 Primary Location: Toronto, ON All Available Locations: Toronto, ON; Halifax, NS; Ottawa, ON Our Purpose At Deloitte, our Purpose is to make an impact that matters. We exist to inspire and help our people, organizations, communities, and countries to thrive b",
       "workArrangement": "remote",
       "tags": [
@@ -4088,7 +4236,7 @@
       "employmentType": "full-time",
       "salary": null,
       "postedDate": "2026-11-28T09:16:16.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Job Description Job Description Senior Salesforce Developer \\n Toronto, ON (3 days on site/week) Fulltime \\n One of our financial services clients is seeking a highly skilled and experienced Senior Salesforce Developer \\n to lead the technical design, development, and secure implementation of complex, scalable solution",
       "workArrangement": "unknown",
       "tags": [
@@ -4222,7 +4370,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-28T04:41:39.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Standard Job Description Responsible for development of Information Technology (IT) solutions across all components of software systems through design, integration, implementation and support Proficient in infrastructure, security, software development, database management systems, and systems integration Develops usin",
       "workArrangement": "unknown",
       "tags": [
@@ -4239,7 +4387,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-28T01:40:41.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "exec",
       "workArrangement": "remote",
       "tags": [
@@ -4256,7 +4404,24 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-28T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "ServiceNow developer · LinkedIn guest search",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
+      "id": "linkedin:ca.linkedin.com/jobs/view/conseiller-%c3%a8re-conseiller-%c3%a8re-principal-e-d%c3%a9veloppeur-de-solutions-servicenow-at-kpmg-canada-4480381892",
+      "source": "linkedin",
+      "company": "KPMG Canada",
+      "title": "Conseiller.ère/Conseiller.ère principal.e - Développeur de solutions ServiceNow",
+      "location": "Ottawa, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/conseiller-%C3%A8re-conseiller-%C3%A8re-principal-e-d%C3%A9veloppeur-de-solutions-servicenow-at-kpmg-canada-4480381892",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-11-28T00:00:00.000Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow developer · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -4273,25 +4438,8 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-28T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow architect · LinkedIn guest search",
-      "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
-      ]
-    },
-    {
-      "id": "linkedin:ca.linkedin.com/jobs/view/conseiller-%c3%a8re-conseiller-%c3%a8re-principal-e-d%c3%a9veloppeur-de-solutions-servicenow-at-kpmg-canada-4480381892",
-      "source": "linkedin",
-      "company": "KPMG Canada",
-      "title": "Conseiller.ère/Conseiller.ère principal.e - Développeur de solutions ServiceNow",
-      "location": "Ottawa, Ontario, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/conseiller-%C3%A8re-conseiller-%C3%A8re-principal-e-d%C3%A9veloppeur-de-solutions-servicenow-at-kpmg-canada-4480381892",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-11-28T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T07:13:46.998Z",
-      "excerpt": "ServiceNow developer · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
         "servicenow"
@@ -5969,7 +6117,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-27T09:08:58.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Job Description Job Description \\n We are looking for a Senior Salesforce Consultant to provide domain, technical and architectural depth on a capability assessment for a large enterprise client. You will evaluate how the Salesforce platform is used across customer engagement, service, commerce and data functions. You ",
       "workArrangement": "unknown",
       "tags": [
@@ -6156,7 +6304,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-27T04:59:16.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Job Description: Job Title: Salesforce Business Systems Analyst Location: Remote | Canada Reports to: Director and Salesforce Architect Employment Type: Full-time This is an existing vacancy About the Role: We are seeking an experienced Business Systems Analyst with deep Salesforce expertise to gather, analyze, and doc",
       "workArrangement": "remote",
       "tags": [
@@ -6265,7 +6413,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-27T04:38:09.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Onsite Toronto, Ontario Full time R_1522024 Work Location: Toronto, Ontario, Canada Hours: 37.5 Line of Business: Technology Solutions Pay Details: $81,600 - $115,200 CAD TD is committed to providing fair and equitable compensation opportunities to all colleagues. Growth opportunities and skill development are defining",
       "workArrangement": "onsite",
       "tags": [
@@ -6282,7 +6430,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-27T04:37:33.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "As a Salesforce Business Systems Analyst (BSA) , you will make an impact by working closely with business and technical teams to gather requirements, design solutions, and support the successful delivery of Salesforce projects. In this role, you will: Gather, analyze, and document business requirements, user stories, a",
       "workArrangement": "unknown",
       "tags": [
@@ -6316,7 +6464,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-27T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow developer · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -6333,7 +6481,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-27T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow developer · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -6350,7 +6498,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-27T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow administrator · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -6367,7 +6515,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-27T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow administrator · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -6384,7 +6532,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-27T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce developer · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -6408,7 +6556,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-27T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce developer · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -6425,7 +6573,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-27T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce administrator · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -6860,45 +7008,11 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-26T09:07:21.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Job Description Job Description \\n\\n We are hiring for a Salesforce LWC / OmniStudio Developer . This role focuses on Salesforce development, production support, and vulnerability remediation. \\n\\n \\nThe ideal candidate has 8–10 years of experience with LWC, OmniStudio, and Salesforce security operations. \\n\\n What you",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
-      ]
-    },
-    {
-      "id": "workday:td.wd3.myworkdayjobs.com/en-us/td_bank_careers/job/toronto-ontario/senior-solution-architect--servicenow-_r_1521185",
-      "source": "workday",
-      "company": "TD Bank",
-      "title": "Senior Solution Architect (ServiceNow)",
-      "location": "Toronto, Ontario",
-      "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Senior-Solution-Architect--ServiceNow-_R_1521185",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-11-26T06:16:50.859Z",
-      "scrapedAt": "2026-12-02T06:16:50.859Z",
-      "excerpt": "R_1521185 · Engineering",
-      "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
-      ],
-      "alternates": [
-        {
-          "source": "adzuna",
-          "url": "https://www.adzuna.ca/details/5970077372",
-          "label": "adzuna"
-        },
-        {
-          "source": "adzuna",
-          "url": "https://www.adzuna.ca/details/5970077372",
-          "label": "adzuna"
-        },
-        {
-          "source": "adzuna",
-          "url": "https://www.adzuna.ca/details/5970077372",
-          "label": "adzuna"
-        }
       ]
     },
     {
@@ -6961,7 +7075,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-26T05:04:49.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Who We Are For more than 130 years, The Salvation Army has served people in need in communities across Canada and Bermuda. Building on our roots as a world-wide Christian church, each year we help more than 2 million people, providing necessities such as food, clothing and shelter. In addition, we support people experi",
       "workArrangement": "unknown",
       "tags": [
@@ -7052,7 +7166,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-26T04:59:58.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Reference No. R2879457 Position Title: Salesforce Health Cloud Engineer Location: Toronto, ON - Hybrid - 3 days per week onsite - required. About the Job Ready to push the limits of what’s possible? Join Sanofi in one of our corporate functions and you can play a vital part in the performance of our entire business whi",
       "workArrangement": "hybrid",
       "tags": [
@@ -7133,6 +7247,11 @@
           "source": "adzuna",
           "url": "https://www.adzuna.ca/details/5979371376",
           "label": "adzuna"
+        },
+        {
+          "source": "adzuna",
+          "url": "https://www.adzuna.ca/details/5979371376",
+          "label": "adzuna"
         }
       ]
     },
@@ -7146,7 +7265,7 @@
       "employmentType": "full-time",
       "salary": null,
       "postedDate": "2026-11-26T04:38:29.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Toronto, ON Full time R2879457 Reference No. R2879457 Position Title: Salesforce Health Cloud Engineer Location: Toronto, ON - Hybrid - 3 days per week onsite - required. About the Job Ready to push the limits of what's possible? Join Sanofi in one of our corporate functions and you can play a vital part in the perform",
       "workArrangement": "hybrid",
       "tags": [
@@ -7252,7 +7371,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-26T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow developer · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -7269,7 +7388,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-26T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow administrator · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -7286,7 +7405,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-26T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow architect · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -7303,7 +7422,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-26T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow architect · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -7320,7 +7439,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-26T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow architect · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -7337,7 +7456,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-26T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow architect · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -7354,7 +7473,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-26T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce administrator · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -8122,7 +8241,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-25T09:16:28.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Job Description Job Description Hi, Please let me know if interested in any opportunity. \\n\\n Full Stack Developer \\n\\n Toronto, ON \\n\\n Skills and Responsibilities: \\n• 10 years of experience in full-stack development. \\n• Strong proficiency in React.js, Node.js, JavaScript, and TypeScript. \\n• Experience with RESTful",
       "workArrangement": "unknown",
       "tags": [
@@ -8147,6 +8266,30 @@
       ]
     },
     {
+      "id": "workday:td.wd3.myworkdayjobs.com/en-us/td_bank_careers/job/toronto-ontario/senior-solution-architect--servicenow-_r_1521185",
+      "source": "workday",
+      "company": "TD Bank",
+      "title": "Senior Solution Architect (ServiceNow)",
+      "location": "Toronto, Ontario",
+      "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Senior-Solution-Architect--ServiceNow-_R_1521185",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-11-25T09:09:07.359Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
+      "excerpt": "R_1521185 · Engineering",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ],
+      "alternates": [
+        {
+          "source": "adzuna",
+          "url": "https://www.adzuna.ca/details/5970077372",
+          "label": "adzuna"
+        }
+      ]
+    },
+    {
       "id": "adzuna:adzuna.ca/details/5978431311",
       "source": "adzuna",
       "company": "ExcelGens, Inc.",
@@ -8160,7 +8303,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-25T09:08:36.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Job Description Job Description ServiceNow technical consultants/developers. \\n\\n \\n\\n Job description : The scope of this engagement encompasses the full lifecycle of solution design, configuration, testing, deployment, and transition to sustainment a migration to ServiceNow CSM. \\n\\n ServiceNow technical consultant \\",
       "workArrangement": "unknown",
       "tags": [
@@ -8177,7 +8320,7 @@
       "employmentType": "contract",
       "salary": null,
       "postedDate": "2026-11-25T08:17:24.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Job Title: RQ00811 - Software Developer - Full Stack - Senior Location: Toronto ON , Hybrid Pay Rate:95-104/hr Description The Agency requires a Senior Fullstack Developer contract resource to support the Ontario Clinical Report Exchange (OCRE) project. The resource will help design and build a Java Spring Boot server ",
       "workArrangement": "hybrid",
       "tags": [
@@ -8259,7 +8402,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-25T04:36:43.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "About the role As a Salesforce Business Analyst Manager , you will make an impact by translating business needs into clear user stories, functional requirements, and effective Salesforce solutions. You will be a valued member of the Salesforce project team and work collaboratively with business stakeholders, Salesforce",
       "workArrangement": "unknown",
       "tags": [
@@ -8276,7 +8419,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-25T04:36:43.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce QA Automation Engineer Location: Canada Remote, Ontario preferred About the role As a Salesforce QA Automation Lead, you will make an impact by leading end-to-end testing and automation activities that support the successful implementation of Salesforce solutions. You will collaborate with Salesforce Develop",
       "workArrangement": "remote",
       "tags": [
@@ -8293,7 +8436,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-25T04:36:43.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Senior Salesforce Tech Lead About the role We are seeking an experienced Salesforce Technical Lead with strong hands-on expertise in Apex, Lightning Web Components (LWC), Aura Components, and Salesforce integrations. The ideal candidate will lead a development team, design and implement scalable Salesforce solutions, a",
       "workArrangement": "unknown",
       "tags": [
@@ -8422,7 +8565,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-25T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow developer · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -8439,7 +8582,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-25T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow developer · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -9038,7 +9181,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-24T15:55:36.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "",
       "workArrangement": "remote",
       "tags": [
@@ -9059,7 +9202,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-24T13:55:19.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Role: Salesforce Business Analyst Location: Canada (Remote) Employment Type: Full-Time Visa Status: Canadian Citizen / Permanent Resident (PR) / Valid Canadian Work Permit Pay Rate: CAD $80,000 $105,000 per year Travel: Not Required Who Should Apply: CRM Business Analysts, Junior Business Analysts, Associate Business A",
       "workArrangement": "remote",
       "tags": [
@@ -9786,7 +9929,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-23T09:10:43.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Job Description Job Description “Join us in building Careers and shaping Experiences Beyond the Box” \\n About Us \\n At Atlantic Packaging, every box tells a story and yours begins here. As a proudly Canadian-owned company with over 80 years of excellence in the corrugated packaging industry with operations within North",
       "workArrangement": "unknown",
       "tags": [
@@ -9824,7 +9967,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-23T09:05:55.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Job Description Job Description Location: Toronto, ON (Hybrid — 2–3 days in-office)\\n Type: Full-Time\\n Salary Range: $90,000 – $135,000 CAD per year\\n Role Overview \\n \\n \\nWe are hiring a Salesforce Developer based in Toronto to design, build, and optimize scalable solutions across our Salesforce ecosystem (Sales Clo",
       "workArrangement": "hybrid",
       "tags": [
@@ -9858,7 +10001,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-23T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow administrator · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -9875,7 +10018,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-23T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce administrator · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -10260,7 +10403,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-22T14:18:49.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Our employees are at the heart of everything we do. Together, we help people, businesses, and society prosper in good times and be resilient in bad times. Our employee promise represents Intact’s commitment to you in exchange for living our Values, striving to do your best work, being open to change and investing in yo",
       "workArrangement": "unknown",
       "tags": [
@@ -10277,7 +10420,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-22T14:18:48.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Nos équipes sont au coeur de tout ce que nous faisons. Ensemble, nous aidons les gens, les entreprises et la société à aller de l’avant dans les bons moments et à être résilients dans les moments difficiles. Notre promesse aux employés, c’est ce qu’Intact vous promet en échange de votre engagement à vivre nos valeurs, ",
       "workArrangement": "unknown",
       "tags": [
@@ -10423,7 +10566,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-22T05:06:03.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "We are the leading provider of professional services to the middle market globally, our purpose is to instill confidence in a world of change, empowering our clients and people to realize their full potential. Our exceptional people are the key to our unrivaled, inclusive culture and talent experience and our ability t",
       "workArrangement": "unknown",
       "tags": [
@@ -10637,7 +10780,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-22T04:36:14.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce Tech Lead (Remote) Location: Remote in Canada Roles/Responsibilities: · 8 years of Salesforce development experience, including Apex, Visualforce, and Lightning Web Components. · SF Integration, API, Platform events, SF Customization. · Strong understanding of Salesforce data model, security model, and gover",
       "workArrangement": "remote",
       "tags": [
@@ -11499,7 +11642,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-21T10:22:43.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Job Description Job Description Job Description\\n \\n \\n We are currently looking for a Salesforce Developer to join a growing technology and ERP implementation company. This is a 100% remote opportunity for a developer based in Canada who will work on Salesforce development, customization, and integration projects. \\n ",
       "workArrangement": "remote",
       "tags": [
@@ -11520,7 +11663,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-21T10:20:22.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Job Description Job Description Description Blue Mantis is Looking for an experienced ServiceNow Business Process Consultant to join our dynamic team to deliver innovative ServiceNow solutions to our internal and external clients. This is a remote role with the exception of being able to work out of our onsite office i",
       "workArrangement": "remote",
       "tags": [
@@ -11537,7 +11680,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-21T10:18:57.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Job Description Job Description Company Description\\n \\n \\n Shore is an IT and strategy consulting firm focusing on innovation in the public sector. We deliver services and tools that advance public sector organizations and the services they provide. \\n Shore’s working environment is flexible, collaborative, and down t",
       "workArrangement": "unknown",
       "tags": [
@@ -11849,7 +11992,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-21T04:36:23.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the",
       "workArrangement": "hybrid",
       "tags": [
@@ -11902,7 +12045,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-21T04:36:08.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "About the role As a Salesforce Tech Lead , you will make an impact by designing, developing, integrating, and optimizing Salesforce applications to support business requirements. You will work collaboratively with cross-functional teams, including Salesforce Administrators, Business Analysts, and QA, to translate busin",
       "workArrangement": "remote",
       "tags": [
@@ -12579,7 +12722,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-20T09:15:35.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Job Description Job Description Job Title: ServiceNow Business Analyst - Senior \\n\\n \\n Location: Toronto, ON (3 days onsite) \\n\\n Duration: 6 Months \\n\\n Client: OPS \\n\\n \\n\\n Description \\n\\n \\n\\t \\n\\t Responsibilities Provides a comprehensive range of I&IT business analysis services for clients with diverse business",
       "workArrangement": "onsite",
       "tags": [
@@ -12770,7 +12913,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-20T05:08:11.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ABOUT US SickKids Foundation, with over 50 years of philanthropic impact is Canada's largest charitable funder of child health research, learning and care, raising over $200 million last year. As a national charity, SickKids Foundation invests in national and international initiatives to benefit children in Canada and ",
       "workArrangement": "unknown",
       "tags": [
@@ -13177,7 +13320,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-20T00:08:13.739Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Req JB0078172",
       "workArrangement": "unknown",
       "tags": [
@@ -13194,7 +13337,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-20T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce administrator · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -13211,7 +13354,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-20T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce architect · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -13228,7 +13371,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-20T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce architect · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -13629,7 +13772,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-19T23:49:04.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "At Bridgenext, we engineer Growth Operating Systems. Most enterprises have spent millions on their revenue stack and still aren't seeing the growth they expected.They have tools that function, but no system that wins. We help growth-hungry companies close that gap by turning fragmented platforms, siloed teams, and disc",
       "workArrangement": "unknown",
       "tags": [
@@ -14374,7 +14517,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-19T05:00:13.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Position Description: We are seeking a Senior Business System Analyst (Salesforce) with experience in Salesforce Financial Services Cloud (FSC) to translate business needs into prioritized requirements and Agile backlogs. The successful candidate will work closely with business stakeholders and Salesforce delivery team",
       "workArrangement": "hybrid",
       "tags": [
@@ -14473,7 +14616,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-19T04:55:54.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Position Description: We are seeking an experienced Salesforce Developer to contribute to the design, development, implementation, integration, testing, and support of Salesforce solutions. This is a hands-on development role requiring strong Salesforce technical expertise, with particular emphasis on Salesforce Financ",
       "workArrangement": "unknown",
       "tags": [
@@ -14520,7 +14663,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-19T04:52:50.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "About the Role We are looking for a Salesforce DevOps Engineer to own and evolve our Salesforce deployment processes, CI/CD pipelines, and release management practices while supporting broader DevOps initiatives across our technology ecosystem. This role sits at the center of our Salesforce development lifecycle. You w",
       "workArrangement": "unknown",
       "tags": [
@@ -14763,7 +14906,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-19T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow developer · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -14780,7 +14923,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-19T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow architect · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -14797,7 +14940,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-19T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce developer · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -14814,7 +14957,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-19T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce architect · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -15682,7 +15825,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-18T23:48:52.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Referral Level: Level 1 Mackenzie Investments IGM Financial Inc. is a leading wealth and asset management company in Canada, managing approximately $ 310 billion in assets as of December 31, 2025 . It offers financial planning and investment services to over two million Canadians through IG Wealth Management and Macken",
       "workArrangement": "unknown",
       "tags": [
@@ -15727,7 +15870,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-18T22:00:29.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "",
       "workArrangement": "remote",
       "tags": [
@@ -15744,7 +15887,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-18T21:57:37.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "",
       "workArrangement": "remote",
       "tags": [
@@ -16350,7 +16493,7 @@
         "currency": "CAD"
       },
       "postedDate": "2026-11-18T04:51:13.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Description About Citco Since the 1940s Citco has provided specialist financial services to alternative investment funds, investors, multinationals and private clients worldwide. With over 6,000 employees in 45 countries, we pioneer innovative solutions that meet our clients’ evolving needs, and deliver exceptional ser",
       "workArrangement": "unknown",
       "tags": [
@@ -16413,7 +16556,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-18T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce developer · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -17999,7 +18142,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-17T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce architect · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -21258,7 +21401,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-16T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce administrator · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -23293,7 +23436,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-15T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce architect · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -29005,7 +29148,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-12T13:17:02.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "",
       "workArrangement": "remote",
       "tags": [
@@ -36186,7 +36329,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-10T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce developer · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -36203,7 +36346,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-10T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce architect · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -36220,7 +36363,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-10T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce architect · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -36237,7 +36380,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-10T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce architect · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -39428,7 +39571,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-09T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Salesforce architect · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -41683,7 +41826,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-08T00:00:00.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "ServiceNow architect · LinkedIn guest search",
       "workArrangement": "unknown",
       "tags": [
@@ -43745,7 +43888,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-06T20:43:47.806Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Req JB0076455",
       "workArrangement": "remote",
       "tags": [
@@ -43762,7 +43905,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-06T20:28:28.787Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Req JB0076454",
       "workArrangement": "remote",
       "tags": [
@@ -43779,7 +43922,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-06T20:27:01.350Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Req JB0076457",
       "workArrangement": "remote",
       "tags": [
@@ -47919,7 +48062,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-05T15:58:07.255Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Req JB0076846",
       "workArrangement": "unknown",
       "tags": [
@@ -47936,7 +48079,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-05T15:55:56.650Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "Req JB0076847",
       "workArrangement": "unknown",
       "tags": [
@@ -65360,7 +65503,7 @@
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-03T16:10:48.000Z",
-      "scrapedAt": "2026-12-02T08:11:04.699Z",
+      "scrapedAt": "2026-12-02T09:09:07.359Z",
       "excerpt": "",
       "workArrangement": "remote",
       "tags": [
