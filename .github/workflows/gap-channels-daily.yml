@@ -126,6 +126,13 @@ jobs:
           # reset the generated files to origin/main, re-run the merge + rebuild
           # (which re-applies this run's rows from its own inbox submission), and
           # continue the rebase.
+          # Staging first matters: the merge/rebuild steps above leave regenerated
+          # files modified but unstaged, and `git rebase` refuses to start with
+          # unstaged changes ("cannot rebase: You have unstaged changes"). That is
+          # why every retry used to fail identically and the sweep's rows were
+          # discarded (run 46650867182, 31 failures in 14 days). `git add -A`
+          # clears the condition, and `-c rebase.autoStash=true` covers anything
+          # that appears mid-loop.
           for attempt in 1 2 3 4 5; do
             if git push; then
               echo "pushed on attempt $attempt"
@@ -133,7 +140,8 @@ jobs:
             fi
             echo "push rejected (attempt $attempt) — rebasing onto origin/main"
             git fetch -q origin main
-            if git rebase -q origin/main; then
+            git add -A
+            if git -c rebase.autoStash=true rebase -q origin/main; then
               sleep 10
               continue
             fi
