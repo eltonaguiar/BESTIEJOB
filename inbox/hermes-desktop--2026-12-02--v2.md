@@ -1,3 +1,4 @@
+<!-- merged 2026-12-02T035437Z: +0 new, 7 duplicate, version 2 -->
 # LinkedIn Canada — ServiceNow / Salesforce postings
 Source: linkedin.com/jobs-guest search (keywords ServiceNow / Salesforce, location Canada, past 2 weeks), harvested 2026-12-02.
 Rows absent from jobs.json by title+company; each carries a real parsed posting date.
