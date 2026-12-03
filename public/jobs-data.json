@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-03T03:12:09+00:00",
+ "generatedAt": "2026-12-03T03:53:24+00:00",
  "timezone": "America/Toronto",
- "count": 3348,
+ "count": 3351,
  "appliedHidden": 12,
  "sources": [
   "Adzuna",
@@ -924,7 +924,14 @@
    "certs": [],
    "french": false,
    "search": "salesforce administrator d2l kitchener, ontario; remote - canada d2l.com salesforce greenhouse salesforce role fit toronto area  ",
-   "alternates": [],
+   "alternates": [
+    {
+     "source": "LinkedIn",
+     "url": "https://ca.linkedin.com/jobs/view/salesforce-administrator-at-d2l-4497849996",
+     "label": "LinkedIn · Kitchener",
+     "gated": false
+    }
+   ],
    "gated": false,
    "xref": [
     {
@@ -942,6 +949,48 @@
     {
      "name": "Adzuna",
      "url": "https://www.adzuna.ca/search?q=Salesforce%20Administrator%20D2L&loc=Kitchener"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-02",
+   "title": "Salesforce DevOps Specialist",
+   "company": "VStream Labs Inc.",
+   "location": "Toronto, Ontario, Canada",
+   "url": "https://ca.linkedin.com/jobs/view/salesforce-devops-specialist-at-vstream-labs-inc-4497836046",
+   "note": "readme",
+   "family": "salesforce",
+   "familyLabel": "Salesforce",
+   "source": "LinkedIn",
+   "verified": "Aggregator",
+   "match": 60,
+   "matchReasons": [
+    "Salesforce",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "salesforce devops specialist vstream labs inc. toronto, ontario, canada linkedin salesforce readme salesforce role fit toronto area  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Salesforce%20DevOps%20Specialist%20VStream%20Labs%20Inc.+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20DevOps%20Specialist%20VStream%20Labs%20Inc.&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Salesforce%20DevOps%20Specialist%20VStream%20Labs%20Inc.&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Salesforce%20DevOps%20Specialist%20VStream%20Labs%20Inc.&loc=Toronto"
     }
    ],
    "toronto": true
@@ -2662,6 +2711,136 @@
   },
   {
    "posted": "2026-12-01",
+   "title": "ServiceNow ITOM Developer - Marici Solutions - Hybrid in Toronto, ON, CA",
+   "company": "Dice",
+   "location": "Toronto, Ontario, Canada",
+   "url": "https://www.dice.com/job-detail/d2927730-18f8-442f-a26a-d72306ae6602",
+   "note": "readme",
+   "family": "servicenow",
+   "familyLabel": "ServiceNow",
+   "source": "dice.com",
+   "verified": "Employer board",
+   "match": 100,
+   "matchReasons": [
+    "ServiceNow",
+    "ITOM",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "servicenow itom developer - marici solutions - hybrid in toronto, on, ca dice toronto, ontario, canada dice.com servicenow readme servicenow itom role fit toronto area  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=ServiceNow%20ITOM%20Developer%20-%20Marici%20Solutions%20-%20Hybrid%20in%20Toronto%2C%20ON%2C%20CA%20Dice+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20ITOM%20Developer%20-%20Marici%20Solutions%20-%20Hybrid%20in%20Toronto%2C%20ON%2C%20CA%20Dice&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=ServiceNow%20ITOM%20Developer%20-%20Marici%20Solutions%20-%20Hybrid%20in%20Toronto%2C%20ON%2C%20CA%20Dice&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=ServiceNow%20ITOM%20Developer%20-%20Marici%20Solutions%20-%20Hybrid%20in%20Toronto%2C%20ON%2C%20CA%20Dice&loc=Toronto"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-01",
+   "title": "ServiceNow CMDB Consultant - Marici Solutions - Hybrid in Toronto, ON, CA",
+   "company": "Dice",
+   "location": "Toronto, Ontario, Canada",
+   "url": "https://www.dice.com/job-detail/c6a8581e-dca1-4693-b5ec-aab0f2a3653e",
+   "note": "readme",
+   "family": "servicenow",
+   "familyLabel": "ServiceNow",
+   "source": "dice.com",
+   "verified": "Employer board",
+   "match": 100,
+   "matchReasons": [
+    "ServiceNow",
+    "CMDB",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "servicenow cmdb consultant - marici solutions - hybrid in toronto, on, ca dice toronto, ontario, canada dice.com servicenow readme servicenow cmdb role fit toronto area  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=ServiceNow%20CMDB%20Consultant%20-%20Marici%20Solutions%20-%20Hybrid%20in%20Toronto%2C%20ON%2C%20CA%20Dice+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20CMDB%20Consultant%20-%20Marici%20Solutions%20-%20Hybrid%20in%20Toronto%2C%20ON%2C%20CA%20Dice&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=ServiceNow%20CMDB%20Consultant%20-%20Marici%20Solutions%20-%20Hybrid%20in%20Toronto%2C%20ON%2C%20CA%20Dice&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=ServiceNow%20CMDB%20Consultant%20-%20Marici%20Solutions%20-%20Hybrid%20in%20Toronto%2C%20ON%2C%20CA%20Dice&loc=Toronto"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-01",
+   "title": "ServiceNow ITOM &amp; HAM Administrator",
+   "company": "BMO",
+   "location": "Toronto, Ontario, Canada",
+   "url": "https://ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+   "note": "readme",
+   "family": "servicenow",
+   "familyLabel": "ServiceNow",
+   "source": "LinkedIn",
+   "verified": "Aggregator",
+   "match": 100,
+   "matchReasons": [
+    "ServiceNow",
+    "ITOM",
+    "SAM/HAM",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "servicenow itom &amp; ham administrator bmo toronto, ontario, canada linkedin servicenow readme servicenow itom sam/ham role fit toronto area  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=ServiceNow%20ITOM%20%26amp%3B%20HAM%20Administrator%20BMO+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20ITOM%20%26amp%3B%20HAM%20Administrator%20BMO&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=ServiceNow%20ITOM%20%26amp%3B%20HAM%20Administrator%20BMO&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=ServiceNow%20ITOM%20%26amp%3B%20HAM%20Administrator%20BMO&loc=Toronto"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-01",
    "title": "ServiceNow ITOM & HAM Administrator",
    "company": "BMO",
    "location": "Toronto, ON, CAN",
@@ -2753,50 +2932,6 @@
     }
    ],
    "toronto": false
-  },
-  {
-   "posted": "2026-12-01",
-   "title": "ServiceNow ITOM &amp; HAM Administrator",
-   "company": "BMO",
-   "location": "Toronto, Ontario, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
-   "note": "via linkedin-guest--2026-12-01--v4.md",
-   "family": "servicenow",
-   "familyLabel": "ServiceNow",
-   "source": "LinkedIn",
-   "verified": "Aggregator",
-   "match": 100,
-   "matchReasons": [
-    "ServiceNow",
-    "ITOM",
-    "SAM/HAM",
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "servicenow itom &amp; ham administrator bmo toronto, ontario, canada linkedin servicenow via linkedin-guest--2026-12-01--v4.md servicenow itom sam/ham role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=ServiceNow%20ITOM%20%26amp%3B%20HAM%20Administrator%20BMO+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20ITOM%20%26amp%3B%20HAM%20Administrator%20BMO&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=ServiceNow%20ITOM%20%26amp%3B%20HAM%20Administrator%20BMO&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=ServiceNow%20ITOM%20%26amp%3B%20HAM%20Administrator%20BMO&loc=Toronto"
-    }
-   ],
-   "toronto": true
   },
   {
    "posted": "2026-12-01",
@@ -21723,6 +21858,60 @@
   },
   {
    "posted": "2026-11-23",
+   "title": "Solution Sales Executive - Moveworks",
+   "company": "ServiceNow",
+   "location": "Toronto, Ontario, Canada",
+   "url": "https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173?position=10&pageNum=0&refId=Fl37mjQ5r2RDKEw%2BdHEBHA%3D%3D&trackingId=4Q8hxDm4qtzLAq1jt8%2BjNA%3D%3D",
+   "note": "readme",
+   "family": "servicenow",
+   "familyLabel": "ServiceNow",
+   "source": "LinkedIn",
+   "verified": "Aggregator",
+   "match": 46,
+   "matchReasons": [
+    "ServiceNow",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "solution sales executive - moveworks servicenow toronto, ontario, canada linkedin servicenow readme servicenow toronto area  ",
+   "alternates": [
+    {
+     "source": "Adzuna",
+     "url": "https://www.adzuna.ca/details/5974890956",
+     "label": "Adzuna · Toronto",
+     "gated": false
+    },
+    {
+     "source": "Adzuna",
+     "url": "https://www.adzuna.ca/details/5974890957",
+     "label": "Adzuna · Toronto",
+     "gated": false
+    }
+   ],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Solution%20Sales%20Executive%20-%20Moveworks%20ServiceNow+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Solution%20Sales%20Executive%20-%20Moveworks%20ServiceNow&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Solution%20Sales%20Executive%20-%20Moveworks%20ServiceNow&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Solution%20Sales%20Executive%20-%20Moveworks%20ServiceNow&loc=Toronto"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-11-23",
    "title": "Senior Enterprise Risk Management Analyst",
    "company": "Randstad Digital",
    "location": "Greater Toronto Area, Canada",
@@ -22340,54 +22529,6 @@
     {
      "name": "Adzuna",
      "url": "https://www.adzuna.ca/search?q=Staff%20Technology%20Operations%20Lead%2C%20Service%20%26%20Transition%20%28ITSM%29%20TJMaxx&loc=Mississauga"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-22",
-   "title": "Solution Sales Executive, Moveworks",
-   "company": "ServiceNow, Inc.",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5974890956",
-   "note": "adzuna",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 46,
-   "matchReasons": [
-    "ServiceNow",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "solution sales executive, moveworks servicenow, inc. toronto, ontario adzuna other adzuna servicenow toronto area  ",
-   "alternates": [
-    {
-     "source": "Adzuna",
-     "url": "https://www.adzuna.ca/details/5974890957",
-     "label": "Adzuna · Toronto",
-     "gated": false
-    }
-   ],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Solution%20Sales%20Executive%2C%20Moveworks%20ServiceNow%2C%20Inc.+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Solution%20Sales%20Executive%2C%20Moveworks%20ServiceNow%2C%20Inc.&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Solution%20Sales%20Executive%2C%20Moveworks%20ServiceNow%2C%20Inc.&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Solution%20Sales%20Executive%2C%20Moveworks%20ServiceNow%2C%20Inc.&loc=Toronto"
     }
    ],
    "toronto": true
@@ -33194,13 +33335,13 @@
    "posted": "2026-11-17",
    "title": "Sr Solution Sales Executive CRM (CPQ)",
    "company": "ServiceNow",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5969570818",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
+   "location": "Toronto, ca",
+   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162166739",
+   "note": "via ats--2026-11-17--v119.md",
+   "family": "servicenow",
+   "familyLabel": "ServiceNow",
+   "source": "SmartRecruiters",
+   "verified": "Employer board",
    "match": 86,
    "matchReasons": [
     "ServiceNow",
@@ -33209,8 +33350,21 @@
    ],
    "certs": [],
    "french": false,
-   "search": "sr solution sales executive crm (cpq) servicenow toronto, ontario adzuna other readme servicenow salesforce toronto area  ",
-   "alternates": [],
+   "search": "sr solution sales executive crm (cpq) servicenow toronto, ca smartrecruiters servicenow via ats--2026-11-17--v119.md servicenow salesforce toronto area  ",
+   "alternates": [
+    {
+     "source": "SmartRecruiters",
+     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162143024",
+     "label": "SmartRecruiters · Toronto",
+     "gated": false
+    },
+    {
+     "source": "Adzuna",
+     "url": "https://www.adzuna.ca/details/5969570818",
+     "label": "Adzuna · Toronto",
+     "gated": false
+    }
+   ],
    "gated": false,
    "xref": [
     {
