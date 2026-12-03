@@ -9,19 +9,19 @@
    "raw": 0
   },
   "Remotive": {
-   "status": "http 200, 16 jobs",
-   "raw": 16
+   "status": "http 200, 15 jobs",
+   "raw": 15
   },
   "Himalayas": {
-   "status": "p0:20/118088, p1:20/118100, p2:20/118088, p3:20/118088, p4:20/118088",
+   "status": "p0:20/121168, p1:20/121182, p2:20/121168, p3:20/121168, p4:20/121168",
    "raw": 0
   },
   "Jobboom (QC)": {
-   "status": "http 403, 6046B; http 403, 6067B",
+   "status": "http 403, 6046B; http 403, 6088B",
    "raw": 0
   },
   "We Work Remotely": {
-   "status": "Timeout; http 200",
+   "status": "http 200; http 200",
    "raw": 0
   },
   "Hacker News hiring": {
@@ -129,11 +129,6 @@
   {
    "source": "Remotive",
    "title": "Content Reviewer - United States",
-   "why": "title filter"
-  },
-  {
-   "source": "Remotive",
-   "title": "Freelance Copywriter",
    "why": "title filter"
   }
  ]

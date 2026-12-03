@@ -1,6 +1,6 @@
 # ServiceNow developer roles outside the current feeds
 
-Run: 2026-12-02 13:32 local. Term: `servicenow`.
+Run: 2026-12-03 13:32 local. Term: `servicenow`.
 
 Sources already feeding bestiejob (Job Bank, GoJobs, SmartRecruiters,
 Greenhouse, Lever, Ashby, Workday tenants, CareerBeacon, Dice, Procom,
@@ -12,10 +12,10 @@ Built In) are excluded by design.
 | --- | --- | --- |
 | GC Jobs (federal) | emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31621B | 0 |
 | RemoteOK | http 200, 101 jobs | 0 |
-| Remotive | http 200, 16 jobs | 16 |
-| Himalayas | p0:20/118088, p1:20/118100, p2:20/118088, p3:20/118088, p4:20/118088 | 0 |
-| Jobboom (QC) | http 403, 6046B; http 403, 6067B | 0 |
-| We Work Remotely | Timeout; http 200 | 0 |
+| Remotive | http 200, 15 jobs | 15 |
+| Himalayas | p0:20/121168, p1:20/121182, p2:20/121168, p3:20/121168, p4:20/121168 | 0 |
+| Jobboom (QC) | http 403, 6046B; http 403, 6088B | 0 |
+| We Work Remotely | http 200; http 200 | 0 |
 | Hacker News hiring | thread 22665398, 0 SN comments | 0 |
 | Reddit r/servicenow | http 403 (blocked) | 0 |
 | Careerjet CA | http 200; http 200 | 0 |
@@ -56,4 +56,3 @@ They are not eligible to become dated board rows.
 | Remotive | US Remote Patient Care Advocate (Customer Service) | title filter |
 | Remotive | Freelance Writer | title filter |
 | Remotive | Content Reviewer - United States | title filter |
-| Remotive | Freelance Copywriter | title filter |
