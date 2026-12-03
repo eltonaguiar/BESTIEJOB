@@ -17,7 +17,7 @@
     "dateFilter": "month",
     "scrapedAt": "2026-12-03T21:10:47.165Z",
     "generatedAt": "2026-12-03T21:10:47.165Z",
-    "total": 3765,
+    "total": 3769,
     "newThisScan": 546,
     "retainedFromPrevious": 3178,
     "sources": {
@@ -32,7 +32,8 @@
     "primaryCounts": {
       "servicenow": 917,
       "salesforce": 2646
-    }
+    },
+    "undated": 0
   },
   "jobs": [
     {
@@ -70,6 +71,41 @@
       ],
       "verifiedAt": "2026-12-03T16:09:51.440426+00:00",
       "verifyState": "live"
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/servicenow-solutions-architect-at-tekstaff-it-solutions-4498229839",
+      "source": "readme",
+      "company": "TekStaff IT Solutions",
+      "title": "ServiceNow Solutions Architect",
+      "location": "Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-solutions-architect-at-tekstaff-it-solutions-4498229839",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-03T12:00:00.000Z",
+      "scrapedAt": "2026-12-03T21:49:43.278Z",
+      "excerpt": "via fresh-ca--2026-12-03--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/senior-it-service-management-itsm-consultant-at-thoughtstorm-4497331395",
+      "source": "readme",
+      "company": "ThoughtStorm",
+      "title": "Senior IT Service Management (ITSM) Consultant",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/senior-it-service-management-itsm-consultant-at-thoughtstorm-4497331395",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-03T12:00:00.000Z",
+      "scrapedAt": "2026-12-03T21:49:43.278Z",
+      "excerpt": "via fresh-ca--2026-12-03--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow",
+        "it-reporting"
+      ]
     },
     {
       "id": "adzuna:adzuna.ca/details/5987844366",
@@ -3450,6 +3486,23 @@
       "postedDate": "2026-12-01T12:00:00.000Z",
       "scrapedAt": "2026-12-03T19:03:06.784Z",
       "excerpt": "via hermes-desktop--2026-12-03--v11.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "source": "readme",
+      "company": "BMO",
+      "title": "ServiceNow ITOM &amp; HAM Administrator",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T12:00:00.000Z",
+      "scrapedAt": "2026-12-03T21:49:43.278Z",
+      "excerpt": "via linkedin-guest--2026-12-01--v4.md",
       "workArrangement": "unknown",
       "tags": [
         "servicenow"
@@ -12796,6 +12849,23 @@
       "workArrangement": "hybrid",
       "tags": [
         "salesforce"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173",
+      "source": "readme",
+      "company": "ServiceNow",
+      "title": "Solution Sales Executive - Moveworks",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173?position=10&pageNum=0&refId=Fl37mjQ5r2RDKEw%2BdHEBHA%3D%3D&trackingId=4Q8hxDm4qtzLAq1jt8%2BjNA%3D%3D",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-11-23T12:00:00.000Z",
+      "scrapedAt": "2026-12-03T21:49:43.278Z",
+      "excerpt": "via hermes-desktop--2026-11-23--v34.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
       ]
     },
     {
