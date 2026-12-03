@@ -17,7 +17,7 @@
     "dateFilter": "month",
     "scrapedAt": "2026-12-03T15:08:57.373Z",
     "generatedAt": "2026-12-03T15:08:57.373Z",
-    "total": 3744,
+    "total": 3749,
     "newThisScan": 539,
     "retainedFromPrevious": 3162,
     "sources": {
@@ -33,9 +33,44 @@
     "primaryCounts": {
       "servicenow": 909,
       "salesforce": 2631
-    }
+    },
+    "undated": 0
   },
   "jobs": [
+    {
+      "id": "readme:builtintoronto.com/job/product-lead-servicenow/12759487",
+      "source": "readme",
+      "company": "Interac (interac.ca)",
+      "title": "Product Lead, ServiceNow",
+      "location": "Toronto, ON, Canada",
+      "url": "https://builtintoronto.com/job/product-lead-servicenow/12759487",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-03T12:00:00.000Z",
+      "scrapedAt": "2026-12-03T15:54:48.987Z",
+      "excerpt": "via Built In Toronto",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/salesforce-business-systems-analyst-at-k-k-global-talent-solutions-inc-4498171743",
+      "source": "readme",
+      "company": "K&amp;K Global Talent Solutions INC.",
+      "title": "Salesforce Business Systems Analyst",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/salesforce-business-systems-analyst-at-k-k-global-talent-solutions-inc-4498171743",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-03T12:00:00.000Z",
+      "scrapedAt": "2026-12-03T15:54:48.987Z",
+      "excerpt": "via fresh-ca--2026-12-03--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "salesforce"
+      ]
+    },
     {
       "id": "adzuna:adzuna.ca/details/5987844366",
       "source": "adzuna",
@@ -2935,6 +2970,40 @@
       "scrapedAt": "2026-12-03T12:13:45.765Z",
       "excerpt": "via linkedin-guest--2026-12-03--v1.md",
       "workArrangement": "unknown",
+      "tags": [
+        "salesforce"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "source": "readme",
+      "company": "BMO",
+      "title": "ServiceNow ITOM &amp; HAM Administrator",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T12:00:00.000Z",
+      "scrapedAt": "2026-12-03T15:54:48.987Z",
+      "excerpt": "via linkedin-guest--2026-12-01--v4.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
+      "id": "readme:dice.com/job-detail/ab1bf484-23e2-4c27-abdc-c4e16c19595e",
+      "source": "readme",
+      "company": "Dice",
+      "title": "Salesforce Industries Cloud Architect (Remote - CloudKettle Inc - Remote in Toronto, ON, CA",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.dice.com/job-detail/ab1bf484-23e2-4c27-abdc-c4e16c19595e",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T12:00:00.000Z",
+      "scrapedAt": "2026-12-03T15:54:48.987Z",
+      "excerpt": "via Dice",
+      "workArrangement": "remote",
       "tags": [
         "salesforce"
       ]
@@ -12324,6 +12393,23 @@
       "workArrangement": "hybrid",
       "tags": [
         "salesforce"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173",
+      "source": "readme",
+      "company": "ServiceNow",
+      "title": "Solution Sales Executive - Moveworks",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173?position=10&pageNum=0&refId=Fl37mjQ5r2RDKEw%2BdHEBHA%3D%3D&trackingId=4Q8hxDm4qtzLAq1jt8%2BjNA%3D%3D",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-11-23T12:00:00.000Z",
+      "scrapedAt": "2026-12-03T15:54:48.987Z",
+      "excerpt": "via hermes-desktop--2026-11-23--v32.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
       ]
     },
     {
