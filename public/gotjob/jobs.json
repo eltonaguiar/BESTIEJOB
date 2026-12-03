@@ -17,7 +17,7 @@
     "dateFilter": "month",
     "scrapedAt": "2026-12-03T12:11:42.400Z",
     "generatedAt": "2026-12-03T12:11:42.400Z",
-    "total": 3744,
+    "total": 3747,
     "newThisScan": 555,
     "retainedFromPrevious": 3149,
     "sources": {
@@ -33,9 +33,27 @@
     "primaryCounts": {
       "servicenow": 909,
       "salesforce": 2634
-    }
+    },
+    "undated": 0
   },
   "jobs": [
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/salesforce-deliver-manager-core-at-plative-4495483714",
+      "source": "readme",
+      "company": "Plative",
+      "title": "Salesforce Deliver Manager Core",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/salesforce-deliver-manager-core-at-plative-4495483714",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-03T12:00:00.000Z",
+      "scrapedAt": "2026-12-03T13:01:41.044Z",
+      "excerpt": "via fresh-ca--2026-12-03--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "salesforce"
+      ]
+    },
     {
       "id": "adzuna:adzuna.ca/details/5987656010",
       "source": "adzuna",
@@ -2767,6 +2785,23 @@
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "source": "readme",
+      "company": "BMO",
+      "title": "ServiceNow ITOM &amp; HAM Administrator",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T12:00:00.000Z",
+      "scrapedAt": "2026-12-03T13:01:41.044Z",
+      "excerpt": "via linkedin-guest--2026-12-01--v4.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
       ]
     },
     {
@@ -12269,6 +12304,23 @@
       "workArrangement": "hybrid",
       "tags": [
         "salesforce"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173",
+      "source": "readme",
+      "company": "ServiceNow",
+      "title": "Solution Sales Executive - Moveworks",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173?position=10&pageNum=0&refId=Fl37mjQ5r2RDKEw%2BdHEBHA%3D%3D&trackingId=4Q8hxDm4qtzLAq1jt8%2BjNA%3D%3D",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-11-23T12:00:00.000Z",
+      "scrapedAt": "2026-12-03T13:01:41.044Z",
+      "excerpt": "via hermes-desktop--2026-11-23--v31.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
       ]
     },
     {
