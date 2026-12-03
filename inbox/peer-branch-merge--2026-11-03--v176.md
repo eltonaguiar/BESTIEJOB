@@ -8,16 +8,8 @@ notes: 166 rows recovered from aicert-harvest-2026-11-03 / kilo-deep-scan-2026-1
 
 | Posted | Role | Company | Location | Source / note |
 |---|---|---|---|---|
-| 2026-11-02 | [Digital Consulting Architect, ServiceNow](https://ca.linkedin.com/jobs/view/digital-consulting-architect-servicenow-at-zaelab-4461309483) | Zaelab | Canada | via aicert-harvest-2026-11-03 |
-| 2026-11-02 | [Salesforce Industries Cloud Architect (Remote](https://www.adzuna.ca/land/ad/5951040865) | CloudKettle Inc | Toronto, Ontario | via aicert-harvest-2026-11-03 |
-| 2026-11-02 | [Salesforce DevOps Developer](https://www.adzuna.ca/details/5950814682?utm_medium=api&utm_source=54ce986e) | ATB | Fort Saskatchewan, Edmonton region | via aicert-harvest-2026-11-03 |
 | 2026-11-02 | [Solutions Architect, Salesforce Migrations (Data360, Revenue, Tableau, or Marketing Clouds)](https://www.adzuna.ca/details/5950813944) | Salesforce Partner Canada | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-11-02 | [Salesforce Consultant](https://www.adzuna.ca/details/5950538116) | Epsilon Solutions LTD | Toronto, Ontario | via aicert-harvest-2026-11-03 |
-| 2026-11-02 | [Salesforce Marketing Cloud(SFMC) consultant](https://ca.linkedin.com/jobs/view/salesforce-marketing-cloud-sfmc-consultant-at-smart-it-frame-llc-4485774136) | Smart IT Frame LLC | Mississauga, Ontario, Canada | via aicert-harvest-2026-11-03 |
-| 2026-11-02 | [Salesforce Marketing Cloud Developer - Strong Automation Studio, Email Studio and AMPscript](https://ca.linkedin.com/jobs/view/salesforce-marketing-cloud-developer-strong-automation-studio-email-studio-and-ampscript-at-smart-it-frame-llc-4485754642) | Smart IT Frame LLC | Ontario, Canada | via aicert-harvest-2026-11-03 |
-| 2026-11-02 | [Salesforce Marketing Cloud(SFMC) Business Analyst /Solution Consultant](https://ca.linkedin.com/jobs/view/salesforce-marketing-cloud-sfmc-business-analyst-solution-consultant-at-enterprise-solutions-inc-4485770206) | Enterprise Solutions Inc. | Mississauga, Ontario, Canada | via aicert-harvest-2026-11-03 |
-| 2026-11-02 | [Senior Salesforce Developer](https://ca.linkedin.com/jobs/view/senior-salesforce-developer-at-zodiac-solutions-inc-4484381234) | Zodiac Solutions, Inc | Toronto, Ontario, Canada | via aicert-harvest-2026-11-03 |
-| 2026-11-02 | [ServiceNow Developer](https://ca.linkedin.com/jobs/view/4485752549) | Rexall Pharmacy Group Ltd. | Mississauga, ON | via aicert-harvest-2026-11-03 |
 | 2026-11-01 | [Sr. Consultant, Value Excellence](https://www.adzuna.ca/details/5949576289) | ServiceNow | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-11-01 | [Senior Salesforce Administrator](https://www.adzuna.ca/details/5949576662?utm_medium=api&utm_source=54ce986e) | Benevity | Canada | via aicert-harvest-2026-11-03 |
 | 2026-11-01 | [Salesforce Technical Lead](https://www.adzuna.ca/details/5949576385) | Maarut Inc | Montréal, Québec | via aicert-harvest-2026-11-03 |

@@ -12,7 +12,6 @@ task: cert-and-role-harvest
 | 2026-11-02 | [Senior Consultant, Financial Services-Insurance & Wealth & Asset Management](https://www.adzuna.ca/details/5951076676?utm_medium=api&utm_source=54ce986e) | KPMG | Toronto, Ontario | via Alteryx |
 | 2026-11-02 | [Data Analytics & Automation Specialist, Asset Management Digital Solutions (AMDS)](https://www.adzuna.ca/details/5951076663?utm_medium=api&utm_source=54ce986e) | KPMG | Toronto, Ontario | via Alteryx |
 | 2026-11-02 | [Senior Power BI Developer Consultant (PL867)](https://www.adzuna.ca/details/5951246163?utm_medium=api&utm_source=54ce986e) | Paralucent | Toronto, Ontario | via Power BI |
-| 2026-11-02 | [Manager IT Service Management (ITSM)](https://www.adzuna.ca/details/5950814023?utm_medium=api&utm_source=54ce986e) | Workplace Safety and Insurance Board | London, Middlesex | via ServiceNow Admin |
 | 2026-11-01 | [SQL Database Developer with Data Modelling - Toronto, ON - Fulltime opportunity](https://www.adzuna.ca/details/5949205893?utm_medium=api&utm_source=54ce986e) | Zodiac Solutions | Toronto, Ontario | via Data Analyst |
 | 2026-11-01 | [Senior Analyst, Walmart Services - WMC Systems Administrator](https://www.adzuna.ca/details/5948994944?utm_medium=api&utm_source=54ce986e) | Walmart | Mississauga, Peel region | via Salesforce Admin |
 | 2026-10-31 | [Hiring MS SQL Managed Instance DBA in Brampton, ON](https://www.adzuna.ca/details/5947988316?utm_medium=api&utm_source=54ce986e) | Artech LLC | Toronto, Ontario | via SQL Server developer |
