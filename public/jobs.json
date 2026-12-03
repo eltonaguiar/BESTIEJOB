@@ -17,7 +17,7 @@
     "dateFilter": "month",
     "scrapedAt": "2026-12-03T18:09:18.216Z",
     "generatedAt": "2026-12-03T18:09:18.216Z",
-    "total": 3756,
+    "total": 3760,
     "newThisScan": 533,
     "retainedFromPrevious": 3183,
     "sources": {
@@ -32,7 +32,8 @@
     "primaryCounts": {
       "servicenow": 912,
       "salesforce": 2643
-    }
+    },
+    "undated": 0
   },
   "jobs": [
     {
@@ -53,6 +54,23 @@
       ],
       "verifiedAt": "2026-12-03T16:09:51.440426+00:00",
       "verifyState": "live"
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/salesforce-release-manager-at-zodiac-solutions-inc-4495720399",
+      "source": "readme",
+      "company": "Zodiac Solutions, Inc",
+      "title": "Salesforce Release Manager",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/salesforce-release-manager-at-zodiac-solutions-inc-4495720399",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-03T12:00:00.000Z",
+      "scrapedAt": "2026-12-03T18:58:37.276Z",
+      "excerpt": "via fresh-ca--2026-12-03--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "salesforce"
+      ]
     },
     {
       "id": "adzuna:adzuna.ca/details/5987844366",
@@ -3296,6 +3314,40 @@
       "workArrangement": "remote",
       "tags": [
         "salesforce"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "source": "readme",
+      "company": "BMO",
+      "title": "ServiceNow ITOM &amp; HAM Administrator",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T12:00:00.000Z",
+      "scrapedAt": "2026-12-03T18:58:37.276Z",
+      "excerpt": "via linkedin-guest--2026-12-01--v4.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
+      "id": "readme:linkedin.com/jobs/view/4496778055",
+      "source": "readme",
+      "company": "Deloitte",
+      "title": "Senior Consultant, ServiceNow Platform - Deloitte Technology Canada (DTC), Platform Team",
+      "location": "Canada",
+      "url": "https://www.linkedin.com/jobs/view/4496778055",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T12:00:00.000Z",
+      "scrapedAt": "2026-12-03T18:58:37.276Z",
+      "excerpt": "via hermes-desktop--2026-12-03--v11.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
       ]
     },
     {
@@ -12686,6 +12738,23 @@
       "workArrangement": "hybrid",
       "tags": [
         "salesforce"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173",
+      "source": "readme",
+      "company": "ServiceNow",
+      "title": "Solution Sales Executive - Moveworks",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173?position=10&pageNum=0&refId=Fl37mjQ5r2RDKEw%2BdHEBHA%3D%3D&trackingId=4Q8hxDm4qtzLAq1jt8%2BjNA%3D%3D",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-11-23T12:00:00.000Z",
+      "scrapedAt": "2026-12-03T18:58:37.276Z",
+      "excerpt": "via hermes-desktop--2026-11-23--v33.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
       ]
     },
     {
