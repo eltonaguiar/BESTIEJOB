@@ -17,7 +17,7 @@
     "dateFilter": "month",
     "scrapedAt": "2026-12-03T06:13:45.450Z",
     "generatedAt": "2026-12-03T06:13:45.450Z",
-    "total": 3903,
+    "total": 3905,
     "newThisScan": 538,
     "retainedFromPrevious": 3398,
     "sources": {
@@ -33,28 +33,10 @@
     "primaryCounts": {
       "servicenow": 934,
       "salesforce": 2843
-    }
+    },
+    "undated": 0
   },
   "jobs": [
-    {
-      "id": "workday:caatpension.wd10.myworkdayjobs.com/en-us/careers/job/toronto-on/servicenow-technical-lead_jr100193-1",
-      "source": "workday",
-      "company": "CAAT Pension Plan",
-      "title": "ServiceNow Technical Lead",
-      "location": "Toronto, ON",
-      "url": "https://caatpension.wd10.myworkdayjobs.com/en-US/Careers/job/Toronto-ON/ServiceNow-Technical-Lead_JR100193-1",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-03T06:13:45.450Z",
-      "scrapedAt": "2026-12-03T06:13:45.450Z",
-      "excerpt": "JR100193",
-      "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
-      ],
-      "verifiedAt": "2026-12-03T06:14:57.325287+00:00",
-      "verifyState": "live"
-    },
     {
       "id": "linkedin:ca.linkedin.com/jobs/view/junior-servicenow-developer-at-ledcor-4497261124",
       "source": "linkedin",
@@ -277,6 +259,26 @@
       ],
       "verifiedAt": "2026-12-03T06:14:57.325287+00:00",
       "verifyState": "live"
+    },
+    {
+      "id": "workday:caatpension.wd10.myworkdayjobs.com/en-us/careers/job/toronto-on/servicenow-technical-lead_jr100193-1",
+      "source": "workday",
+      "company": "CAAT Pension Plan",
+      "title": "ServiceNow Technical Lead",
+      "location": "Toronto, ON",
+      "url": "https://caatpension.wd10.myworkdayjobs.com/en-US/Careers/job/Toronto-ON/ServiceNow-Technical-Lead_JR100193-1",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-02T12:00:00.000Z",
+      "scrapedAt": "2026-12-03T06:13:45.450Z",
+      "excerpt": "JR100193",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ],
+      "verifiedAt": "2026-12-03T06:14:57.325287+00:00",
+      "verifyState": "live",
+      "dateSource": "posting:ats-json"
     },
     {
       "id": "readme:ca.linkedin.com/jobs/view/senior-manager-salesforce-platform-architecture-development-at-canadian-cancer-society-4495141728",
@@ -2575,6 +2577,23 @@
       "tags": [
         "servicenow",
         "itam"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "source": "readme",
+      "company": "BMO",
+      "title": "ServiceNow ITOM &amp; HAM Administrator",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T12:00:00.000Z",
+      "scrapedAt": "2026-12-03T07:06:36.652Z",
+      "excerpt": "via linkedin-guest--2026-12-01--v4.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
       ]
     },
     {
@@ -12066,6 +12085,23 @@
       "workArrangement": "hybrid",
       "tags": [
         "salesforce"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173",
+      "source": "readme",
+      "company": "ServiceNow",
+      "title": "Solution Sales Executive - Moveworks",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173?position=10&pageNum=0&refId=Fl37mjQ5r2RDKEw%2BdHEBHA%3D%3D&trackingId=4Q8hxDm4qtzLAq1jt8%2BjNA%3D%3D",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-11-23T12:00:00.000Z",
+      "scrapedAt": "2026-12-03T07:06:36.652Z",
+      "excerpt": "via hermes-desktop--2026-11-23--v29.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
       ]
     },
     {
