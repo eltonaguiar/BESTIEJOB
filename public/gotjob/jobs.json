@@ -17,7 +17,7 @@
     "dateFilter": "month",
     "scrapedAt": "2026-12-04T21:06:26.487Z",
     "generatedAt": "2026-12-04T21:06:26.487Z",
-    "total": 3115,
+    "total": 3118,
     "newThisScan": 540,
     "retainedFromPrevious": 2479,
     "sources": {
@@ -31,7 +31,8 @@
     "primaryCounts": {
       "servicenow": 763,
       "salesforce": 2095
-    }
+    },
+    "undated": 0
   },
   "jobs": [
     {
@@ -1129,6 +1130,40 @@
       "tags": [
         "servicenow",
         "itam"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/sales-director-crm-sales-at-servicenow-4498174551",
+      "source": "readme",
+      "company": "ServiceNow",
+      "title": "Sales Director - CRM Sales",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/sales-director-crm-sales-at-servicenow-4498174551",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-03T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T21:44:53.814Z",
+      "excerpt": "via hermes-desktop--2026-12-04--v2.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4498160864",
+      "source": "readme",
+      "company": "ServiceNow",
+      "title": "Solution Sales Executive - Moveworks",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4498160864",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-03T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T21:44:53.814Z",
+      "excerpt": "via hermes-desktop--2026-12-04--v2.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
       ]
     },
     {
@@ -4909,6 +4944,23 @@
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "source": "readme",
+      "company": "BMO",
+      "title": "ServiceNow ITOM &amp; HAM Administrator",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T21:44:53.814Z",
+      "excerpt": "via linkedin-guest--2026-12-01--v4.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
       ]
     },
     {
