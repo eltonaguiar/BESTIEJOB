@@ -17,7 +17,7 @@
     "dateFilter": "month",
     "scrapedAt": "2026-12-04T09:06:57.371Z",
     "generatedAt": "2026-12-04T09:06:57.371Z",
-    "total": 3694,
+    "total": 3696,
     "newThisScan": 557,
     "retainedFromPrevious": 3171,
     "sources": {
@@ -32,7 +32,8 @@
     "primaryCounts": {
       "servicenow": 918,
       "salesforce": 2649
-    }
+    },
+    "undated": 0
   },
   "jobs": [
     {
@@ -294,6 +295,23 @@
       "postedDate": "2026-12-03T12:00:00.000Z",
       "scrapedAt": "2026-12-04T06:56:28.092Z",
       "excerpt": "via hermes-desktop--2026-12-04--v19.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4498160864",
+      "source": "readme",
+      "company": "ServiceNow",
+      "title": "Solution Sales Executive - Moveworks",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4498160864",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-03T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T09:45:57.428Z",
+      "excerpt": "via hermes-desktop--2026-12-04--v20.md",
       "workArrangement": "unknown",
       "tags": [
         "servicenow"
@@ -4112,6 +4130,23 @@
       "postedDate": "2026-12-01T12:00:00.000Z",
       "scrapedAt": "2026-12-03T19:03:06.784Z",
       "excerpt": "via hermes-desktop--2026-12-03--v11.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "source": "readme",
+      "company": "BMO",
+      "title": "ServiceNow ITOM &amp; HAM Administrator",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T09:45:57.428Z",
+      "excerpt": "via linkedin-guest--2026-12-01--v4.md",
       "workArrangement": "unknown",
       "tags": [
         "servicenow"
