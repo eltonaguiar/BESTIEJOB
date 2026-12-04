@@ -9,7 +9,6 @@ Adzuna titles, and 14 sales/marketing roles the board excludes.
 
 | Posted | Role | Company | Location | URL |
 |---|---|---|---|---|
-| 2026-11-03 | [ServiceNow SAM Administrator](https://movojobs.ca/bmo/jobs/servicenow-sam-administrator-itam-3387123) | ITAM in Toronto, ON / BMO / MovoJobs | Not specified | https://movojobs.ca/bmo/jobs/servicenow-sam-administrator-itam-3387123 |
 | 2026-11-01 | [IT Change Management and Release Engineer II](https://www.adzuna.ca/details/5948946813?utm_medium=api&utm_source=54ce986e) | CI Financial | Toronto, Ontario | https://www.adzuna.ca/details/5948946813?utm_medium=api&utm_source=54ce986e |
 | 2026-11-01 | [IT Automation Architect](https://www.adzuna.ca/details/5949576937) | WSP Global | Toronto | https://www.adzuna.ca/details/5949576937 |
 | 2026-11-01 | [HCM & Reporting Analyst - Dayforce (8 mos contract)](https://www.adzuna.ca/details/5949199445?utm_medium=api&utm_source=54ce986e) | Dexterra Group | Mississauga, Peel region | https://www.adzuna.ca/details/5949199445?utm_medium=api&utm_source=54ce986e |
