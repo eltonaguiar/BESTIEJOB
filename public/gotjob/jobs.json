@@ -17,7 +17,7 @@
     "dateFilter": "month",
     "scrapedAt": "2026-12-04T15:07:18.514Z",
     "generatedAt": "2026-12-04T15:07:18.514Z",
-    "total": 3096,
+    "total": 3103,
     "newThisScan": 564,
     "retainedFromPrevious": 2435,
     "sources": {
@@ -31,7 +31,8 @@
     "primaryCounts": {
       "servicenow": 755,
       "salesforce": 2083
-    }
+    },
+    "undated": 0
   },
   "jobs": [
     {
@@ -46,6 +47,23 @@
       "postedDate": "2026-12-04T12:00:00.000Z",
       "scrapedAt": "2026-12-04T12:50:53.604Z",
       "excerpt": "via fresh-ca--2026-12-04--v5.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "salesforce"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/senior-salesforce-developer-at-hrconnects-4498547645",
+      "source": "readme",
+      "company": "HRConnects",
+      "title": "Senior Salesforce Developer",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/senior-salesforce-developer-at-hrconnects-4498547645",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-04T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T15:44:55.758Z",
+      "excerpt": "via fresh-ca--2026-12-04--v1.md",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
@@ -727,6 +745,40 @@
       "postedDate": "2026-12-03T12:00:00.000Z",
       "scrapedAt": "2026-12-04T12:11:01.219Z",
       "excerpt": "via linkedin-guest--2026-12-04--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "salesforce"
+      ]
+    },
+    {
+      "id": "readme:myprocom-portal.procomservices.com/jobs/servicenow-solutions-architect-workflows-integrations-data-toronto-7089e486",
+      "source": "readme",
+      "company": "Procom",
+      "title": "ServiceNow Solutions Architect  - Workflows, Integrations & Data",
+      "location": "Toronto, Ontario, CA",
+      "url": "https://myprocom-portal.procomservices.com/jobs/servicenow-solutions-architect-workflows-integrations-data-toronto-7089e486",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-03T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T15:44:55.758Z",
+      "excerpt": "via Procom",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
+      "id": "readme:myprocom-portal.procomservices.com/jobs/business-systems-analyst-salesforce-integration-project-toronto-9fc19651",
+      "source": "readme",
+      "company": "Procom",
+      "title": "Business Systems Analyst – Salesforce Integration Project",
+      "location": "Toronto, Ontario, CA",
+      "url": "https://myprocom-portal.procomservices.com/jobs/business-systems-analyst-salesforce-integration-project-toronto-9fc19651",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-03T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T15:44:55.758Z",
+      "excerpt": "via Procom",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
@@ -2342,6 +2394,23 @@
           "url": "https://www.linkedin.com/jobs/view/4466619394",
           "label": "readme"
         }
+      ]
+    },
+    {
+      "id": "readme:builtintoronto.com/job/servicenow-specialist/12745527",
+      "source": "readme",
+      "company": "Payments Canada",
+      "title": "ServiceNow Specialist",
+      "location": "Toronto, ON, Canada",
+      "url": "https://builtintoronto.com/job/servicenow-specialist/12745527",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-02T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T15:44:55.758Z",
+      "excerpt": "via Built In Toronto",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
       ]
     },
     {
@@ -4455,6 +4524,23 @@
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "source": "readme",
+      "company": "BMO",
+      "title": "ServiceNow ITOM &amp; HAM Administrator",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T15:44:55.758Z",
+      "excerpt": "via linkedin-guest--2026-12-01--v4.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
       ]
     },
     {
@@ -10788,6 +10874,23 @@
       ]
     },
     {
+      "id": "readme:myprocom-portal.procomservices.com/jobs/servicenow-developer-vancouver-24b15889",
+      "source": "readme",
+      "company": "Procom",
+      "title": "ServiceNow Developer",
+      "location": "Vancouver, British Columbia, CA",
+      "url": "https://myprocom-portal.procomservices.com/jobs/servicenow-developer-vancouver-24b15889",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-11-26T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T15:44:55.758Z",
+      "excerpt": "via Procom",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
       "id": "adzuna:adzuna.ca/details/5979764507",
       "source": "adzuna",
       "company": "IT Accel, Inc",
@@ -13576,6 +13679,23 @@
       "workArrangement": "hybrid",
       "tags": [
         "salesforce"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173",
+      "source": "readme",
+      "company": "ServiceNow",
+      "title": "Solution Sales Executive - Moveworks",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173?position=10&pageNum=0&refId=Fl37mjQ5r2RDKEw%2BdHEBHA%3D%3D&trackingId=4Q8hxDm4qtzLAq1jt8%2BjNA%3D%3D",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-11-23T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T15:44:55.758Z",
+      "excerpt": "via hermes-desktop--2026-11-23--v40.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
       ]
     },
     {
