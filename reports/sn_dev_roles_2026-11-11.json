@@ -1,7 +1,7 @@
 {
  "status": {
   "GC Jobs (federal)": {
-   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31621B",
+   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31618B",
    "raw": 0
   },
   "RemoteOK": {
@@ -9,15 +9,15 @@
    "raw": 0
   },
   "Remotive": {
-   "status": "http 200, 15 jobs",
-   "raw": 15
+   "status": "http 200, 16 jobs",
+   "raw": 16
   },
   "Himalayas": {
-   "status": "p0:20/121168, p1:20/121182, p2:20/121168, p3:20/121168, p4:20/121168",
+   "status": "p0:20/119361, p1:20/119391, p2:20/119361, p3:20/119361, p4:20/119361",
    "raw": 0
   },
   "Jobboom (QC)": {
-   "status": "http 403, 6046B; http 403, 6088B",
+   "status": "http 403, 6046B; http 403, 6067B",
    "raw": 0
   },
   "We Work Remotely": {
@@ -56,6 +56,11 @@
  "dated": [],
  "undated": [],
  "dropped": [
+  {
+   "source": "Remotive",
+   "title": "Freelance Copywriter",
+   "why": "title filter"
+  },
   {
    "source": "Remotive",
    "title": "Full-Stack Developer",
