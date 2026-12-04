@@ -17,7 +17,7 @@
     "dateFilter": "month",
     "scrapedAt": "2026-12-04T00:19:43.038Z",
     "generatedAt": "2026-12-04T00:19:43.038Z",
-    "total": 3686,
+    "total": 3690,
     "newThisScan": 550,
     "retainedFromPrevious": 3165,
     "sources": {
@@ -32,7 +32,8 @@
     "primaryCounts": {
       "servicenow": 913,
       "salesforce": 2641
-    }
+    },
+    "undated": 0
   },
   "jobs": [
     {
@@ -134,6 +135,42 @@
       "postedDate": "2026-12-03T12:00:00.000Z",
       "scrapedAt": "2026-12-03T21:49:43.278Z",
       "excerpt": "via fresh-ca--2026-12-03--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow",
+        "it-reporting"
+      ]
+    },
+    {
+      "id": "readme:adzuna.ca/details/5988670155",
+      "source": "readme",
+      "company": "Innosystech Inc",
+      "title": "Specialized IT Consultant ITSM - Senior - PSRN",
+      "location": "Toronto, Ontario",
+      "url": "https://www.adzuna.ca/details/5988670155",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-03T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T01:30:25.042Z",
+      "excerpt": "via fresh-ca--2026-12-04--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow",
+        "it-reporting"
+      ]
+    },
+    {
+      "id": "readme:adzuna.ca/details/5987646775",
+      "source": "readme",
+      "company": "Solution SFT",
+      "title": "Conseiller(ère) en architecture bureautique - ITSM (C2)",
+      "location": "Québec, Canada",
+      "url": "https://www.adzuna.ca/details/5987646775",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-03T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T01:30:25.042Z",
+      "excerpt": "via fresh-ca--2026-12-04--v1.md",
       "workArrangement": "unknown",
       "tags": [
         "servicenow",
@@ -3820,6 +3857,23 @@
       "postedDate": "2026-12-01T12:00:00.000Z",
       "scrapedAt": "2026-12-03T19:03:06.784Z",
       "excerpt": "via hermes-desktop--2026-12-03--v11.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "source": "readme",
+      "company": "BMO",
+      "title": "ServiceNow ITOM &amp; HAM Administrator",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T01:30:25.042Z",
+      "excerpt": "via linkedin-guest--2026-12-01--v4.md",
       "workArrangement": "unknown",
       "tags": [
         "servicenow"
@@ -12976,6 +13030,23 @@
       "workArrangement": "hybrid",
       "tags": [
         "salesforce"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173",
+      "source": "readme",
+      "company": "ServiceNow",
+      "title": "Solution Sales Executive - Moveworks",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173?position=10&pageNum=0&refId=Fl37mjQ5r2RDKEw%2BdHEBHA%3D%3D&trackingId=4Q8hxDm4qtzLAq1jt8%2BjNA%3D%3D",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-11-23T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T01:30:25.042Z",
+      "excerpt": "via hermes-desktop--2026-11-23--v35.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
       ]
     },
     {
