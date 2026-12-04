@@ -17,7 +17,7 @@
     "dateFilter": "month",
     "scrapedAt": "2026-12-04T06:10:42.016Z",
     "generatedAt": "2026-12-04T06:10:42.016Z",
-    "total": 3694,
+    "total": 3697,
     "newThisScan": 558,
     "retainedFromPrevious": 3169,
     "sources": {
@@ -32,7 +32,8 @@
     "primaryCounts": {
       "servicenow": 918,
       "salesforce": 2648
-    }
+    },
+    "undated": 0
   },
   "jobs": [
     {
@@ -277,6 +278,40 @@
       "postedDate": "2026-12-03T12:00:00.000Z",
       "scrapedAt": "2026-12-04T03:46:56.388Z",
       "excerpt": "via fresh-ca--2026-12-04--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4498160864",
+      "source": "readme",
+      "company": "ServiceNow",
+      "title": "Solution Sales Executive - Moveworks",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4498160864",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-03T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T06:54:57.647Z",
+      "excerpt": "via hermes-desktop--2026-12-04--v18.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/staff-information-security-analyst-at-servicenow-4498177469",
+      "source": "readme",
+      "company": "ServiceNow",
+      "title": "Staff Information Security Analyst",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/staff-information-security-analyst-at-servicenow-4498177469",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-03T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T06:54:57.647Z",
+      "excerpt": "via hermes-desktop--2026-12-04--v19.md",
       "workArrangement": "unknown",
       "tags": [
         "servicenow"
@@ -4110,6 +4145,23 @@
       "postedDate": "2026-12-01T12:00:00.000Z",
       "scrapedAt": "2026-12-03T19:03:06.784Z",
       "excerpt": "via hermes-desktop--2026-12-03--v11.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "source": "readme",
+      "company": "BMO",
+      "title": "ServiceNow ITOM &amp; HAM Administrator",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T06:54:57.647Z",
+      "excerpt": "via linkedin-guest--2026-12-01--v4.md",
       "workArrangement": "unknown",
       "tags": [
         "servicenow"
