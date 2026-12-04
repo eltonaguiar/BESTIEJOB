@@ -17,7 +17,7 @@
     "dateFilter": "month",
     "scrapedAt": "2026-12-04T03:08:35.334Z",
     "generatedAt": "2026-12-04T03:08:35.334Z",
-    "total": 3687,
+    "total": 3691,
     "newThisScan": 548,
     "retainedFromPrevious": 3170,
     "sources": {
@@ -32,7 +32,8 @@
     "primaryCounts": {
       "servicenow": 912,
       "salesforce": 2645
-    }
+    },
+    "undated": 0
   },
   "jobs": [
     {
@@ -174,6 +175,57 @@
       "tags": [
         "servicenow",
         "it-reporting"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/servicenow-solutions-architect-at-beachhead-4498232793",
+      "source": "readme",
+      "company": "BeachHead",
+      "title": "ServiceNow Solutions Architect",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-solutions-architect-at-beachhead-4498232793",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-03T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T03:46:56.388Z",
+      "excerpt": "via fresh-ca--2026-12-04--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/sales-director-crm-sales-at-servicenow-4498174551",
+      "source": "readme",
+      "company": "ServiceNow",
+      "title": "Sales Director - CRM Sales",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/sales-director-crm-sales-at-servicenow-4498174551",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-03T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T03:46:56.388Z",
+      "excerpt": "via hermes-desktop--2026-12-03--v16.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4498160864",
+      "source": "readme",
+      "company": "ServiceNow",
+      "title": "Solution Sales Executive - Moveworks",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4498160864",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-03T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T03:46:56.388Z",
+      "excerpt": "via hermes-desktop--2026-12-04--v17.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
       ]
     },
     {
@@ -3896,6 +3948,23 @@
       "postedDate": "2026-12-01T12:00:00.000Z",
       "scrapedAt": "2026-12-03T19:03:06.784Z",
       "excerpt": "via hermes-desktop--2026-12-03--v11.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "source": "readme",
+      "company": "BMO",
+      "title": "ServiceNow ITOM &amp; HAM Administrator",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T12:00:00.000Z",
+      "scrapedAt": "2026-12-04T03:46:56.388Z",
+      "excerpt": "via linkedin-guest--2026-12-01--v4.md",
       "workArrangement": "unknown",
       "tags": [
         "servicenow"
