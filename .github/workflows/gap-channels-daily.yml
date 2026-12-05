@@ -11,7 +11,7 @@ name: Gap channels (Workday / Phenom / Oracle / Job Bank / Workable)
 on:
   schedule:
     # Every 6 hours at :40, off the hourly scan's :00 and fresh-ca's :25 slots.
-    - cron: '40 */6 * * *'
+    - cron: '40 12 */2 * *'
   workflow_dispatch:
     inputs:
       days:
