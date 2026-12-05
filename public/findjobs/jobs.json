@@ -17,7 +17,7 @@
     "dateFilter": "month",
     "scrapedAt": "2026-12-05T03:06:54.300Z",
     "generatedAt": "2026-12-05T03:06:54.300Z",
-    "total": 2966,
+    "total": 2971,
     "newThisScan": 512,
     "retainedFromPrevious": 2486,
     "sources": {
@@ -31,7 +31,8 @@
     "primaryCounts": {
       "servicenow": 753,
       "salesforce": 2084
-    }
+    },
+    "undated": 0
   },
   "jobs": [
     {
@@ -162,6 +163,42 @@
       ],
       "verifiedAt": "2026-12-05T02:09:50.842358+00:00",
       "verifyState": "live"
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/senior-bmc-remedy-helix-itsm-consultant-at-russell-tobin-4496108801",
+      "source": "readme",
+      "company": "Russell Tobin",
+      "title": "Senior BMC Remedy/Helix ITSM Consultant",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/senior-bmc-remedy-helix-itsm-consultant-at-russell-tobin-4496108801",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-04T12:00:00.000Z",
+      "scrapedAt": "2026-12-05T03:45:28.037Z",
+      "excerpt": "via fresh-ca--2026-12-05--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow",
+        "it-reporting"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/senior-bmc-helix-itsm-developer-consultant-at-thoughtstorm-4497556861",
+      "source": "readme",
+      "company": "ThoughtStorm",
+      "title": "Senior BMC Helix ITSM Developer / Consultant",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/senior-bmc-helix-itsm-developer-consultant-at-thoughtstorm-4497556861",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-04T12:00:00.000Z",
+      "scrapedAt": "2026-12-05T03:45:28.037Z",
+      "excerpt": "via fresh-ca--2026-12-05--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow",
+        "it-reporting"
+      ]
     },
     {
       "id": "adzuna:adzuna.ca/details/5989781311",
@@ -1219,6 +1256,40 @@
       ],
       "verifiedAt": "2026-12-05T02:09:50.842358+00:00",
       "verifyState": "unknown"
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/sales-director-crm-sales-at-servicenow-4498174551",
+      "source": "readme",
+      "company": "ServiceNow",
+      "title": "Sales Director - CRM Sales",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/sales-director-crm-sales-at-servicenow-4498174551",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-03T12:00:00.000Z",
+      "scrapedAt": "2026-12-05T03:45:28.037Z",
+      "excerpt": "via hermes-desktop--2026-12-04--v6.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4498160864",
+      "source": "readme",
+      "company": "ServiceNow",
+      "title": "Solution Sales Executive - Moveworks",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4498160864",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-03T12:00:00.000Z",
+      "scrapedAt": "2026-12-05T03:45:28.037Z",
+      "excerpt": "via hermes-desktop--2026-12-04--v6.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
     },
     {
       "id": "adzuna:adzuna.ca/details/5987844366",
@@ -5056,6 +5127,23 @@
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "source": "readme",
+      "company": "BMO",
+      "title": "ServiceNow ITOM &amp; HAM Administrator",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T12:00:00.000Z",
+      "scrapedAt": "2026-12-05T03:45:28.037Z",
+      "excerpt": "via linkedin-guest--2026-12-01--v4.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
       ]
     },
     {
