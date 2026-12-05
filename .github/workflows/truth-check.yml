@@ -11,7 +11,7 @@ on:
       - 'tools/build_site.py'
       - 'tools/import_fresh_rows.py'
   schedule:
-    - cron: '17 * * * *'
+    - cron: '17 12 * * *'
   workflow_dispatch:
 
 permissions:
