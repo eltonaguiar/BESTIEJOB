@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-05T19:05:33+00:00",
+ "generatedAt": "2026-12-05T20:11:59+00:00",
  "timezone": "America/Toronto",
- "count": 2326,
+ "count": 2327,
  "appliedHidden": 9,
  "sources": [
   "Adzuna",
@@ -241,6 +241,48 @@
     {
      "name": "Adzuna",
      "url": "https://www.adzuna.ca/search?q=Salesforce%20Deliver%20Manager%20Plative&loc=Canada"
+    }
+   ],
+   "toronto": false
+  },
+  {
+   "posted": "2026-12-05",
+   "title": "Senior Salesforce Business Systems Analyst (Health Cloud & HLS)",
+   "company": "Jade Global",
+   "location": "Canada",
+   "url": "https://ca.linkedin.com/jobs/view/senior-salesforce-business-systems-analyst-health-cloud-hls-at-jade-global-4497764400",
+   "note": "linkedin",
+   "family": "salesforce",
+   "familyLabel": "Salesforce",
+   "source": "LinkedIn",
+   "verified": "Aggregator",
+   "match": 56,
+   "matchReasons": [
+    "Salesforce",
+    "Role fit",
+    "Canada / remote"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "senior salesforce business systems analyst (health cloud & hls) jade global canada linkedin salesforce linkedin salesforce role fit canada / remote  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Senior%20Salesforce%20Business%20Systems%20Analyst%20%28Health%20Cloud%20%26%20HLS%29%20Jade%20Global+Canada+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Salesforce%20Business%20Systems%20Analyst%20%28Health%20Cloud%20%26%20HLS%29%20Jade%20Global&location=Canada"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Senior%20Salesforce%20Business%20Systems%20Analyst%20%28Health%20Cloud%20%26%20HLS%29%20Jade%20Global&l=Canada"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Senior%20Salesforce%20Business%20Systems%20Analyst%20%28Health%20Cloud%20%26%20HLS%29%20Jade%20Global&loc=Canada"
     }
    ],
    "toronto": false
@@ -1648,48 +1690,6 @@
   {
    "posted": "2026-12-04",
    "title": "Salesforce Developer",
-   "company": "TekStaff IT Solutions",
-   "location": "Toronto, Ontario, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/salesforce-developer-at-tekstaff-it-solutions-4498599684",
-   "note": "linkedin",
-   "family": "salesforce",
-   "familyLabel": "Salesforce",
-   "source": "LinkedIn",
-   "verified": "Aggregator",
-   "match": 60,
-   "matchReasons": [
-    "Salesforce",
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "salesforce developer tekstaff it solutions toronto, ontario, canada linkedin salesforce linkedin salesforce role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Salesforce%20Developer%20TekStaff%20IT%20Solutions+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Developer%20TekStaff%20IT%20Solutions&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Developer%20TekStaff%20IT%20Solutions&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Salesforce%20Developer%20TekStaff%20IT%20Solutions&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-12-04",
-   "title": "Salesforce Developer",
    "company": "Delpath",
    "location": "Toronto, Ontario, Canada",
    "url": "https://ca.linkedin.com/jobs/view/salesforce-developer-at-delpath-4498588971",
@@ -1858,6 +1858,48 @@
     {
      "name": "Adzuna",
      "url": "https://www.adzuna.ca/search?q=Salesforce%20DevOps%20Engineer%20%28AWS%20%E2%80%93%20Banking%20Domain%29%20Enterprise%20Solutions%20Inc.&loc=Mississauga"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-04",
+   "title": "Salesforce Developer",
+   "company": "TekStaff IT Solutions",
+   "location": "Toronto, Ontario, Canada",
+   "url": "https://ca.linkedin.com/jobs/view/salesforce-developer-at-tekstaff-it-solutions-4498599684",
+   "note": "linkedin",
+   "family": "salesforce",
+   "familyLabel": "Salesforce",
+   "source": "LinkedIn",
+   "verified": "Aggregator",
+   "match": 60,
+   "matchReasons": [
+    "Salesforce",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "salesforce developer tekstaff it solutions toronto, ontario, canada linkedin salesforce linkedin salesforce role fit toronto area  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Salesforce%20Developer%20TekStaff%20IT%20Solutions+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Developer%20TekStaff%20IT%20Solutions&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Developer%20TekStaff%20IT%20Solutions&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Salesforce%20Developer%20TekStaff%20IT%20Solutions&loc=Toronto"
     }
    ],
    "toronto": true
@@ -7610,6 +7652,48 @@
   },
   {
    "posted": "2026-12-02",
+   "title": "Principle Salesforce Developer",
+   "company": "Moneris",
+   "location": "Toronto, Ontario, Canada",
+   "url": "https://www.linkedin.com/jobs/view/4466619394",
+   "note": "readme",
+   "family": "salesforce",
+   "familyLabel": "Salesforce",
+   "source": "LinkedIn",
+   "verified": "Aggregator",
+   "match": 60,
+   "matchReasons": [
+    "Salesforce",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "principle salesforce developer moneris toronto, ontario, canada linkedin salesforce readme salesforce role fit toronto area  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Principle%20Salesforce%20Developer%20Moneris+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Principle%20Salesforce%20Developer%20Moneris&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Principle%20Salesforce%20Developer%20Moneris&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Principle%20Salesforce%20Developer%20Moneris&loc=Toronto"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-02",
    "title": "Salesforce DevOps Engineer",
    "company": "Zortech Solutions",
    "location": "Toronto, Ontario",
@@ -8165,55 +8249,6 @@
     {
      "name": "Adzuna",
      "url": "https://www.adzuna.ca/search?q=Sr.%20Salesforce%20Developer%20%E2%80%93%20Financial%20Services%20Cloud%20Sagen&loc=Oakville"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-12-02",
-   "title": "Principle Salesforce Developer",
-   "company": "Moneris",
-   "location": "Toronto",
-   "url": "https://moneris.wd3.myworkdayjobs.com/en-US/Moneris/job/Toronto/Principle-Software-Developer_JR106006-2",
-   "note": "workday",
-   "family": "salesforce",
-   "familyLabel": "Salesforce",
-   "source": "Workday ATS",
-   "verified": "Employer board",
-   "match": 60,
-   "matchReasons": [
-    "Salesforce",
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "principle salesforce developer moneris toronto workday ats salesforce workday salesforce role fit toronto area  ",
-   "alternates": [
-    {
-     "source": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4466619394",
-     "label": "LinkedIn · Toronto",
-     "gated": false
-    }
-   ],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Principle%20Salesforce%20Developer%20Moneris+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Principle%20Salesforce%20Developer%20Moneris&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Principle%20Salesforce%20Developer%20Moneris&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Principle%20Salesforce%20Developer%20Moneris&loc=Toronto"
     }
    ],
    "toronto": true
