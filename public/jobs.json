@@ -17,7 +17,7 @@
     "dateFilter": "month",
     "scrapedAt": "2026-12-05T06:09:26.231Z",
     "generatedAt": "2026-12-05T06:09:26.231Z",
-    "total": 2972,
+    "total": 2977,
     "newThisScan": 535,
     "retainedFromPrevious": 2472,
     "sources": {
@@ -31,7 +31,8 @@
     "primaryCounts": {
       "servicenow": 757,
       "salesforce": 2089
-    }
+    },
+    "undated": 0
   },
   "jobs": [
     {
@@ -339,6 +340,42 @@
       "scrapedAt": "2026-12-05T03:45:28.037Z",
       "excerpt": "via fresh-ca--2026-12-05--v1.md",
       "workArrangement": "unknown",
+      "tags": [
+        "servicenow",
+        "it-reporting"
+      ]
+    },
+    {
+      "id": "readme:adzuna.ca/details/5989905506",
+      "source": "readme",
+      "company": "vTech Solution",
+      "title": "Senior BMC Helix ITSM Consultant",
+      "location": "Regent Park, City of Toronto",
+      "url": "https://www.adzuna.ca/details/5989905506",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-04T12:00:00.000Z",
+      "scrapedAt": "2026-12-05T06:51:12.847Z",
+      "excerpt": "via fresh-ca--2026-12-05--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow",
+        "it-reporting"
+      ]
+    },
+    {
+      "id": "readme:adzuna.ca/details/5989905489",
+      "source": "readme",
+      "company": "Cloud Resourcing",
+      "title": "CLDRSRC10536 - ITSM Consultant - Toronto, ON - Hybrid - 2 days a week onsite",
+      "location": "Regent Park, City of Toronto",
+      "url": "https://www.adzuna.ca/details/5989905489",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-04T12:00:00.000Z",
+      "scrapedAt": "2026-12-05T06:51:12.847Z",
+      "excerpt": "via fresh-ca--2026-12-05--v1.md",
+      "workArrangement": "hybrid",
       "tags": [
         "servicenow",
         "it-reporting"
@@ -1570,6 +1607,40 @@
       ],
       "verifiedAt": "2026-12-05T02:09:50.842358+00:00",
       "verifyState": "unknown"
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/sales-director-crm-sales-at-servicenow-4498174551",
+      "source": "readme",
+      "company": "ServiceNow",
+      "title": "Sales Director - CRM Sales",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/sales-director-crm-sales-at-servicenow-4498174551",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-03T12:00:00.000Z",
+      "scrapedAt": "2026-12-05T06:51:12.847Z",
+      "excerpt": "via hermes-desktop--2026-12-04--v8.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4498160864",
+      "source": "readme",
+      "company": "ServiceNow",
+      "title": "Solution Sales Executive - Moveworks",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4498160864",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-03T12:00:00.000Z",
+      "scrapedAt": "2026-12-05T06:51:12.847Z",
+      "excerpt": "via hermes-desktop--2026-12-04--v8.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
+      ]
     },
     {
       "id": "adzuna:adzuna.ca/details/5987844366",
@@ -5370,6 +5441,23 @@
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
+      ]
+    },
+    {
+      "id": "readme:ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "source": "readme",
+      "company": "BMO",
+      "title": "ServiceNow ITOM &amp; HAM Administrator",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/servicenow-itom-ham-administrator-at-bmo-4490380189",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-01T12:00:00.000Z",
+      "scrapedAt": "2026-12-05T06:51:12.847Z",
+      "excerpt": "via linkedin-guest--2026-12-01--v4.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "servicenow"
       ]
     },
     {
