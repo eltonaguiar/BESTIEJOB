@@ -1,6 +1,6 @@
 # ServiceNow developer roles outside the current feeds
 
-Run: 2026-12-05 13:24 local. Term: `servicenow`.
+Run: 2026-12-06 13:24 local. Term: `servicenow`.
 
 Sources already feeding bestiejob (Job Bank, GoJobs, SmartRecruiters,
 Greenhouse, Lever, Ashby, Workday tenants, CareerBeacon, Dice, Procom,
@@ -10,11 +10,11 @@ Built In) are excluded by design.
 
 | Source | Result | Raw hits |
 | --- | --- | --- |
-| GC Jobs (federal) | emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31619B | 0 |
+| GC Jobs (federal) | emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31622B | 0 |
 | RemoteOK | http 200, 100 jobs | 0 |
-| Remotive | http 200, 15 jobs | 15 |
-| Himalayas | p0:20/122176, p1:20/122210, p2:20/122176, p3:20/122174, p4:20/122174 | 0 |
-| Jobboom (QC) | http 403, 5918B; http 403, 5947B | 0 |
+| Remotive | http 200, 14 jobs | 14 |
+| Himalayas | p0:20/122954, p1:20/122954, p2:20/122954, p3:20/122954, p4:20/122954 | 0 |
+| Jobboom (QC) | http 403, 5922B; http 403, 5961B | 0 |
 | We Work Remotely | http 200; http 200 | 0 |
 | Hacker News hiring | thread 22665398, 0 SN comments | 0 |
 | Reddit r/servicenow | http 403 (blocked) | 0 |
@@ -41,6 +41,7 @@ They are not eligible to become dated board rows.
 
 | Source | Title | Why |
 | --- | --- | --- |
+| Remotive | Freelance Writer | title filter |
 | Remotive | Freelance Copywriter | title filter |
 | Remotive | Full-Stack Developer | title filter |
 | Remotive | Produktspezialist:in (German-speaking) | title filter |
@@ -54,5 +55,3 @@ They are not eligible to become dated board rows.
 | Remotive | Senior React Full-stack Developer | title filter |
 | Remotive | Inside Sales Contractor | title filter |
 | Remotive | Tier III Service Desk Engineer | title filter |
-| Remotive | US Remote Patient Care Advocate (Customer Service) | title filter |
-| Remotive | Content Reviewer - United States | title filter |

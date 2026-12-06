@@ -1,7 +1,7 @@
 {
  "status": {
   "GC Jobs (federal)": {
-   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31619B",
+   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31622B",
    "raw": 0
   },
   "RemoteOK": {
@@ -9,15 +9,15 @@
    "raw": 0
   },
   "Remotive": {
-   "status": "http 200, 15 jobs",
-   "raw": 15
+   "status": "http 200, 14 jobs",
+   "raw": 14
   },
   "Himalayas": {
-   "status": "p0:20/122176, p1:20/122210, p2:20/122176, p3:20/122174, p4:20/122174",
+   "status": "p0:20/122954, p1:20/122954, p2:20/122954, p3:20/122954, p4:20/122954",
    "raw": 0
   },
   "Jobboom (QC)": {
-   "status": "http 403, 5918B; http 403, 5947B",
+   "status": "http 403, 5922B; http 403, 5961B",
    "raw": 0
   },
   "We Work Remotely": {
@@ -56,6 +56,11 @@
  "dated": [],
  "undated": [],
  "dropped": [
+  {
+   "source": "Remotive",
+   "title": "Freelance Writer",
+   "why": "title filter"
+  },
   {
    "source": "Remotive",
    "title": "Freelance Copywriter",
@@ -119,16 +124,6 @@
   {
    "source": "Remotive",
    "title": "Tier III Service Desk Engineer",
-   "why": "title filter"
-  },
-  {
-   "source": "Remotive",
-   "title": "US Remote Patient Care Advocate (Customer Service)",
-   "why": "title filter"
-  },
-  {
-   "source": "Remotive",
-   "title": "Content Reviewer - United States",
    "why": "title filter"
   }
  ]
