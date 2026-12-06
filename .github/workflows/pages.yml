@@ -9,11 +9,16 @@ on:
       - 'README.md'
       - 'tools/build_site.py'
       - '.github/workflows/pages.yml'
+  # The hourly scan commits its refresh with [skip ci], so a data-only push
+  # never triggers this workflow. Redeploy as soon as a scan finishes instead
+  # of waiting for the daily fallback below.
+  workflow_run:
+    workflows: ["Hourly Job Scan"]
+    types: [completed]
+    branches: [main]
   schedule:
-    # The hourly scan commits its refresh with [skip ci], so a data-only push
-    # never triggered this workflow and the live page could lag behind main
-    # indefinitely. Redeploy hourly, a little after the :00 scan finishes.
-    - cron: '35 * * * *'
+    # Daily safety net in case the workflow_run trigger is missed.
+    - cron: '35 15 * * *'
   workflow_dispatch:
 
 permissions:
@@ -27,6 +32,7 @@ concurrency:
 
 jobs:
   build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
