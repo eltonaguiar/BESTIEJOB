@@ -7,4 +7,3 @@ task: servicenow-salesforce-other
 
 | Posted | Role | Company | Location | URL | Note |
 |---|---|---|---|---|---|
-| 2026-11-05 | [ServiceNow OTSM and CMDB Technical Consultant](https://ca.linkedin.com/jobs/view/servicenow-otsm-and-cmdb-technical-consultant-at-yochana-4486753505) | Yochana | Canada | https://ca.linkedin.com/jobs/view/servicenow-otsm-and-cmdb-technical-consultant-at-yochana-4486753505 | linkedin |
