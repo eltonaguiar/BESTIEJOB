@@ -1,3 +1,4 @@
+<!-- merged 2026-12-07T094808Z: +3 new, 3 duplicate, version 2 -->
 | Posted | Role | Company | Location | URL |
 |---|---|---|---|---|
 | 2026-12-03 | Sales Director - CRM Sales | ServiceNow | Toronto, ON | https://www.linkedin.com/jobs/view/4498174551/ |

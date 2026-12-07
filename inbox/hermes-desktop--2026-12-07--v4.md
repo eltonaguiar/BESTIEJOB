@@ -1,3 +1,4 @@
+<!-- merged 2026-12-07T094808Z: +4 new, 1 duplicate, version 2 -->
 # Hermes desktop harvest - 2026-12-07 (LinkedIn guest API)
 
 | Posted | Role | Company | Location | URL |
