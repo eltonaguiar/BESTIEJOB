@@ -1,7 +1,7 @@
 {
  "status": {
   "GC Jobs (federal)": {
-   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31622B",
+   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31618B",
    "raw": 0
   },
   "RemoteOK": {
@@ -13,11 +13,11 @@
    "raw": 14
   },
   "Himalayas": {
-   "status": "p0:20/122954, p1:20/122954, p2:20/122954, p3:20/122954, p4:20/122954",
+   "status": "p0:20/123889, p1:20/123904, p2:20/123889, p3:20/123889, p4:20/123889",
    "raw": 0
   },
   "Jobboom (QC)": {
-   "status": "http 403, 5922B; http 403, 5961B",
+   "status": "http 403, 5919B; http 403, 5948B",
    "raw": 0
   },
   "We Work Remotely": {
@@ -56,6 +56,11 @@
  "dated": [],
  "undated": [],
  "dropped": [
+  {
+   "source": "Remotive",
+   "title": "US Remote Patient Care Advocate (Customer Service)",
+   "why": "title filter"
+  },
   {
    "source": "Remotive",
    "title": "Freelance Writer",
@@ -119,11 +124,6 @@
   {
    "source": "Remotive",
    "title": "Inside Sales Contractor",
-   "why": "title filter"
-  },
-  {
-   "source": "Remotive",
-   "title": "Tier III Service Desk Engineer",
    "why": "title filter"
   }
  ]
