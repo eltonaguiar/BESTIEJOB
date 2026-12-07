@@ -13,7 +13,7 @@ on:
     # The hourly scan commits its refresh with [skip ci], so a data-only push
     # never triggered this workflow and the live page could lag behind main
     # indefinitely. Redeploy hourly, a little after the :00 scan finishes.
-    - cron: '35 15 * * *'
+    - cron: '35 * * * *'
   workflow_dispatch:
 
 permissions:
