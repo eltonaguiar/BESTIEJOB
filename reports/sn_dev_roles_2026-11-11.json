@@ -1,23 +1,23 @@
 {
  "status": {
   "GC Jobs (federal)": {
-   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31618B",
+   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31621B",
    "raw": 0
   },
   "RemoteOK": {
-   "status": "http 200, 100 jobs",
+   "status": "http 200, 101 jobs",
    "raw": 0
   },
   "Remotive": {
-   "status": "http 200, 14 jobs",
-   "raw": 14
+   "status": "http 200, 15 jobs",
+   "raw": 15
   },
   "Himalayas": {
-   "status": "p0:20/123889, p1:20/123904, p2:20/123889, p3:20/123889, p4:20/123889",
+   "status": "p0:20/123777, p1:20/123778, p2:20/123777, p3:20/123777, p4:20/123777",
    "raw": 0
   },
   "Jobboom (QC)": {
-   "status": "http 403, 5919B; http 403, 5948B",
+   "status": "http 403, 5922B; http 403, 5950B",
    "raw": 0
   },
   "We Work Remotely": {
@@ -56,6 +56,11 @@
  "dated": [],
  "undated": [],
  "dropped": [
+  {
+   "source": "Remotive",
+   "title": "Tier III Service Desk Engineer",
+   "why": "title filter"
+  },
   {
    "source": "Remotive",
    "title": "US Remote Patient Care Advocate (Customer Service)",
