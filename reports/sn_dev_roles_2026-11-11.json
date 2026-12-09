@@ -9,15 +9,15 @@
    "raw": 0
   },
   "Remotive": {
-   "status": "http 200, 15 jobs",
-   "raw": 15
+   "status": "http 200, 13 jobs",
+   "raw": 13
   },
   "Himalayas": {
-   "status": "p0:20/123777, p1:20/123778, p2:20/123777, p3:20/123777, p4:20/123777",
+   "status": "p0:20/122098, p1:20/122098, p2:20/122098, p3:20/122098, p4:20/122098",
    "raw": 0
   },
   "Jobboom (QC)": {
-   "status": "http 403, 5922B; http 403, 5950B",
+   "status": "http 403, 5946B; http 403, 5977B",
    "raw": 0
   },
   "We Work Remotely": {
@@ -37,7 +37,7 @@
    "raw": 0
   },
   "Jobrapido CA": {
-   "status": "http 200, 0 SN links",
+   "status": "http 429",
    "raw": 0
   },
   "Monster.ca": {
@@ -103,11 +103,6 @@
   },
   {
    "source": "Remotive",
-   "title": "Content Creator - YouTube",
-   "why": "title filter"
-  },
-  {
-   "source": "Remotive",
    "title": "Remote Office Assistant",
    "why": "title filter"
   },
@@ -124,11 +119,6 @@
   {
    "source": "Remotive",
    "title": "Senior React Full-stack Developer",
-   "why": "title filter"
-  },
-  {
-   "source": "Remotive",
-   "title": "Inside Sales Contractor",
    "why": "title filter"
   }
  ]
