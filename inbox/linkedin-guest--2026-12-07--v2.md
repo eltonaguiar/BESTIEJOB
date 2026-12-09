@@ -1,3 +1,4 @@
+<!-- merged 2026-12-09T095022Z: +1 new, 2 duplicate, version 2 -->
 ---
 model: linkedin-guest
 scanned_at: 2026-12-07T12:21:20Z

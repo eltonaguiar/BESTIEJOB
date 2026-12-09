@@ -1,3 +1,4 @@
+<!-- merged 2026-12-09T095022Z: +1 new, 8 duplicate, version 2 -->
 # Hermes desktop harvest — 2026-12-08 (v1)
 
 | Posted | Role | Company | Location | URL |
