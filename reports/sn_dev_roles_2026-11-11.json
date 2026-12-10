@@ -1,7 +1,7 @@
 {
  "status": {
   "GC Jobs (federal)": {
-   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31621B",
+   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31622B",
    "raw": 0
   },
   "RemoteOK": {
@@ -9,15 +9,15 @@
    "raw": 0
   },
   "Remotive": {
-   "status": "http 200, 13 jobs",
-   "raw": 13
+   "status": "http 200, 14 jobs",
+   "raw": 14
   },
   "Himalayas": {
-   "status": "p0:20/122098, p1:20/122098, p2:20/122098, p3:20/122098, p4:20/122098",
+   "status": "p0:20/121953, p1:20/121961, p2:20/121953, p3:20/121953, p4:20/121953",
    "raw": 0
   },
   "Jobboom (QC)": {
-   "status": "http 403, 5946B; http 403, 5977B",
+   "status": "http 403, 5945B; http 403, 5975B",
    "raw": 0
   },
   "We Work Remotely": {
@@ -33,7 +33,7 @@
    "raw": 0
   },
   "Careerjet CA": {
-   "status": "http 200; http 200",
+   "status": "Timeout; Timeout",
    "raw": 0
   },
   "Jobrapido CA": {
@@ -56,6 +56,11 @@
  "dated": [],
  "undated": [],
  "dropped": [
+  {
+   "source": "Remotive",
+   "title": "Inside Sales Contractor",
+   "why": "title filter"
+  },
   {
    "source": "Remotive",
    "title": "Tier III Service Desk Engineer",
