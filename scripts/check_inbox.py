@@ -16,6 +16,10 @@ Rules enforced here (violations exit 1):
     legal — the merger skips them on purpose — but a *relative* date is an error
     because it silently means "no date".
   * a dated row carries an absolute http(s) URL somewhere in the row
+  * a row naming a sales/exec title at the product vendor (ServiceNow /
+    Salesforce) is rejected on the way in, mirroring scripts/board_invariants.py.
+    Historic submissions are ratcheted against config/inbox_vendor_sales_baseline.json
+    rather than rewritten, so the record of what an agent submitted is not lost.
 
 Usage:
   python3 scripts/check_inbox.py
@@ -25,6 +29,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import sys
 from datetime import date
@@ -40,6 +45,25 @@ URL_RE = re.compile(r"https?://[^\s|)\]]+")
 # Markers that mean "no posted date published". The merger skips these rows.
 UNDATED_MARKERS = {"", "—", "–", "-", "?", "n/a", "na", "unknown", "tbd", "none"}
 
+# Vendor-sales exclusion, kept in line with scripts/board_invariants.py so the
+# inbox rejects on the way in exactly what the board would flag on the way out.
+# A row can name a sales motion and still be an engineering role, so an
+# engineering title wins.
+VENDOR_CO = re.compile(r"\bservice\s?now\b|\bsalesforce\b", re.I)
+SALES_TITLE = re.compile(
+    r"\b(account executive|account manager|sales director|sales representative|"
+    r"sales executive|sales development|partner sales|pre-?sales|enterprise sales|"
+    r"commercial account|sales manager|business development)\b",
+    re.I,
+)
+ENG_TITLE = re.compile(
+    r"\b(developer|engineer|architect|administrator|admin|analyst|consultant|"
+    r"technical|qa|integration|implementation|specialist)\b",
+    re.I,
+)
+
+BASELINE = ROOT / "config" / "inbox_vendor_sales_baseline.json"
+
 IGNORED_PREFIXES = ("_", "TEMPLATE", "README")
 
 
@@ -47,9 +71,19 @@ def cells_of(line: str) -> list[str]:
     return [c.strip() for c in line.strip().strip("|").split("|")]
 
 
-def check_file(path: Path) -> tuple[list[str], dict[str, int]]:
-    """Return (errors, stats). Stats are informational only."""
+def is_vendor_sales(role: str, company: str) -> bool:
+    """A sales/exec title at the product vendor, which the board excludes."""
+    return bool(
+        VENDOR_CO.search(company)
+        and SALES_TITLE.search(role)
+        and not ENG_TITLE.search(role)
+    )
+
+
+def check_file(path: Path) -> tuple[list[str], dict[str, int], list[str]]:
+    """Return (errors, stats, vendor_sales_hits). Vendor-sales hits are ratcheted, not fatal."""
     errors: list[str] = []
+    sales: list[str] = []
     stats = {"dated": 0, "undated": 0, "rows": 0}
 
     m = NAME_RE.match(path.name)
@@ -101,12 +135,20 @@ def check_file(path: Path) -> tuple[list[str], dict[str, int]]:
                 "or an em dash if the page publishes none"
             )
 
-    return errors, stats
+        if is_vendor_sales(cells[1], cells[2]):
+            sales.append(f"{where}: '{cells[1][:60]}' at '{cells[2][:30]}'")
+
+    return errors, stats, sales
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--file", action="append", default=None, help="check only this file (repeatable)")
+    ap.add_argument(
+        "--update-baseline",
+        action="store_true",
+        help="rewrite config/inbox_vendor_sales_baseline.json to the current vendor-sales count",
+    )
     args = ap.parse_args()
 
     if args.file:
@@ -126,10 +168,12 @@ def main() -> int:
         return 0
 
     all_errors: list[str] = []
+    all_sales: list[str] = []
     totals = {"files": len(files), "rows": 0, "dated": 0, "undated": 0}
     for path in files:
-        errors, stats = check_file(path)
+        errors, stats, sales = check_file(path)
         all_errors.extend(errors)
+        all_sales.extend(sales)
         for k in ("rows", "dated", "undated"):
             totals[k] += stats[k]
 
@@ -137,6 +181,39 @@ def main() -> int:
         f"inbox: {totals['files']} files, {totals['rows']} rows "
         f"({totals['dated']} dated, {totals['undated']} undated)"
     )
+    # Vendor-sales is a ratchet, not a wall. Historic submissions stay on record
+    # (deleting them would erase the fact that an agent submitted them), but the
+    # count may never grow.
+    baseline = 0
+    if BASELINE.exists():
+        try:
+            baseline = int(json.loads(BASELINE.read_text(encoding="utf-8"))["vendor_sales"])
+        except (ValueError, KeyError, TypeError):
+            print(f"::warning::could not read {BASELINE}; treating baseline as 0", file=sys.stderr)
+
+    if args.update_baseline:
+        BASELINE.parent.mkdir(parents=True, exist_ok=True)
+        BASELINE.write_text(
+            json.dumps({"vendor_sales": len(all_sales)}, indent=2) + "\n", encoding="utf-8"
+        )
+        baseline = len(all_sales)  # adopt the new baseline in this same run, so it exits 0
+        print(f"baseline updated: vendor_sales={len(all_sales)}")
+
+    print(f"vendor-sales rows in inbox: {len(all_sales)} (baseline {baseline})")
+    if len(all_sales) > baseline:
+        print(
+            f"\n{len(all_sales) - baseline} NEW vendor-sales row(s) — the board excludes a sales/exec role "
+            f"at the product vendor (baseline {baseline}):",
+            file=sys.stderr,
+        )
+        for hit in all_sales[:25]:
+            print(f"  x {hit}", file=sys.stderr)
+        if len(all_sales) > 25:
+            print(f"  … {len(all_sales) - 25} more", file=sys.stderr)
+        all_errors.append(
+            f"vendor-sales grew from {baseline} to {len(all_sales)}; reject these rows at submission"
+        )
+
     if all_errors:
         print(f"\n{len(all_errors)} violation(s):", file=sys.stderr)
         for err in all_errors[:40]:
