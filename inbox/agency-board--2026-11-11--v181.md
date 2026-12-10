@@ -4,4 +4,3 @@
 | Posted | Role | Company | Location | Note |
 | --- | --- | --- | --- | --- |
 | 2026-11-10 | [Salesforce Developer](https://www.careerbeacon.com/en/job/2200774/service-new-brunswick) | Service New Brunswick | NB, CA | via CareerBeacon |
-| 2026-11-09 | [Sr. Salesforce Developer](https://builtintoronto.com/job/sr-salesforce-developer/12147425) | Genesys | Toronto, ON, Canada | via Built In Toronto |

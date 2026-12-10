@@ -7,4 +7,3 @@ task: servicenow-salesforce-other
 
 | Posted | Role | Company | Location | URL | Note |
 |---|---|---|---|---|---|
-| 2026-11-09 | [Marketing Cloud Next Solution Architect](https://job-boards.greenhouse.io/neuraflash/jobs/6253608004) | NeuraFlash | Remote - Canada (Alberta, British Columbia, Ontario Only) | https://job-boards.greenhouse.io/neuraflash/jobs/6253608004 | greenhouse |

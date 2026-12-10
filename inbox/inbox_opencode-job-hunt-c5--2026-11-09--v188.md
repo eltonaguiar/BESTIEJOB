@@ -7,5 +7,3 @@ task: servicenow-salesforce-other
 
 | Posted | Role | Company | Location | URL | Note |
 |---|---|---|---|---|---|
-| 2026-11-09 | [Salesforce Revenue Cloud Architect - Communications Cloud, Apex, LWC, SOQL, and Salesforce configuration](https://ca.linkedin.com/jobs/view/salesforce-revenue-cloud-architect-communications-cloud-apex-lwc-soql-and-salesforce-configuration-at-apptoza-inc-4487173874) | Apptoza Inc. | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/salesforce-revenue-cloud-architect-communications-cloud-apex-lwc-soql-and-salesforce-configuration-at-apptoza-inc-4487173874 | linkedin |
-| 2026-11-09 | [Salesforce Technical Lead](https://ca.linkedin.com/jobs/view/salesforce-technical-lead-at-march-networks-4489131103) | March Networks | Ottawa, Ontario, Canada | https://ca.linkedin.com/jobs/view/salesforce-technical-lead-at-march-networks-4489131103 | linkedin |

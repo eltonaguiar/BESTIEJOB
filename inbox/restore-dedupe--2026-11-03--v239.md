@@ -32,7 +32,6 @@ that share a company, city and title stem (e.g. Developer vs Senior Developer).
 | 2026-10-21 | [ServiceNow Technical Lead](https://ca.linkedin.com/jobs/view/servicenow-technical-lead-at-caat-pension-plan-4481155245) | CAAT Pension Plan | Toronto, Ontario, Canada | restored after over-merge |
 | 2026-10-21 | [Senior Manager, ServiceNow - Operate](https://ca.linkedin.com/jobs/view/senior-manager-servicenow-operate-at-deloitte-4482101798) | Deloitte | Toronto, Ontario, Canada | restored after over-merge |
 | 2026-10-18 | [Senior Technical Consultant, ServiceNow Developer](https://ca.linkedin.com/jobs/view/senior-technical-consultant-servicenow-developer-at-kpmg-canada-4454544020) | KPMG Canada | Toronto, Ontario, Canada | restored after over-merge |
-| 2026-10-18 | [Consultant, ServiceNow Developer](https://ca.linkedin.com/jobs/view/consultant-servicenow-developer-at-kpmg-canada-4454532959) | KPMG Canada | Toronto, Ontario, Canada | restored after over-merge |
 | 2026-10-17 | [Senior Consultant, Developer, ServiceNow](https://ca.linkedin.com/jobs/view/senior-consultant-developer-servicenow-at-kpmg-canada-4454531951) | KPMG Canada | Toronto, Ontario, Canada | restored after over-merge |
 | 2026-11-02 | [nCino Consultant](https://www.adzuna.ca/details/5950813856) | Delpath | Toronto, Ontario | restored after over-merge |
 | 2026-11-02 | [Senior Salesforce Developer / Admin](https://www.adzuna.ca/details/5950814412) | Celestica | Toronto, Ontario | restored after over-merge |
