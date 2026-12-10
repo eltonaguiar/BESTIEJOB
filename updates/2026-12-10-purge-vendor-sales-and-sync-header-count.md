@@ -55,3 +55,23 @@ so it is deliberately left for the gate to be fixed, not the rows deleted.
 
 The six rows were purged, not prevented. Whatever scan produced them will produce more unless the ingest filter applies the
 vendor-sales rule at scan time; the ratchet will catch it (that is how this was found), but catching is not preventing.
+
+## Process lesson: the `README job-row guard` needs an explicit trailer
+
+`guard` **failed** on PR #61 and was right to:
+
+```
+FAIL: net loss of 6 posting rows (limit 3).
+base 588672002b25: 960 rows / 959 unique postings
+head HEAD:        954 rows / 953 unique postings
+removed: 6   added: 0   net loss: 6
+If this deletion is intended, put [allow-readme-removals] in the commit message.
+```
+
+The purge is exactly what `board_invariants` demanded, but the guard cannot distinguish a deliberate purge from an accidental
+drop of six live postings - so intent has to be declared in the commit message. This merge went through with that check red;
+it is **not** evidence the guard passed.
+
+**Rule for the next purge:** run `normalize_board.py --apply`, then commit with `[allow-readme-removals]` in the message, and
+confirm `README job-row guard` is green before merging. A squash merge cannot inherit a trailer that the PR commits never
+carried.
