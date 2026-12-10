@@ -62,7 +62,14 @@ def readme_paths() -> tuple[Path, Path, Path]:
 def plan(only: tuple[str, ...]) -> dict:
     readme, jobs_json, inbox = readme_paths()
     rows, claimed = B.parse_readme(readme)
-    findings = B.audit_readme(rows, claimed, date.today())
+    # The header's claim is the board total, not the README's row window, so
+    # audit it against jobs.json (same source scripts/sync_readme_counts.py uses).
+    board_rows = None
+    if jobs_json.exists():
+        payload = json.loads(jobs_json.read_text(encoding="utf-8"))
+        board_rows = len(payload if isinstance(payload, list)
+                         else payload.get("jobs") or payload.get("postings") or [])
+    findings = B.audit_readme(rows, claimed, date.today(), board_rows=board_rows)
 
     doomed: dict[str, list[dict]] = defaultdict(list)
     for f in findings:

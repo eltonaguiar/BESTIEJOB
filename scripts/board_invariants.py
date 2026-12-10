@@ -48,6 +48,11 @@ LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
 DATE_RE = re.compile(r"^\s*(\d{4}-\d{2}-\d{2})\s*$")
 SEPARATOR_RE = re.compile(r"^:?-{2,}:?$")
 COUNT_RE = re.compile(r"\*\*(\d[\d,]*)\s+live postings\*\*")
+# The auto-scan header moved to "**Scan: <iso>** · 1,234 live postings from 6
+# public sources". Without these patterns that claim is invisible to
+# parse_readme, so a stale number can never be audited or rewritten.
+COUNT_SCAN_RE = re.compile(r"\*\*Scan:\s*[^*]+?\*\*\s*·\s*(\d[\d,]*)\s+live postings")
+COUNT_SCAN_BOLD_RE = re.compile(r"(\*\*Scan:\s*)([^*]+?)(\s*\*\*\s*·\s*)(\d[\d,]*)(\s+live postings)")
 
 # An explicit country is decided by tools/locscope.py so this audit and
 # enforce_canada_scope.py cannot disagree about the same row.
@@ -133,7 +138,7 @@ def is_separator(cells) -> bool:
 def parse_readme(path: Path) -> tuple[list[dict], int | None]:
     text = path.read_text(encoding="utf-8")
     claimed = None
-    m = COUNT_RE.search(text)
+    m = COUNT_RE.search(text) or COUNT_SCAN_RE.search(text)
     if m:
         claimed = int(m.group(1).replace(",", ""))
     rows = []
@@ -170,7 +175,8 @@ def identity(row: dict) -> str:
     return f"{squash(row['company'])}|{squash(row['title'])}"
 
 
-def audit_readme(rows: list[dict], claimed: int | None, today: date) -> list[dict]:
+def audit_readme(rows: list[dict], claimed: int | None, today: date,
+                 board_rows: int | None = None) -> list[dict]:
     findings: list[dict] = []
 
     def add(kind, severity, row, note):
@@ -208,9 +214,11 @@ def audit_readme(rows: list[dict], claimed: int | None, today: date) -> list[dic
         if VENDOR_CO.search(company) and SALES_TITLE.search(title) and not ENG_TITLE.search(title):
             add("vendor-sales", "error", r, "sales/exec role at the product vendor — excluded by the board's rules")
 
-    if claimed is not None and claimed != len(rows):
+    board_total = len(rows) if board_rows is None else board_rows
+    if claimed is not None and claimed != board_total:
         findings.append({"kind": "count-disagreement", "severity": "warning",
-                         "note": f"header claims {claimed} live postings, tables hold {len(rows)}",
+                         "note": f"header claims {claimed} live postings, board holds {board_total} "
+                                 f"(README tables: {len(rows)})",
                          "line": None, "posted": "", "title": "", "company": "",
                          "location": "", "url": ""})
 
@@ -306,9 +314,9 @@ def main() -> int:
     root = Path(args.repo)
     today = date.fromisoformat(args.today) if args.today else datetime.now(timezone.utc).date()
 
-    rows, claimed = parse_readme(root / "README.md")
-    findings = audit_readme(rows, claimed, today)
     feed_findings, feed_rows = audit_jobs_json(root / "jobs.json")
+    rows, claimed = parse_readme(root / "README.md")
+    findings = audit_readme(rows, claimed, today, board_rows=feed_rows)
     findings.extend(feed_findings)
 
     by_kind = Counter(f["kind"] for f in findings)
