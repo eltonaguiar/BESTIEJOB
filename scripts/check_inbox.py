@@ -16,6 +16,9 @@ Rules enforced here (violations exit 1):
     legal — the merger skips them on purpose — but a *relative* date is an error
     because it silently means "no date".
   * a dated row carries an absolute http(s) URL somewhere in the row
+  * a row naming a sales/exec title at the product vendor (ServiceNow /
+    Salesforce) is rejected — the board excludes "a job at the product vendor",
+    so it must never reach README.md (mirrors scripts/board_invariants.py)
 
 Usage:
   python3 scripts/check_inbox.py
@@ -40,11 +43,31 @@ URL_RE = re.compile(r"https?://[^\s|)\]]+")
 # Markers that mean "no posted date published". The merger skips these rows.
 UNDATED_MARKERS = {"", "—", "–", "-", "?", "n/a", "na", "unknown", "tbd", "none"}
 
+# Vendor-sales exclusion. Kept byte-for-byte in line with
+# scripts/board_invariants.py so the inbox rejects, on the way in, exactly the
+# rows the board would flag on the way out. A row can name a sales motion and
+# still be an engineering role, so an engineering title wins.
+VENDOR_CO = re.compile(r"\bservice\s?now\b|\bsalesforce\b", re.I)
+SALES_TITLE = re.compile(
+    r"\b(account executive|account manager|sales director|sales representative|"
+    r"sales executive|sales development|partner sales|pre-?sales|enterprise sales|"
+    r"commercial account|sales manager|business development)\b", re.I)
+ENG_TITLE = re.compile(
+    r"\b(developer|engineer|architect|administrator|admin|analyst|consultant|"
+    r"technical|qa|integration|implementation|specialist)\b", re.I)
+
 IGNORED_PREFIXES = ("_", "TEMPLATE", "README")
 
 
 def cells_of(line: str) -> list[str]:
     return [c.strip() for c in line.strip().strip("|").split("|")]
+
+
+def is_vendor_sales(role: str, company: str) -> bool:
+    """A sales/exec title at the product vendor, which the board excludes."""
+    return bool(
+        VENDOR_CO.search(company) and SALES_TITLE.search(role) and not ENG_TITLE.search(role)
+    )
 
 
 def check_file(path: Path) -> tuple[list[str], dict[str, int]]:
@@ -99,6 +122,12 @@ def check_file(path: Path) -> tuple[list[str], dict[str, int]]:
                 f"{where}: Posted cell '{posted[:40]}' is neither YYYY-MM-DD nor an undated marker "
                 f"({', '.join(sorted(m for m in UNDATED_MARKERS if m))}) — use the date the source shows, "
                 "or an em dash if the page publishes none"
+            )
+
+        if is_vendor_sales(cells[1], cells[2]):
+            errors.append(
+                f"{where}: '{cells[1]}' at '{cells[2]}' is a sales/exec role at the product vendor — "
+                "excluded by the board's rules"
             )
 
     return errors, stats
