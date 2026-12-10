@@ -16,6 +16,10 @@ Rules enforced here (violations exit 1):
     legal — the merger skips them on purpose — but a *relative* date is an error
     because it silently means "no date".
   * a dated row carries an absolute http(s) URL somewhere in the row
+  * no vendor-sales rows: a sales/exec role at the product vendor
+    (ServiceNow/Salesforce) is excluded by the board's published rules, so it is
+    rejected here, on the way in, instead of being purged later by
+    `scripts/normalize_board.py` after it already reached the published board.
 
 Usage:
   python3 scripts/check_inbox.py
@@ -37,14 +41,44 @@ NAME_RE = re.compile(r"^(?P<slug>[a-z0-9._-]+)--(?P<date>\d{4}-\d{2}-\d{2})--v(?
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 SEPARATOR_RE = re.compile(r"^:?-{2,}:?$")
 URL_RE = re.compile(r"https?://[^\s|)\]]+")
+LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
 # Markers that mean "no posted date published". The merger skips these rows.
 UNDATED_MARKERS = {"", "—", "–", "-", "?", "n/a", "na", "unknown", "tbd", "none"}
 
 IGNORED_PREFIXES = ("_", "TEMPLATE", "README")
 
+# The board publishes "no vendor sales rows" (a sales/exec role at the product
+# vendor). scripts/board_invariants.py ratchets this class only after the rows
+# are already published; reusing its exact patterns here rejects the rows on the
+# way in, so normalize_board does not have to purge them again. The fallback
+# keeps this gate usable if the audit module ever moves.
+try:
+    from board_invariants import VENDOR_CO, SALES_TITLE, ENG_TITLE  # noqa: E402
+except Exception:  # pragma: no cover
+    VENDOR_CO = re.compile(r"\bservice\s?now\b|\bsalesforce\b", re.I)
+    SALES_TITLE = re.compile(
+        r"\b(account executive|account manager|sales director|sales representative|"
+        r"sales executive|sales development|partner sales|pre-?sales|enterprise sales|"
+        r"commercial account|sales manager|business development)\b", re.I)
+    ENG_TITLE = re.compile(
+        r"\b(developer|engineer|architect|administrator|admin|analyst|consultant|"
+        r"technical|qa|integration|implementation|specialist)\b", re.I)
+
 
 def cells_of(line: str) -> list[str]:
     return [c.strip() for c in line.strip().strip("|").split("|")]
+
+
+def role_title(line: str, cells: list[str]) -> str:
+    """The Role text board_invariants keys the vendor-sales rule on.
+
+    board_invariants reads the title from the markdown link text, not the whole
+    cell, so a ``[Role](url)`` cell is not confused by keywords inside the URL.
+    """
+    lk = LINK_RE.search(line)
+    if lk:
+        return lk.group(1)
+    return cells[1] if len(cells) > 1 else ""
 
 
 def check_file(path: Path) -> tuple[list[str], dict[str, int]]:
@@ -90,6 +124,14 @@ def check_file(path: Path) -> tuple[list[str], dict[str, int]]:
                 continue
             if not URL_RE.search(stripped):
                 errors.append(f"{where}: dated row has no absolute http(s) URL")
+                continue
+            title = role_title(stripped, cells)
+            company = cells[2] if len(cells) > 2 else ""
+            if VENDOR_CO.search(company) and SALES_TITLE.search(title) and not ENG_TITLE.search(title):
+                errors.append(
+                    f"{where}: vendor-sales row — sales/exec role at the product vendor, "
+                    "excluded by the board's rules"
+                )
                 continue
             stats["dated"] += 1
         elif posted.lower() in UNDATED_MARKERS:
