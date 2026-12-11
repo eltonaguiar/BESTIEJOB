@@ -17,7 +17,7 @@
     "dateFilter": "month",
     "scrapedAt": "2026-12-11T12:18:22.629Z",
     "generatedAt": "2026-12-11T12:18:22.629Z",
-    "total": 2141,
+    "total": 2135,
     "newThisScan": 669,
     "retainedFromPrevious": 1454,
     "sources": {
@@ -30,7 +30,7 @@
       "adzuna": 382
     },
     "primaryCounts": {
-      "servicenow": 661,
+      "servicenow": 655,
       "salesforce": 1299
     }
   },
@@ -44,7 +44,8 @@
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Taiwan---Remote/Manager--Tableau_JR371573-1",
       "employmentType": "unknown",
       "salary": null,
-      "postedDate": "2026-12-11T12:18:22.629Z",
+      "postedDate": "2026-12-11T12:00:00.000Z",
+  "dateSource": "posting:ats-json",
       "scrapedAt": "2026-12-11T12:18:22.629Z",
       "excerpt": "JR371573",
       "workArrangement": "remote",
@@ -6314,23 +6315,6 @@
       ]
     },
     {
-      "id": "readme:ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4498165777",
-      "source": "readme",
-      "company": "ServiceNow",
-      "title": "Solution Sales Executive, Moveworks",
-      "location": "Toronto, Ontario, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4498165777",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-04T12:00:00.000Z",
-      "scrapedAt": "2026-12-11T12:52:16.848Z",
-      "excerpt": "via hermes-desktop--2026-12-05--v14.md",
-      "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
-      ]
-    },
-    {
       "id": "readme:myprocom-portal.procomservices.com/jobs/salesforce-developer-toronto-7a03b97a",
       "source": "readme",
       "company": "Procom",
@@ -7569,40 +7553,6 @@
       "workArrangement": "remote",
       "tags": [
         "salesforce"
-      ]
-    },
-    {
-      "id": "readme:ca.linkedin.com/jobs/view/sales-director-crm-sales-at-servicenow-4498174551",
-      "source": "readme",
-      "company": "ServiceNow",
-      "title": "Sales Director - CRM Sales",
-      "location": "Toronto, Ontario, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/sales-director-crm-sales-at-servicenow-4498174551",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-03T12:00:00.000Z",
-      "scrapedAt": "2026-12-11T12:52:16.848Z",
-      "excerpt": "via hermes-desktop--2026-12-04--v13.md",
-      "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
-      ]
-    },
-    {
-      "id": "readme:ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4498160864",
-      "source": "readme",
-      "company": "ServiceNow",
-      "title": "Solution Sales Executive - Moveworks",
-      "location": "Toronto, Ontario, Canada",
-      "url": "https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4498160864",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-12-03T12:00:00.000Z",
-      "scrapedAt": "2026-12-11T12:52:16.848Z",
-      "excerpt": "via hermes-desktop--2026-12-04--v13.md",
-      "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
       ]
     },
     {
@@ -20387,50 +20337,12 @@
       "verifyState": "unknown"
     },
     {
-      "id": "adzuna:adzuna.ca/details/5974890956",
-      "source": "adzuna",
-      "company": "ServiceNow, Inc.",
-      "title": "Solution Sales Executive, Moveworks",
-      "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/details/5974890956",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-11-22T04:37:03.000Z",
-      "scrapedAt": "2026-11-22T10:11:39.375Z",
-      "excerpt": "It all started when engineer Fred Luddy wrote code that automated a tedious task for his coworker, Phyllis. She cried tears of joy. That moment inspired Fred to build a company that could do that for everyone-freeing people from busywork so they could focus on meaningful work. Today, ServiceNow is the AI control tower ",
-      "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
-      ],
-      "verifiedAt": "2026-11-23T23:17:27.911475+00:00",
-      "verifyState": "unknown"
-    },
-    {
       "id": "adzuna:adzuna.ca/details/5974890954",
       "source": "adzuna",
       "company": "ServiceNow, Inc.",
       "title": "Sr Mgr, Sales, Cyber",
       "location": "Toronto, Ontario",
       "url": "https://www.adzuna.ca/details/5974890954",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-11-22T04:37:03.000Z",
-      "scrapedAt": "2026-11-22T10:11:39.375Z",
-      "excerpt": "It all started when engineer Fred Luddy wrote code that automated a tedious task for his coworker, Phyllis. She cried tears of joy. That moment inspired Fred to build a company that could do that for everyone-freeing people from busywork so they could focus on meaningful work. Today, ServiceNow is the AI control tower ",
-      "workArrangement": "unknown",
-      "tags": [
-        "servicenow"
-      ],
-      "verifiedAt": "2026-11-23T23:17:27.911475+00:00",
-      "verifyState": "unknown"
-    },
-    {
-      "id": "adzuna:adzuna.ca/details/5974890957",
-      "source": "adzuna",
-      "company": "ServiceNow, Inc.",
-      "title": "Solution Sales Executive - Moveworks",
-      "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/details/5974890957",
       "employmentType": "unknown",
       "salary": null,
       "postedDate": "2026-11-22T04:37:03.000Z",
@@ -26383,23 +26295,6 @@
       "postedDate": "2026-11-17T12:00:00.000Z",
       "scrapedAt": "2026-11-20T09:14:47.634Z",
       "excerpt": "via linkedin-guest--2026-11-18--v1.md",
-      "workArrangement": "unknown",
-      "tags": [
-        "salesforce"
-      ]
-    },
-    {
-      "id": "readme:adzuna.ca/details/5969570818",
-      "source": "readme",
-      "company": "ServiceNow",
-      "title": "Sr Solution Sales Executive CRM (CPQ)",
-      "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/details/5969570818",
-      "employmentType": "unknown",
-      "salary": null,
-      "postedDate": "2026-11-17T12:00:00.000Z",
-      "scrapedAt": "2026-11-22T04:14:53.357Z",
-      "excerpt": "via fresh-ca--2026-11-18--v9.md",
       "workArrangement": "unknown",
       "tags": [
         "salesforce"

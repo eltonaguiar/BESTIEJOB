@@ -5,7 +5,7 @@
 <!-- DAILY-SCAN:START -->
 ## Latest auto-scanned jobs (newest first)
 
-**Scan: 2026-12-11T12:18:22.629Z** · 2,141 live postings from 6 public sources · full list in [FRESH_JOBS.md](FRESH_JOBS.md)
+**Scan: 2026-12-11T12:18:22.629Z** · 2,135 live postings from 6 public sources · full list in [FRESH_JOBS.md](FRESH_JOBS.md)
 
 ### ServiceNow — newest 12
 
@@ -407,7 +407,6 @@ Two employer-direct requisitions verified live this hour; not in the Adzuna / Jo
 | 2026-12-04 | [Senior BMC Helix ITSM Developer / Consultant](https://ca.linkedin.com/jobs/view/senior-bmc-helix-itsm-developer-consultant-at-thoughtstorm-4497556861) | ThoughtStorm | Toronto, Ontario, Canada | via fresh-ca--2026-12-05--v5.md |
 | 2026-12-04 | [Senior ServiceNow ITOM Developer (36329)](https://ca.linkedin.com/jobs/view/senior-servicenow-itom-developer-36329-at-myticas-consulting-4497396123) | Myticas Consulting | Toronto, Ontario, Canada | via linkedin-guest--2026-12-04--v9.md |
 | 2026-12-04 | [Long term&Hybrid! ITSM Specialized IT Consultant - Senior, 1year  2years Ext](https://www.adzuna.ca/details/5989423053?utm_medium=api&utm_source=54ce986e) | Dimensional Tech | Canada | via fresh-ca--2026-12-04--v9.md |
-| 2026-12-04 | [Solution Sales Executive, Moveworks](https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4498165777) | ServiceNow | Toronto, Ontario, Canada | via hermes-desktop--2026-12-05--v14.md |
 | 2026-12-03 | [Gestionnaire de prestation de services – Gestion applicative (AMS) et services gérés ServiceNow](https://ca.linkedin.com/jobs/view/gestionnaire-de-prestation-de-services-%E2%80%93-gestion-applicative-ams-et-services-g%C3%A9r%C3%A9s-servicenow-at-lgs-an-ibm-company-4489993687) | LGS, an IBM Company | Ville-Marie, Quebec, Canada | via linkedin-guest--2026-12-03--v5.md |
 | 2026-12-03 | [Specialized IT Consultant ITSM - Senior - PSRN](https://www.adzuna.ca/details/5988670155?utm_medium=api&utm_source=54ce986e) | Innosystech Inc | Toronto, Ontario | via fresh-ca--2026-12-04--v1.md |
 | 2026-12-03 | [Conseiller(ère) en architecture bureautique - ITSM (C2)](https://www.adzuna.ca/details/5987646775?utm_medium=api&utm_source=54ce986e) | Solution SFT | Québec, Canada | via fresh-ca--2026-12-04--v1.md |
@@ -427,8 +426,6 @@ Two employer-direct requisitions verified live this hour; not in the Adzuna / Jo
 | 2026-12-03 | [ServiceNow CMDB Consultant](https://ca.linkedin.com/jobs/view/servicenow-cmdb-consultant-at-techneptune-consulting-inc-4495737215) | TechNeptune Consulting Inc. | Toronto, Ontario, Canada | via linkedin-guest--2026-12-04--v1.md |
 | 2026-12-03 | [ServiceNow Solutions Architect  - Workflows, Integrations & Data](https://myprocom-portal.procomservices.com/jobs/servicenow-solutions-architect-workflows-integrations-data-toronto-7089e486) | Procom | Toronto, Ontario, CA | via Procom |
 | 2026-12-03 | [ServiceNow Business Process Consultant (Manager)](https://builtintoronto.com/job/servicenow-business-process-consultant-manager/10711317) | Huron | Toronto, ON, Canada | via Built In Toronto |
-| 2026-12-03 | [Sales Director - CRM Sales](https://ca.linkedin.com/jobs/view/sales-director-crm-sales-at-servicenow-4498174551) | ServiceNow | Toronto, Ontario, Canada | via hermes-desktop--2026-12-04--v13.md |
-| 2026-12-03 | [Solution Sales Executive - Moveworks](https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4498160864) | ServiceNow | Toronto, Ontario, Canada | via hermes-desktop--2026-12-04--v13.md |
 | 2026-12-02 | [ITSM Specialist](https://ca.linkedin.com/jobs/view/itsm-specialist-at-isgsearch-4495410965) | isgSearch | Mississauga, Ontario, Canada | via fresh-ca--2026-12-02--v1.md |
 | 2026-12-02 | [Product Lead, ServiceNow](https://ca.linkedin.com/jobs/view/product-lead-servicenow-at-interac-corp-4496946854) | Interac Corp. | Toronto, Ontario, Canada | via fresh-ca--2026-12-02--v3.md |
 | 2026-12-02 | [Technical Product Lead, National Operations, ServiceNow Platform (T &amp; I) (Telework/Hybrid)](https://ca.linkedin.com/jobs/view/technical-product-lead-national-operations-servicenow-platform-t-i-telework-hybrid-at-radio-canada-4497244066) | Radio-Canada | Montreal, Quebec, Canada | via linkedin-guest--2026-12-02--v4.md |
@@ -570,7 +567,6 @@ Two employer-direct requisitions verified live this hour; not in the Adzuna / Jo
 | 2026-11-23 | [Développeur ServiceNow](https://ca.linkedin.com/jobs/view/developpeur-servicenow-at-delan-it-talent-solutions-4491864144) | DELAN - IT Talent Solutions | Montreal, Quebec, Canada | via hermes-desktop--2026-11-30--v2.md |
 | 2026-11-23 | [Senior Consultant, ServiceNow Platform - Deloitte Technology Canada (DTC), Platform Team](https://ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4460515123) | Deloitte | Toronto, Ontario, Canada | via hermes-desktop--2026-11-30--v17.md |
 | 2026-11-23 | [Conseiller(ere) principal(e) - ServiceNow - Technologie et Transformation](https://ca.linkedin.com/jobs/view/conseiller-%C3%A8re-principal-e-servicenow-technologie-et-transformation-at-deloitte-4459426848) | Deloitte | Laval, Quebec, Canada | via hermes-desktop--2026-12-07--v1.md |
-| 2026-11-23 | [Solution Sales Executive - Moveworks](https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173?position=10&pageNum=0&refId=Fl37mjQ5r2RDKEw%2BdHEBHA%3D%3D&trackingId=4Q8hxDm4qtzLAq1jt8%2BjNA%3D%3D) | ServiceNow | Toronto, Ontario, Canada | via hermes-desktop--2026-11-23--v50.md |
 | 2026-11-22 | [ServiceNow Developer](https://community.getro.com/companies/real-ventures/jobs/100528727-servicenow-developer) | Real Ventures | Toronto, ON, Canada | via hermes-cron--2026-11-23--v7.md |
 | 2026-11-21 | [ServiceNow IRM Senior Consultant - NFR](https://ca.linkedin.com/jobs/view/servicenow-irm-senior-consultant-nfr-at-ey-4491983803) | EY | Montreal, Quebec, Canada | via hermes-cron--2026-11-21--v23.md |
 | 2026-11-21 | [Conseiller senior ou chef d'équipe - Gestion intégrée des risques, ServiceNow](https://ca.linkedin.com/jobs/view/conseiller-senior-ou-chef-d-%C3%A9quipe-gestion-int%C3%A9gr%C3%A9e-des-risques-servicenow-at-ey-4491980880) | EY | Toronto, Ontario, Canada | via hermes-cron--2026-11-21--v23.md |
@@ -661,8 +657,6 @@ Two employer-direct requisitions verified live this hour; not in the Adzuna / Jo
 | 2026-11-17 | [Responsable, Technologie RH & ServiceNow HRSD](https://ca.linkedin.com/jobs/view/responsable-technologie-rh-servicenow-hrsd-at-ig-wealth-management-4491765450) | IG Wealth Management | Ontario, Canada | via hermes-cron--2026-11-18--v39.md |
 | 2026-11-17 | [Manager, HR Technology & ServiceNow HRSD](https://ca.linkedin.com/jobs/view/manager-hr-technology-servicenow-hrsd-at-mackenzie-investments-4491753355) | Mackenzie Investments | Greater Toronto Area, Canada | via hermes-cron--2026-11-18--v39.md |
 | 2026-11-17 | [Business Analyst – ServiceNow Strategic Portfolio Management (SPM)](https://ca.linkedin.com/jobs/view/business-analyst-%E2%80%93-servicenow-strategic-portfolio-management-spm-at-vivid-soft-global-4490469850) | Vivid Soft Global | Canada | via linkedin-guest--2026-11-18--v36.md |
-| 2026-11-17 | [Sr Solution Sales Executive CRM (CPQ)](https://jobs.smartrecruiters.com/ServiceNow/744000162166739) | ServiceNow | Toronto, ca | via ats--2026-11-17--v141.md |
-| 2026-11-17 | [Sr Solution Sales Executive CRM (CPQ)](https://jobs.smartrecruiters.com/ServiceNow/744000162143024) | ServiceNow | Toronto, ca | via ats--2026-11-17--v143.md |
 | 2026-11-16 | [Senior Solution Architect (ServiceNow)](https://builtintoronto.com/job/senior-solution-architect-servicenow/12280234) | TD Bank | Toronto, ON, Canada | via Built In Toronto |
 | 2026-11-16 | [enior ServiceNow ITOM Developer designing and building cloud, on-premises and network Discovery to populate and strengthen the CMDB](https://www.adzuna.ca/details/5968012814) | S I Systems | Calgary, Calgary region | via hermes-cron--2026-11-18--v39.md |
 | 2026-11-16 | [Solution Architect - ServiceNow Expert](https://ca.linkedin.com/jobs/view/solution-architect-servicenow-expert-at-hrconnects-4490656901) | HRConnects | Vancouver, British Columbia, Canada | via hermes-cron--2026-11-18--v39.md |
