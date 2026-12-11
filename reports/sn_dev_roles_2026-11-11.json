@@ -1,7 +1,7 @@
 {
  "status": {
   "GC Jobs (federal)": {
-   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31622B",
+   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31618B",
    "raw": 0
   },
   "RemoteOK": {
@@ -9,15 +9,15 @@
    "raw": 0
   },
   "Remotive": {
-   "status": "http 200, 14 jobs",
-   "raw": 14
+   "status": "http 200, 13 jobs",
+   "raw": 13
   },
   "Himalayas": {
-   "status": "p0:20/121953, p1:20/121961, p2:20/121953, p3:20/121953, p4:20/121953",
+   "status": "crashed TypeError",
    "raw": 0
   },
   "Jobboom (QC)": {
-   "status": "http 403, 5945B; http 403, 5975B",
+   "status": "http 403, 5943B; http 403, 5974B",
    "raw": 0
   },
   "We Work Remotely": {
@@ -33,11 +33,11 @@
    "raw": 0
   },
   "Careerjet CA": {
-   "status": "Timeout; Timeout",
+   "status": "http 200; http 200",
    "raw": 0
   },
   "Jobrapido CA": {
-   "status": "http 429",
+   "status": "http 200, 0 SN links",
    "raw": 0
   },
   "Monster.ca": {
@@ -114,11 +114,6 @@
   {
    "source": "Remotive",
    "title": "Senior Data Engineer",
-   "why": "title filter"
-  },
-  {
-   "source": "Remotive",
-   "title": "Customer Service Representative",
    "why": "title filter"
   },
   {
