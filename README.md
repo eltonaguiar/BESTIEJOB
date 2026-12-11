@@ -5,7 +5,7 @@
 <!-- DAILY-SCAN:START -->
 ## Latest auto-scanned jobs (newest first)
 
-**Scan: 2026-12-11T12:18:22.629Z** · 2,141 live postings from 6 public sources · full list in [FRESH_JOBS.md](FRESH_JOBS.md)
+**Scan: 2026-12-11T12:18:22.629Z** · 2,135 live postings from 6 public sources · full list in [FRESH_JOBS.md](FRESH_JOBS.md)
 
 ### ServiceNow — newest 12
 
