@@ -32,7 +32,6 @@ notes: 166 rows recovered from aicert-harvest-2026-11-03 / kilo-deep-scan-2026-1
 | 2026-10-31 | [Senior Quality Assurance Engineer - Salesforce Marketing Cloud & Azure Data Platforms](https://www.adzuna.ca/details/5948009443) | Hour Consulting Corporation | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-31 | [Salesforce Developer](https://www.adzuna.ca/details/5947991002) | Epsilon Solutions LTD | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-31 | [Salesforce Developer](https://www.adzuna.ca/details/5947778702?utm_medium=api&utm_source=54ce986e) | Panasonic North America | Mississauga, Peel region | via aicert-harvest-2026-11-03 |
-| 2026-10-31 | [Senior Salesforce Developer](https://jobs.ashbyhq.com/docebo/0bbdde71-476f-4f46-bfdc-d4536cdcf7ad) | Docebo | Toronto, ON (55 York St, M5J 1R7) | via aicert-harvest-2026-11-03 |
 | 2026-10-31 | [Production Support Engineer with Salesforce](https://www.adzuna.ca/details/5948025245) | ApTask | Toronto, Ontario | via critical-jobs-deploy-2026-11-02 |
 | 2026-10-30 | [Conseiller technique principal ServiceNow](https://www.adzuna.ca/details/5947177797) | Bell | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-30 | [ServiceNow AIOps Architect.](https://www.adzuna.ca/details/5947169710) | BULL-IT SOLUTIONS LTD | Toronto, Ontario | via aicert-harvest-2026-11-03 |
@@ -101,4 +100,3 @@ notes: 166 rows recovered from aicert-harvest-2026-11-03 / kilo-deep-scan-2026-1
 | 2026-10-21 | [Salesforce Revenue Cloud Architect](https://www.adzuna.ca/details/5937070757) | Astra North Infoteck Inc. | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-21 | [Salesforce Communications Cloud Developer](https://www.adzuna.ca/details/5937070753) | Astra North Infoteck Inc. | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-21 | [Sr. Salesforce Developer (Marketing Cloud)](https://www.adzuna.ca/details/5936615388) | Periscope Search Group | Toronto, Ontario | via aicert-harvest-2026-11-03 |
-| 2026-10-20 | [Salesforce Architect](https://ca.linkedin.com/jobs/view/salesforce-architect-at-cgi-4408560005) | CGI | Toronto, Ontario, Canada | via aicert-harvest-2026-11-03 |

@@ -10,4 +10,3 @@ notes: 60 re-checked; 1 now publish a posted date inside the 31-day window.
 
 | Posted | Role | Company | Location | URL | Note |
 |---|---|---|---|---|---|
-| 2026-11-25 | [link](https://jobs.ashbyhq.com/docebo/0bbdde71-476f-4f46-bfdc-d4536cdcf7ad) | Docebo | ashby | https://jobs.ashbyhq.com/docebo/0bbdde71-476f-4f46-bfdc-d4536cdcf7ad | was undated in referral-hunt--2026-11-07--v159.md; page now publishes posted 2026-11-25 |
