@@ -1,7 +1,7 @@
 {
  "status": {
   "GC Jobs (federal)": {
-   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31618B",
+   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31622B",
    "raw": 0
   },
   "RemoteOK": {
@@ -9,20 +9,20 @@
    "raw": 0
   },
   "Remotive": {
-   "status": "http 200, 13 jobs",
-   "raw": 13
+   "status": "http 200, 12 jobs",
+   "raw": 12
   },
   "Himalayas": {
-   "status": "crashed TypeError",
+   "status": "p0:20/123052, p1:20/123085, p2:20/123052, p3:20/123052, p4:20/123052",
    "raw": 0
   },
   "Jobboom (QC)": {
-   "status": "http 403, 5943B; http 403, 5974B",
+   "status": "http 403, 5968B; http 403, 5998B",
    "raw": 0
   },
   "We Work Remotely": {
    "status": "http 200; http 200",
-   "raw": 0
+   "raw": 1
   },
   "Hacker News hiring": {
    "status": "thread 22665398, 0 SN comments",
@@ -49,13 +49,27 @@
    "raw": 0
   },
   "_verify": {
-   "status": "liveness checked, 0 live",
-   "raw": 0
+   "status": "liveness checked, 1 live",
+   "raw": 1
   }
  },
- "dated": [],
+ "dated": [
+  {
+   "title": "ProArch: Senior ServiceNow Developer",
+   "url": "https://weworkremotely.com/remote-jobs/proarch-senior-servicenow-developer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-11-18",
+   "source": "We Work Remotely"
+  }
+ ],
  "undated": [],
  "dropped": [
+  {
+   "source": "Remotive",
+   "title": "Customer Service Representative",
+   "why": "title filter"
+  },
   {
    "source": "Remotive",
    "title": "Inside Sales Contractor",
@@ -108,17 +122,7 @@
   },
   {
    "source": "Remotive",
-   "title": "Remote Office Assistant",
-   "why": "title filter"
-  },
-  {
-   "source": "Remotive",
    "title": "Senior Data Engineer",
-   "why": "title filter"
-  },
-  {
-   "source": "Remotive",
-   "title": "Senior React Full-stack Developer",
    "why": "title filter"
   }
  ]
