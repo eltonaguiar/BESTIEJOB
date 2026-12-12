@@ -42,7 +42,6 @@ notes: 166 rows recovered from aicert-harvest-2026-11-03 / kilo-deep-scan-2026-1
 | 2026-10-30 | [Salesforce Tech Lead (Canada-Remote)](https://www.adzuna.ca/details/5947169370) | CloudLabs Inc | Canada | via aicert-harvest-2026-11-03 |
 | 2026-10-30 | [Salesforce Administrator](https://www.adzuna.ca/details/5947005036) | Hire DigITalent | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-30 | [Salesforce Solution Engineer (Hybrid or Remote)](https://www.adzuna.ca/details/5946997748) | Traction Rec | Canada | via aicert-harvest-2026-11-03 |
-| 2026-10-30 | [Senior Salesforce Developer](https://www.workopolis.com/jobsearch/viewjob/OXjQph21lhSlSOWbNhVAyEHEkgj9DHdHDfWT4Jg0w6Nh62qBhkopJKmyayCkKirh) | Docebo | Toronto, ON (Hybrid) | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [Principal Solution Architect- ServiceNow](https://www.adzuna.ca/details/5946065109) | ServiceNow | Toronto, Ontario | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [ServiceNow Architect](https://www.adzuna.ca/details/5946061285) | Acestack | Regent Park, City of Toronto | via aicert-harvest-2026-11-03 |
 | 2026-10-29 | [Senior ServiceNow Developer](https://www.adzuna.ca/details/5946007734) | Optimal Growth Technologies | Ottawa, Ottawa region | via aicert-harvest-2026-11-03 |
