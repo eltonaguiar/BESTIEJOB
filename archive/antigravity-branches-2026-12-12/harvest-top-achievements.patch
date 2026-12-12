@@ -1,0 +1,382 @@
+From c70315d6a827d9abfd06e66959f2d439808aea4c Mon Sep 17 00:00:00 2001
+From: "github-actions[bot]" <eaguiar2015@users.noreply.github.com>
+Date: Wed, 25 Nov 2026 15:41:44 +0000
+Subject: [PATCH 1/2] docs(harvest): independently verified top achievements;
+ UNSUPPORTED claims named
+
+Enumerated from artifacts on origin/main only (no site, no kilo draft).
+20 claims VERIFIED, 13 UNSUPPORTED, each with artifact path and exact number.
+---
+ .../tracker/TOP_ACHIEVEMENTS_VERIFIED.md      | 195 ++++++++++++++++++
+ 1 file changed, 195 insertions(+)
+ create mode 100644 42_HARVEST_UPGRADE_2026-11-24/tracker/TOP_ACHIEVEMENTS_VERIFIED.md
+
+diff --git a/42_HARVEST_UPGRADE_2026-11-24/tracker/TOP_ACHIEVEMENTS_VERIFIED.md b/42_HARVEST_UPGRADE_2026-11-24/tracker/TOP_ACHIEVEMENTS_VERIFIED.md
+new file mode 100644
+index 0000000000000..cb4a78b6758f7
+--- /dev/null
++++ b/42_HARVEST_UPGRADE_2026-11-24/tracker/TOP_ACHIEVEMENTS_VERIFIED.md
+@@ -0,0 +1,195 @@
++# Top achievements of the programme, independently verified
++
++Written 2026-11-25T15:41Z. Every entry below was enumerated from artifacts on `origin/main`
++(`2d84166f2a9397ec6f0fce168cc2977904ab7ee1`) using `git show`/`git ls-tree` only. The live
++site was not read, and no draft by kilo or anyone else was opened while compiling this list.
++
++**Verification rule used here.** `VERIFIED` means the artifact is on `origin/main` and the stated
++number can be read out of it. `UNSUPPORTED` means the claim is commonly made but no artifact on
++`origin/main` carries the number. An artifact that exists only in a local worktree or on a side
++branch is treated as `UNSUPPORTED` for this purpose, and the entry says so.
++
++Line numbers (`:NN`) are given where I read them; binary or generated JSON is cited by path and
++by the field name that holds the number.
++
++---
++
++## A. Achievements that hold up
++
++1. **Claim: a multi-asset evidence ledger exists over 8,991 scored closed picks, with zero proven cells.**
++   - Artifact: `audit_dashboard/data/audit3_ledger.json` (`schema: audit3.v1`, `generated_at 2026-11-25T06:39:03Z`)
++   - Number: `summary.n_rows = 8991`, `summary.n_cells_tested = 67`, `summary.n_proven = 0`, `summary.n_kill = 7`, `summary.n_weak = 60`
++   - **VERIFIED**
++
++2. **Claim: the scored denominator is reconciled to a single canonical hash rather than drifting between pages.**
++   - Artifact: `audit_dashboard/data/denominator.json` (`schema: audit.denominator.v1`)
++   - Number: `n_canonical = 8991`, `n_total_closed = 15110`, `complete = true`, `canonical_sha256` prefix `f2ab4924dd2b`
++   - Cross-check: the same hash `f2ab4924…` appears in `audit3_ledger.json` `coverage.denominator.canonical_rows_sha256`
++   - **VERIFIED**
++
++3. **Claim: the 8,991 rows are 100% of valid closed picks, and the 41% shortfall is unscored rows that are named and accounted for.**
++   - Artifact: `audit_dashboard/data/audit3_ledger.json` `coverage`
++   - Number: `scored_share_of_valid_pct = 100.0`, `scored_share_of_total_pct = 59.5`; excluded-by-reason counts `invalid_row 5924`, `mirror_duplicate 101`, `non_performance_exit 43`, `resolver_breakeven_fallback 51` (5924+101+43+51 = 6119 = `15110 − 8991`)
++   - **VERIFIED**
++
++4. **Claim: selection alpha is negative and significant: the picks lost to buy-and-hold.**
++   - Artifact: `audit_dashboard/data/audit3_ledger.json` `selection_alpha.overall`
++   - Number: `alpha_pct = -0.2863`, `alpha_ci = [-0.4962, -0.0782]` (CI entirely below zero), `n = 3131` of `n_universe = 3500`
++   - **VERIFIED**
++
++5. **Claim: the forward gate is enforced and keyed to a fingerprinted ledger.**
++   - Artifact: `audit_dashboard/data/audit3_ledger.json` `forward_gate`
++   - Number: `enforced = true`, `n_rows = 453`, `fingerprint = 8aaa718c1c226e78`, `read_errors = []`; the same `453` rows are `reports/forward_observations.jsonl` (453 lines)
++   - **VERIFIED**
++
++6. **Claim: verdict churn is tracked and low, so the verdicts are not noise.**
++   - Artifact: `audit_dashboard/data/audit3_ledger.json` `verdict_churn`
++   - Number: `n_tracked = 451`, `n_flipped = 1`, `churn_rate = 0.0022` against `alert_threshold = 0.3`, `alert = false`
++   - **VERIFIED**
++
++7. **Claim: 170 strategy ledgers were benchmarked with a paired bootstrap and a random-entry Monte-Carlo timing null, and almost nothing survived it.**
++   - Artifact: `audit_dashboard/data/benchmark_ledger_proof.json` (`summary`, `n_boot = 10000`, `n_perm = 10000`, `seed = 42`)
++   - Number: `n_ledgers = 170`, `n_full_proof = 67`, `n_pass_95 = 4`, `n_mc_top_decile = 9`
++   - **VERIFIED**
++
++8. **Claim: that benchmark module is covered by a deterministic test suite of the documented size.**
++   - Artifact: `tests/test_benchmark_closed_ledger.py`
++   - Number: 33 `def test_` functions (the "33 deterministic tests" figure is true)
++   - **VERIFIED**
++
++9. **Claim: the programme's own headline answer is "nothing makes money net of cost", and it is the same tally in three separate documents.**
++   - Artifact: `docs/edge_research/23_DEFINITIVE_ANSWER_2026-11-22.md:195`, `docs/edge_research/22_FINAL_SYNTHESIS_2026-11-22.md:177`, `docs/edge_research/28_PROGRAMME_STATUS_INDEX_2026-11-23.md:7`
++   - Number: `TALLY: 0 INVESTABLE / 11 NOT_INVESTABLE / 3 UNKNOWN (14 rows)` in all three; `:39` says "0 of 14 rows is investable … 11 are killed, and 3 are still open"
++   - **VERIFIED**
++
++10. **Claim: nine strategies were tested in the first round and none cleared the hurdle.**
++    - Artifact: `docs/edge_research/15_PROGRAMME_SCOREBOARD_2026-11-22.md:14`
++    - Number: "Nine strategies were tested. One survived (MARGINAL). Seven were killed. One was blocked on data." followed by "Nothing cleared the hurdle."
++    - **VERIFIED**
++
++11. **Claim: the money-ready verdict gate has never returned READY for any asset class.**
++    - Artifact: `audit_dashboard/data/money_ready_archive/` (190 daily files, `index.json` spans 2026-05-17 … 2026-11-25)
++    - Number: `"verdict": "READY"` occurs **0** times; `NOT_READY` occurs 543 times; the latest file `money_ready_2026-11-25.json` has 0 READY across 11 classes (4 `NOT_READY`, 7 `INSUFFICIENT_DATA`)
++    - **VERIFIED** (this is a verified negative result: no "money-ready" achievement exists to claim)
++
++12. A tally-consistency test guards that claim, so the number cannot silently drift.
++    - Artifact: `tests/test_edge_research_tally_consistency.py`
++    - Number: 9 `def test_` functions, per `:139` and `:168`
++    - **VERIFIED** (that the test exists and is on main; I did not run it in this session)
++
++13. **Claim: a deliberately adversarial external review of the audit surfaces has been done, with the blemishes written down rather than suppressed.**
++    - Artifact: `docs/audit_review_2026-11-22/README.md` + `_MANIFEST.json` (`frozen_at_utc 2026-11-22T06:39:03Z`, `captured_by "Phase 0 Measurer (curl + sha256, no inference)"`)
++    - Number: three P0s stated (P0-1 selection alpha −0.3696 pct per trade, CI [−0.5673, −0.1674]; P0-2 stale/broken data paths; P0-3 verdict labels at n 0 / n 2 / n 4). The manifest records `not_found` HTTP 404s and byte-identical `consistency_checks`.
++    - **VERIFIED** as an artifact; note the P0-1 figure here (−0.3696) differs from the current ledger's −0.2863 in entry 4 because the review is a frozen 2026-11-22 snapshot. Both are honest for their date; do not quote them as the same measurement.
++
++14. **Claim: measured round-trip cost spreads exist for ETF/INDEX/MEME from real intraday bars, with the upper-bound caveat and the commission gap stated.**
++    - Artifact: `reports/equity_cost_measurement/class_cost_20261122.json` (`generated_utc 2026-11-22T22:59:06Z`, yfinance 1-min bars 2026-11-16..20)
++    - Number: ETF median-of-medians **6.7122 bp** RT over 14 names; INDEX (alias of ETF) **8.0325 bp** over 4; MEME **3.3969 bp** over 3; PENNY_STOCK 0 names; `commission.status = COMMISSION_UNKNOWN`
++    - **VERIFIED** as an upper bound only. The file itself says "This is an UPPER BOUND, not the NBBO."
++
++15. **Claim: the repository has a long-running automation fleet.**
++    - Artifact: `.github/workflows/` on `origin/main`
++    - Number: 379 workflow `.yml` files
++    - **VERIFIED**
++
++16. **Claim: a health audit of that fleet was run over the last eight days, and it reports the bad news as well as the good.**
++    - Artifact: `GHACTIONS_LIVE/gha_health.json` (`generated_at 2026-11-25T12:53:07Z`, window 2026-11-17 → 2026-11-25)
++    - Number: `runs_scanned = 1000`, `workflows_scanned = 386`; rule R1 lists failing workflows with `class: "broken"`
++    - **VERIFIED** (that the audit ran and its counts). The audit is not evidence that the fleet is healthy: it finds broken workflows.
++
++17. **Claim: a static quality framework scores the workflows.**
++    - Artifact: `GHACTIONS_LIVE/gha_quality.md`
++    - Number: 375 workflows scanned (1 parse error), aggregate score 94.4/100, **103 blocking violations**, including 21 `Q5 duplicate-producer` (P0) and 40 `Q7 silent-failure` (P0)
++    - **VERIFIED**. The "94.4/100" is a score, not a pass: 103 blocking violations is the number that matters.
++
++18. **Claim: a paper-trading pilot exists across many strategies with real logged rows.**
++    - Artifact: `verified_strategies/paper_pilot/*_paper_log.jsonl` (11 logs)
++    - Number: 418 total rows (largest: `prediction_market_consensus` 110, `equity_pead_drift` 76, `mega_mutation` 63, `macd_rsi_m048` 62)
++    - **VERIFIED** that the logs and rows exist. The row count is small; see entry 31 on profitability.
++
++19. **Claim: forward observations are recorded as a machine-readable ledger.**
++    - Artifact: `reports/forward_observations.jsonl`
++    - Number: 453 lines
++    - **VERIFIED** (count only; this proves the ledger exists, not that it holds an edge)
++
++20. **Claim: the programme is large and has a long documented history.**
++    - Artifacts: `updates/` and `docs/` on `origin/main`
++    - Number: 1,066 `.md` fix notes under `updates/`; 1,285 files under `docs/`
++    - **VERIFIED** as activity. Volume is not achievement: see entries 26 and 27.
++
++---
++
++## B. Commonly claimed achievements that are UNSUPPORTED on `origin/main`
++
++These are the most useful entries. Each is a claim a reader might reasonably assume is proven, with no artifact on `origin/main` behind it.
++
++21. **Claim: "the cost measurements are committed, so the programme's cost basis is reproducible."**
++    - Artifact searched: `reports/cost_measurement_20261122.json`, `reports/cost_measurement_forex/FOREX_COST_20261122.md`
++    - Number: neither is on `origin/main`. The only provenance is the commit message `87a2e0cbe2f`, which is not on main.
++    - **UNSUPPORTED**. Both files are present in a local worktree but were never merged into main.
++
++22. **Claim: "the 14-row tally is backed by the per-strategy machine-readable reports it cites."**
++    - Artifact searched: `reports/programme_scoreboard_20261122.json`, `reports/verification_20261122.json`, `reports/funding_carry_20261122.json`, `reports/fx_carry_20261122.json`, `reports/cross_venue_basis_20261122.json`, `reports/momentum_12_1_20261122.json`, `reports/crypto_meanrev_intraday_20261122.json`, `reports/commodity_momentum_20261122.json`, `reports/bond_momentum_20261122.json`, `reports/forex_carry_trend_20261122.json`, `reports/low_turnover_20261122.json`, `reports/no_trade_counterfactual_20261122.json`
++    - Number: **all 12 are absent from `origin/main`**. The tally (entry 9) is verifiable as a *statement*; its underlying JSON is not.
++    - **UNSUPPORTED**. The documents are on main; the data behind them is not.
++
++23. **Claim: "the second-round class-cost corrections are in the repo."**
++    - Artifact searched: `reports/cost_measurement_new_classes/class_cost_new_20261123.json`
++    - Number: the directory does not exist on `origin/main`.
++    - **UNSUPPORTED**, even though `docs/edge_research/22_FINAL_SYNTHESIS_2026-11-22.md` cites it inline as the source for the BOND 1.2125 bp and COMMODITY 6.3182 bp corrections.
++
++24. **Claim: "the edge screen was run over 22,219 rows and 25 cells."**
++    - Artifact: `docs/audit_review_2026-11-22/EDGE_SCREEN_RESULT.md` (on main)
++    - Number: the doc states 22,219 rows, 25 cells, and cites `reports/edge_screen_20261122.{json,md}` as its output; **both files are absent from `origin/main`.**
++    - **UNSUPPORTED** as a reproducible result. The narrative is on main; its output artifacts are not.
++
++25. **Claim: "the edge-research document set is complete and self-contained."**
++    - Artifact: `docs/edge_research/`
++    - Number: 9 files on `origin/main`, but the local set is 42. Docs 22, 23 and 28 cite files that are **not on main**: `07_HURDLE_RATES`, `03_P0_FORWARD_CLOCK_STRUCTURAL_BLOCK`, `05_REAL_COST_MEASUREMENT`, `10_SURVIVORSHIP_AUDIT`, `19_HONEST_VERDICT`, `21_VERIFICATION_AND_CI_GUARD`, `14_CRYPTO_INTRADAY_MEANREV`, `18_CAPACITY_COMBINED_BOOK_COUNTERFACTUAL` (all `_2026-11-22.md`).
++    - **UNSUPPORTED**. The register on main is a subset of the documents it references.
++
++26. **Claim: "the programme found an edge."**
++    - Artifacts: `audit3_ledger.json`, `benchmark_ledger_proof.json`, `money_ready_archive/`, `docs/edge_research/23…`
++    - Number: `n_proven = 0`; `n_pass_95 = 4` of 170; 0 READY verdicts ever; `0 INVESTABLE` of 14.
++    - **UNSUPPORTED.** Every artifact that could carry this claim says the opposite. The strongest candidate on record (`mega_mutation`/CRYPTO, WR 66.96%, net PF 3.33 in `EDGE_SCREEN_RESULT.md`) is labelled "a lead, not a result" and is stale since 2026-06-11.
++
++27. **Claim: "the paper-trading pilot is profitable."**
++    - Artifact: `verified_strategies/paper_pilot/*_paper_log.jsonl`
++    - Number: only 132 of 418 rows carry a numeric `pnl_pct`. Of 11 logs, 6 have no numeric pnl at all (`equity_pead_drift` 76 rows, `equity_vix_regime_rotator` 49, `macd_rsi_m048` 62, `mega_mutation` 63, …). The sums are dominated by one strategy: `prediction_market_consensus` +258.604 of 110 rows, while `faber_taa` is −6.5724. Excluding that one strategy the net is negative.
++    - **UNSUPPORTED.** Sample sizes are far below any promotion threshold, and half the logs are unmeasured.
++
++28. **Claim: "the benchmark proof passes the timing test."**
++    - Artifact: `audit_dashboard/data/benchmark_ledger_proof.json`
++    - Number: `n_ledgers = 170` but `n_pass_95 = 4` and `n_mc_top_decile = 9`; the first ledger's `random_entry_mc.percentile = 0.5682` (coin flip) with `paired_bootstrap.frac_positive = 0.521`, `pass_95 = false`.
++    - **UNSUPPORTED.** The artifact proves the *method* (entry 7), not a timing edge.
++
++29. **Claim: "the GHA quality workflow runs in CI with a baseline gate."**
++    - Artifact searched: `.github/workflows/gha-quality-framework.yml`, `GHACTIONS_LIVE/gha_quality_baseline.json`
++    - Number: both are absent from `origin/main`. `GHACTIONS_LIVE/` contains exactly 3 files (`gha_health.json`, `gha_health_summary.md`, `gha_quality.md`).
++    - **UNSUPPORTED** as "wired in CI". `tools/gha_quality_framework.py` is on main and `gha_quality.md` is on main, so the *framework* and one *run output* are real (entry 17); the workflow and baseline gate are not on main.
++
++30. **Claim: "the audit-review document lint gate runs in CI."**
++    - Artifact searched: `.github/workflows/audit-review-doc-lint.yml`, `tools/test_doc_source_lint.py`
++    - Number: both absent from `origin/main` (`tools/doc_source_lint.py` is present).
++    - **UNSUPPORTED** as "gated in CI".
++
++31. **Claim: "the 12 asset-class dossiers are exactly the 12 classes."**
++    - Artifact: `docs/audit_review_2026-11-22/`
++    - Number: `README.md:8` says "`01_CRYPTO.md` … `12_SPORTS.md` - twelve class dossiers", but 14 numbered documents exist (`01`…`13_PREDICTION_MARKET.md` plus `BLOCKERS`, `CLASS_INDEX`, `CROSSCHECK_MATRIX`, …). The 13th class, PREDICTION_MARKET, appears in the README's own verdict table.
++    - **UNSUPPORTED** as stated. The work is larger than the claim, but the claim as written is wrong about its own artifact.
++
++32. **Claim: "the programme is profitable on crypto" (the 3,733-row CRYPTO book).**
++    - Artifact: `audit_dashboard/data/money_ready_archive/money_ready_2026-11-25.json` `classes.CRYPTO`
++    - Number: `verdict = NOT_READY`, `n_resolved = 3733`, `wr = 0.408`, `pf = 0.2617`
++    - **UNSUPPORTED.** The largest book in the system has a profit factor of 0.26.
++
++33. **Claim: "the forward clock is accumulating forward evidence."**
++    - Artifact: `audit_dashboard/data/forward_clock.json`
++    - Number: `generated_utc 2026-11-25T08:54:16Z`, `ledger_rows = 0`; `FABER10_SPY` shows `trades = 0`, `windows = 0`, `note "0 trades in 10d"`
++    - **UNSUPPORTED.** The clock exists (VERIFIED as an artifact) but has zero ledger rows. The 453 forward observations in entry 19 live in a different ledger, so do not merge the two counts.
++
++---
++
++## C. What this list says about the programme
++
++Only one of the 33 entries above is a positive performance claim, and it is not supported: no artifact on `origin/main` shows a strategy beating its hurdle after cost. What is verifiably achieved is **rigour**: a canonical denominator with a hash, a ledger that names its own exclusions, a benchmark null that most ledgers fail, a money-ready gate that has never said READY, and an external review that publishes its own P0s. That is a real achievement and a different one from profitability. Any summary that reports "N strategies validated" or "money-ready" without naming one of these artifacts should be treated as unsupported until it does.
+-- 
+2.56.1.windows.2
+
+
+From e4f7d961966b9f24cf32bd53a7587839e9ca903a Mon Sep 17 00:00:00 2001
+From: "github-actions[bot]" <eaguiar2015@users.noreply.github.com>
+Date: Wed, 25 Nov 2026 15:50:15 +0000
+Subject: [PATCH 2/2] docs(state): five unanswerable questions with
+ predictability judgements; options forward-only, futures measurable
+
+Each section states the fully-measured answer, why the data cannot support it,
+and a JUDGEMENT-labelled Predictability paragraph. Checkable figures cite
+origin/main artifacts; brief-only figures are tagged [FROM BRIEF].
+---
+ .../tracker/STATE_OF_MEASUREMENT.md           | 141 ++++++++++++++++++
+ 1 file changed, 141 insertions(+)
+ create mode 100644 42_HARVEST_UPGRADE_2026-11-24/tracker/STATE_OF_MEASUREMENT.md
+
+diff --git a/42_HARVEST_UPGRADE_2026-11-24/tracker/STATE_OF_MEASUREMENT.md b/42_HARVEST_UPGRADE_2026-11-24/tracker/STATE_OF_MEASUREMENT.md
+new file mode 100644
+index 0000000000000..3302542fc140c
+--- /dev/null
++++ b/42_HARVEST_UPGRADE_2026-11-24/tracker/STATE_OF_MEASUREMENT.md
+@@ -0,0 +1,141 @@
++# State of measurement: what the programme cannot answer yet
++
++Written 2026-11-25T15:50Z. Five questions the programme cannot currently answer, plus a short
++note on options and futures.
++
++**How to read this.** Each section has three parts: the answer *if fully measured*, why the data
++cannot support it now, and a **Predictability** paragraph labelled **JUDGEMENT**. Only numbers
++tagged `[SRC: …]` were re-read from an artifact on `origin/main` in this session. Numbers tagged
++`[FROM BRIEF]` come from the task statement and were not independently re-derived here. Nothing
++in a Predictability paragraph is a measured result; those are reasoned estimates.
++
++---
++
++## 1. Is any asset class profitable?
++
++**The answer if fully measured.** A per-class verdict: for each of the twelve classes, net
++expectancy after cost with a 95% CI, and whether that CI clears zero and a 4.32% T-bill. Today
++four classes have a money-ready verdict of `NOT_READY` and seven are `INSUFFICIENT_DATA`, so the
++honest fully-measured answer would most likely be "no class clears the hurdle, and here is the CI
++that says so for each".
++
++**Why the data cannot support it now.** The scored population is badly unbalanced. The audit3
++ledger scores 8,991 rows, of which CRYPTO is 7,041 (78.3%): CRYPTO 7041, EQUITY 961, ETF 593,
++FOREX 298, COMMODITY 55, BOND 37, FUTURES 6 [SRC: `audit_dashboard/data/audit3_ledger.json`
++`classes[].n`]. The brief states one class holds 95.5% of live-resolver rows [FROM BRIEF]; that is a
++different denominator from the ledger's 78.3%, and both say the same thing: the sample is one
++class. The per-class minimum-detectable-effect already computed in the ledger shows the small
++classes cannot resolve anything: COMMODITY `mde_pct` 1.9303 and FUTURES 8.7582 against CRYPTO
++0.1515 [SRC: `audit3_ledger.json` `classes[].mde_pct`]. The money-ready gate confirms there is no
++ready class: 0 READY verdicts across 190 archived days, latest file 4 `NOT_READY` / 7
++`INSUFFICIENT_DATA` [SRC: `audit_dashboard/data/money_ready_archive/`]. The cost gate already fails
++for CRYPTO at PF 0.2617 on n 3733 [SRC: `money_ready_archive/money_ready_2026-11-25.json`].
++
++**Predictability.** JUDGEMENT. Low for anything but CRYPTO, and low even there. If I had to bet on
++the fully-measured answer: no class is profitable after cost, CRYPTO stays clearly negative (its PF
++is far below 1 on the largest sample), and the small classes land as "unknown", not "profitable",
++because their MDE is larger than any plausible edge. I would expect EQUITY and ETF to be the only
++ones with a chance of a positive but sub-hurdle mean. This is a guess from the direction of the
++numbers, not a measurement.
++
++---
++
++## 2. Do analyst rating changes predict returns?
++
++**The answer if fully measured.** A per-event excess return with a CI, and a yes/no on whether the
++mean is distinguishable from zero. If the true effect is small, the answer might honestly be "a
++positive point estimate we cannot distinguish from zero".
++
++**Why the data cannot support it now.** The 63-day test interval includes zero, so the effect is
++not separated from noise [FROM BRIEF]. The power of the test is the binding limit. The programme's
++own power note gives the formula and the numbers: MDE on the daily mean at 95% confidence / 80%
++power is `2.8016 × σ_daily / √n_days`, e.g. CRYPTO MDE 11.48 bp/day at σ≈43%, EQUITY 7.17,
++ETF 4.86 [SRC: `reports/2026-11-22-cost-floor-and-power.md:30-41`]. At that sensitivity, only effects
++larger than the MDE become detectable; a rating-change edge of a few bp is under it.
++
++**Predictability.** JUDGEMENT. Whatever the point estimate, it will stay inside the interval until
++either n grows or the noise falls. With the MDE as computed, the smallest effect this data could
++reliably detect is on the order of the MDE above (roughly 5–12 bp/day depending on class). A genuine
++rating-change edge is more likely smaller than that, so my expectation is "still inconclusive even
++after more data, unless events are pooled across firms and years". I would predict a positive but
++non-significant point estimate, and I would not trust a significant one from this design without a
++pre-registered multiplicity correction.
++
++---
++
++## 3. Does entry timing drive the bucket means?
++
++**The answer if fully measured.** A decomposition of each bucket's mean into "which months you
++entered" versus "which names you held", with event-level intervals. It would say whether a
++bucket's headline mean is an entry-timing artifact or a real per-name effect.
++
++**Why the data cannot support it now.** Only two monthly cohorts exist [FROM BRIEF]. With two
++cohorts you cannot separate month effects from name effects; the event-level intervals are too
++narrow by an unknown factor because events inside a cohort are not independent.
++
++**Predictability.** JUDGEMENT. To estimate month effects with any stability you want enough
++cohorts that the within-month correlation is estimable: on the order of a dozen or more monthly
++cohorts, i.e. a year or more of entries, is the usual rule of thumb; two is nowhere near it. My
++prediction is that once enough cohorts exist, entry timing will explain a meaningful but minority
++share of the bucket means, and the per-name effect will dominate. That is an expectation, not a
++finding, and the current two-cohort data cannot even rank those two explanations.
++
++---
++
++## 4. Does Track A firm skill exist?
++
++**The answer if fully measured.** For each tracked firm, a skill estimate with a CI, and a
++programme-level verdict on whether any firm's edge is distinguishable from zero after multiple-testing.
++
++**Why the data cannot support it now.** No firm reaches the 750 clean-event floor; the maximum is
++439 [FROM BRIEF]. At 439 the per-firm CI is wide, and with many firms tested the multiplicity
++penalty is heavy, so even the best firm's point estimate is not separable from luck.
++
++**Predictability.** JUDGEMENT. With a 750-event floor and a best firm at 439, the best firm is at
++roughly 59% of the required sample (439/750), so its interval is about 1.3× wider than the floor
++would give (√(750/439) ≈ 1.31). My expectation: the leading firm's estimate will regress toward
++the pool mean as events accumulate, and "firm skill" will most likely end up unproven rather than
++proven. If a real edge exists it is more likely to show up as a small persistent difference than
++as one standout firm. All of this is judgement.
++
++---
++
++## 5. Does backfill versus live performance differ?
++
++**The answer if fully measured.** Two net-expectancy estimates, backfilled vs live, with a CI on
++their difference. It would tell whether a backfilled row is an unbiased proxy for a live one.
++
++**Why the data cannot support it now.** Backfill is perfectly confounded with label case: the
++backfilled cohort and the live cohort are produced by different pipelines, so any difference is
++attributable to the pipeline, not to backfill per se. The repo already documents that a PF is
++meaningless without naming which population it came from, and that a 2026-06-04 backfill of 5,960
++commodity rows is hard-excluded for this reason [SRC:
++`docs/audit_review_2026-11-22/METRIC_DEFINITIONS.md:135-138`]. The forward ledger also quarantines
++backfilled rows: H-119 has 430 ledger rows "all backfilled and quarantined" [SRC:
++`docs/edge_research/25_DRAFT_RANKED_LIST_2026-11-23.md:116`].
++
++**Predictability.** JUDGEMENT. Because the confound is structural, my prediction is that backfilled rows will look better than live rows (survivorship and look-ahead in how they were selected), and that no amount of the current data will separate "backfill is optimistic" from "the backfill pipeline is different". Answering it needs the same rows through both pipelines, which does not exist. I would treat any backfilled performance figure as an upper bound on live performance until then.
++
++---
++
++## Options and futures
++
++**Options are forward-only.** A live Yahoo options chain works today (full strikes, bid, ask,
++volume, open interest, implied volatility; SPY returns 30 expiries) [FROM BRIEF], but a historical
++option contract returns zero bars, so no historical option price exists from that source. That
++makes options performance **not measurable retroactively**: you can only measure it forward, by
++recording chains as they arrive. Note also that `lm_bridge_options` holds only 12 rows of
++`net_gex` and `pc_oi_ratio` aggregates with no strikes [FROM BRIEF], so it is not a price history
++either.
++
++**Futures are measurable now.** ES=F provides 6,613 daily bars since 2000-09-18 [FROM BRIEF], which
++is enough to measure. Two caveats travel with it: the continuous series has **unmodelled roll gaps**
++(a front-month splice jumps at each roll), and there is **no contract-level data**, so you cannot
++study individual expiries or their spreads. The repo's own edge-research notes make the same point
++about roll corruption for commodity series (a −37.63 print and a recurring −23.6% print are not a
++price history) [SRC: `docs/edge_research/22_FINAL_SYNTHESIS_2026-11-22.md:61`]. In this checkout the
++local ES caches start later than 2000 (2012-01-03 in `data/research_cache/ES_F.csv`, 2021-11-22 in
++`data/cache/asset_class_review/ES_F_5y.csv`, neither on `origin/main`), so I did not independently
++confirm the 6,613 / 2000-09-18 figure here; I record it as stated.
++
++**Verdict:** OPTIONS = FORWARD-ONLY · FUTURES = MEASURABLE-NOW (with roll-gap and contract-level caveats).
+-- 
+2.56.1.windows.2
+
