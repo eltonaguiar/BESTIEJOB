@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-12T12:13:38+00:00",
+ "generatedAt": "2026-12-13T09:47:58+00:00",
  "timezone": "America/Toronto",
- "count": 1716,
+ "count": 1673,
  "appliedHidden": 5,
  "sources": [
   "Adzuna",
@@ -28,7 +28,6 @@
   "jobicy.com",
   "jobs.bell.ca",
   "jobs.ca",
-  "jobs.toronto.ca",
   "konrad.com",
   "leadingtalent.ca",
   "mettlespark.com",
@@ -43,10 +42,54 @@
  "jobs": [
   {
    "posted": "2026-12-12",
+   "title": "ServiceNow Business Analyst (HRSD) - Intermediate",
+   "company": "eTeam Inc.",
+   "location": "Mississauga, Peel region",
+   "url": "https://www.adzuna.ca/details/6001040070",
+   "note": "adzuna",
+   "family": "servicenow",
+   "familyLabel": "ServiceNow",
+   "source": "Adzuna",
+   "verified": "Aggregator",
+   "match": 100,
+   "matchReasons": [
+    "ServiceNow",
+    "HRSD / VA",
+    "Consulting/BA",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "servicenow business analyst (hrsd) - intermediate eteam inc. mississauga, peel region adzuna servicenow adzuna servicenow hrsd / va consulting/ba role fit toronto area  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=ServiceNow%20Business%20Analyst%20%28HRSD%29%20-%20Intermediate%20eTeam%20Inc.+Mississauga+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20Business%20Analyst%20%28HRSD%29%20-%20Intermediate%20eTeam%20Inc.&location=Mississauga"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=ServiceNow%20Business%20Analyst%20%28HRSD%29%20-%20Intermediate%20eTeam%20Inc.&l=Mississauga"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=ServiceNow%20Business%20Analyst%20%28HRSD%29%20-%20Intermediate%20eTeam%20Inc.&loc=Mississauga"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-12",
    "title": "RQ00253 – Senior ServiceNow Developer",
    "company": "S M Software Solutions Inc",
    "location": "Toronto, Ontario, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/rq00253-%E2%80%93-senior-servicenow-developer-at-s-m-software-solutions-inc-4501563855",
+   "url": "https://ca.linkedin.com/jobs/view/rq00253-%E2%80%93-senior-servicenow-developer-at-s-m-software-solutions-inc-4501577408",
    "note": "linkedin",
    "family": "servicenow",
    "familyLabel": "ServiceNow",
@@ -65,12 +108,6 @@
     {
      "source": "LinkedIn",
      "url": "https://ca.linkedin.com/jobs/view/rq00253-%E2%80%93-senior-servicenow-developer-at-s-m-software-solutions-inc-4501571572",
-     "label": "LinkedIn · Toronto",
-     "gated": false
-    },
-    {
-     "source": "LinkedIn",
-     "url": "https://ca.linkedin.com/jobs/view/rq00253-%E2%80%93-senior-servicenow-developer-at-s-m-software-solutions-inc-4501577408",
      "label": "LinkedIn · Toronto",
      "gated": false
     },
@@ -107,6 +144,61 @@
     }
    ],
    "toronto": true
+  },
+  {
+   "posted": "2026-12-12",
+   "title": "Senior ServiceNow Platform Architect - Remote / Telecommute",
+   "company": "CYNET SYSTEMS",
+   "location": "Canada",
+   "url": "https://www.adzuna.ca/details/6001440591?utm_medium=api&utm_source=54ce986e",
+   "note": "via fresh-ca--2026-12-13--v1.md",
+   "family": "servicenow",
+   "familyLabel": "ServiceNow",
+   "source": "Adzuna",
+   "verified": "Aggregator",
+   "match": 84,
+   "matchReasons": [
+    "ServiceNow",
+    "Role fit",
+    "Canada / remote"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "senior servicenow platform architect - remote / telecommute cynet systems canada adzuna servicenow via fresh-ca--2026-12-13--v1.md servicenow role fit canada / remote  ",
+   "alternates": [
+    {
+     "source": "Adzuna",
+     "url": "https://www.adzuna.ca/details/5964546298",
+     "label": "Adzuna · Canada",
+     "gated": false
+    },
+    {
+     "source": "Adzuna",
+     "url": "https://www.adzuna.ca/details/5963558170",
+     "label": "Adzuna · Hastings-Sunrise",
+     "gated": false
+    }
+   ],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Senior%20ServiceNow%20Platform%20Architect%20-%20Remote%20/%20Telecommute%20CYNET%20SYSTEMS+Canada+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Senior%20ServiceNow%20Platform%20Architect%20-%20Remote%20/%20Telecommute%20CYNET%20SYSTEMS&location=Canada"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Senior%20ServiceNow%20Platform%20Architect%20-%20Remote%20/%20Telecommute%20CYNET%20SYSTEMS&l=Canada"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Senior%20ServiceNow%20Platform%20Architect%20-%20Remote%20/%20Telecommute%20CYNET%20SYSTEMS&loc=Canada"
+    }
+   ],
+   "toronto": false
   },
   {
    "posted": "2026-12-12",
@@ -147,6 +239,232 @@
     {
      "name": "Adzuna",
      "url": "https://www.adzuna.ca/search?q=ITSM/CMDB%20Practice%20Lead%20%28Toronto%2C%20ON%20or%20Burnaby%2C%20BC-%20Hybrid%29%20LifeLabs%20Medical%20Laboratory%20Services&loc=Canada"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-12",
+   "title": "Salesforce Project Manager (contract)",
+   "company": "Salytics",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6001014796",
+   "note": "readme",
+   "family": "salesforce",
+   "familyLabel": "Salesforce",
+   "source": "Adzuna",
+   "verified": "Aggregator",
+   "match": 60,
+   "matchReasons": [
+    "Salesforce",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "salesforce project manager (contract) salytics toronto, ontario adzuna salesforce readme salesforce role fit toronto area  ",
+   "alternates": [
+    {
+     "source": "Adzuna",
+     "url": "https://www.adzuna.ca/details/6001024255",
+     "label": "Adzuna · Toronto",
+     "gated": false
+    }
+   ],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Salesforce%20Project%20Manager%20%28contract%29%20Salytics+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Project%20Manager%20%28contract%29%20Salytics&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Project%20Manager%20%28contract%29%20Salytics&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Salesforce%20Project%20Manager%20%28contract%29%20Salytics&loc=Toronto"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-12",
+   "title": "Senior Manager, Salesforce Platform Architecture &amp; Development",
+   "company": "Canadian Cancer Society",
+   "location": "Toronto, Ontario, Canada",
+   "url": "https://ca.linkedin.com/jobs/view/senior-manager-salesforce-platform-architecture-development-at-canadian-cancer-society-4500539063",
+   "note": "readme",
+   "family": "salesforce",
+   "familyLabel": "Salesforce",
+   "source": "LinkedIn",
+   "verified": "Aggregator",
+   "match": 60,
+   "matchReasons": [
+    "Salesforce",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "senior manager, salesforce platform architecture &amp; development canadian cancer society toronto, ontario, canada linkedin salesforce readme salesforce role fit toronto area  ",
+   "alternates": [
+    {
+     "source": "LinkedIn",
+     "url": "https://ca.linkedin.com/jobs/view/senior-manager-salesforce-platform-architecture-development-at-canadian-cancer-society-4500536275",
+     "label": "LinkedIn · Québec",
+     "gated": false
+    },
+    {
+     "source": "LinkedIn",
+     "url": "https://ca.linkedin.com/jobs/view/senior-manager-salesforce-platform-architecture-development-at-canadian-cancer-society-4500188334",
+     "label": "LinkedIn · Vancouver",
+     "gated": false
+    },
+    {
+     "source": "LinkedIn",
+     "url": "https://ca.linkedin.com/jobs/view/senior-manager-salesforce-platform-architecture-development-at-canadian-cancer-society-4499071577",
+     "label": "LinkedIn · Vancouver",
+     "gated": false
+    },
+    {
+     "source": "LinkedIn",
+     "url": "https://ca.linkedin.com/jobs/view/senior-manager-salesforce-platform-architecture-development-at-canadian-cancer-society-4499311606",
+     "label": "LinkedIn · St John’s",
+     "gated": false
+    },
+    {
+     "source": "LinkedIn",
+     "url": "https://ca.linkedin.com/jobs/view/senior-manager-salesforce-platform-architecture-development-at-canadian-cancer-society-4499383927",
+     "label": "LinkedIn · Prince George",
+     "gated": false
+    },
+    {
+     "source": "LinkedIn",
+     "url": "https://ca.linkedin.com/jobs/view/senior-manager-salesforce-platform-architecture-development-at-canadian-cancer-society-4499348386",
+     "label": "LinkedIn · Kelowna",
+     "gated": false
+    }
+   ],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Senior%20Manager%2C%20Salesforce%20Platform%20Architecture%20%26amp%3B%20Development%20Canadian%20Cancer%20Society+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Manager%2C%20Salesforce%20Platform%20Architecture%20%26amp%3B%20Development%20Canadian%20Cancer%20Society&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Senior%20Manager%2C%20Salesforce%20Platform%20Architecture%20%26amp%3B%20Development%20Canadian%20Cancer%20Society&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Senior%20Manager%2C%20Salesforce%20Platform%20Architecture%20%26amp%3B%20Development%20Canadian%20Cancer%20Society&loc=Toronto"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-12",
+   "title": "Software Engineer III - Salesforce Data 360",
+   "company": "TD Bank",
+   "location": "Toronto, Ontario",
+   "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-III---Salesforce-Data-360_R_1515074",
+   "note": "workday",
+   "family": "salesforce",
+   "familyLabel": "Salesforce",
+   "source": "Workday ATS",
+   "verified": "Employer board",
+   "match": 60,
+   "matchReasons": [
+    "Salesforce",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "software engineer iii - salesforce data 360 td bank toronto, ontario workday ats salesforce workday salesforce role fit toronto area  ",
+   "alternates": [
+    {
+     "source": "Adzuna",
+     "url": "https://www.adzuna.ca/details/6001036205",
+     "label": "Adzuna · Canada",
+     "gated": false
+    }
+   ],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Software%20Engineer%20III%20-%20Salesforce%20Data%20360%20TD%20Bank+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Software%20Engineer%20III%20-%20Salesforce%20Data%20360%20TD%20Bank&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Software%20Engineer%20III%20-%20Salesforce%20Data%20360%20TD%20Bank&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Software%20Engineer%20III%20-%20Salesforce%20Data%20360%20TD%20Bank&loc=Toronto"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-12",
+   "title": "Salesforce Developer (Marketing Cloud)",
+   "company": "HRC Global Services",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6001640581?utm_medium=api&utm_source=54ce986e",
+   "note": "via fresh-ca--2026-12-13--v1.md",
+   "family": "salesforce",
+   "familyLabel": "Salesforce",
+   "source": "Adzuna",
+   "verified": "Aggregator",
+   "match": 60,
+   "matchReasons": [
+    "Salesforce",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "salesforce developer (marketing cloud) hrc global services toronto, ontario adzuna salesforce via fresh-ca--2026-12-13--v1.md salesforce role fit toronto area  ",
+   "alternates": [
+    {
+     "source": "Adzuna",
+     "url": "https://www.adzuna.ca/details/5964587960",
+     "label": "Adzuna · Toronto",
+     "gated": false
+    }
+   ],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Salesforce%20Developer%20%28Marketing%20Cloud%29%20HRC%20Global%20Services+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Developer%20%28Marketing%20Cloud%29%20HRC%20Global%20Services&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Developer%20%28Marketing%20Cloud%29%20HRC%20Global%20Services&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Salesforce%20Developer%20%28Marketing%20Cloud%29%20HRC%20Global%20Services&loc=Toronto"
     }
    ],
    "toronto": true
@@ -195,85 +513,6 @@
   },
   {
    "posted": "2026-12-12",
-   "title": "Senior Manager, Salesforce Platform Architecture &amp; Development",
-   "company": "Canadian Cancer Society",
-   "location": "Québec, Quebec, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/senior-manager-salesforce-platform-architecture-development-at-canadian-cancer-society-4500536275",
-   "note": "via linkedin-guest--2026-12-12--v1.md",
-   "family": "salesforce",
-   "familyLabel": "Salesforce",
-   "source": "LinkedIn",
-   "verified": "Aggregator",
-   "match": 56,
-   "matchReasons": [
-    "Salesforce",
-    "Role fit",
-    "Canada / remote"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "senior manager, salesforce platform architecture &amp; development canadian cancer society quebec, quebec, canada linkedin salesforce via linkedin-guest--2026-12-12--v1.md salesforce role fit canada / remote  ",
-   "alternates": [
-    {
-     "source": "LinkedIn",
-     "url": "https://ca.linkedin.com/jobs/view/senior-manager-salesforce-platform-architecture-development-at-canadian-cancer-society-4500188334",
-     "label": "LinkedIn · Vancouver",
-     "gated": false
-    },
-    {
-     "source": "LinkedIn",
-     "url": "https://ca.linkedin.com/jobs/view/senior-manager-salesforce-platform-architecture-development-at-canadian-cancer-society-4499071577",
-     "label": "LinkedIn · Vancouver",
-     "gated": false
-    },
-    {
-     "source": "LinkedIn",
-     "url": "https://ca.linkedin.com/jobs/view/senior-manager-salesforce-platform-architecture-development-at-canadian-cancer-society-4499311606",
-     "label": "LinkedIn · St John’s",
-     "gated": false
-    },
-    {
-     "source": "LinkedIn",
-     "url": "https://ca.linkedin.com/jobs/view/senior-manager-salesforce-platform-architecture-development-at-canadian-cancer-society-4499383927",
-     "label": "LinkedIn · Prince George",
-     "gated": false
-    },
-    {
-     "source": "LinkedIn",
-     "url": "https://ca.linkedin.com/jobs/view/senior-manager-salesforce-platform-architecture-development-at-canadian-cancer-society-4499348386",
-     "label": "LinkedIn · Kelowna",
-     "gated": false
-    },
-    {
-     "source": "LinkedIn",
-     "url": "https://ca.linkedin.com/jobs/view/senior-manager-salesforce-platform-architecture-development-at-canadian-cancer-society-4499341686",
-     "label": "LinkedIn · Halifax",
-     "gated": false
-    }
-   ],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Senior%20Manager%2C%20Salesforce%20Platform%20Architecture%20%26amp%3B%20Development%20Canadian%20Cancer%20Society+Quebec+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Manager%2C%20Salesforce%20Platform%20Architecture%20%26amp%3B%20Development%20Canadian%20Cancer%20Society&location=Quebec"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Senior%20Manager%2C%20Salesforce%20Platform%20Architecture%20%26amp%3B%20Development%20Canadian%20Cancer%20Society&l=Quebec"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Senior%20Manager%2C%20Salesforce%20Platform%20Architecture%20%26amp%3B%20Development%20Canadian%20Cancer%20Society&loc=Quebec"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-12-12",
    "title": "Développeur Salesforce / nCino, secteur bancaire",
    "company": "CGI",
    "location": "Montreal, Quebec, Canada",
@@ -315,11 +554,11 @@
   },
   {
    "posted": "2026-12-12",
-   "title": "RQ11852 - ITSM Specialist - Senior",
+   "title": "RQ11853 - ITSM Specialist - Senior",
    "company": "Maarut",
    "location": "East York, Toronto",
-   "url": "https://www.adzuna.ca/details/6000946169",
-   "note": "adzuna",
+   "url": "https://www.adzuna.ca/details/6001033613",
+   "note": "readme",
    "family": "servicenow",
    "familyLabel": "ServiceNow",
    "source": "Adzuna",
@@ -332,25 +571,204 @@
    ],
    "certs": [],
    "french": false,
-   "search": "rq11852 - itsm specialist - senior maarut east york, toronto adzuna servicenow adzuna itsm role fit toronto area  ",
+   "search": "rq11853 - itsm specialist - senior maarut east york, toronto adzuna servicenow readme itsm role fit toronto area  ",
+   "alternates": [
+    {
+     "source": "Adzuna",
+     "url": "https://www.adzuna.ca/details/6000946169",
+     "label": "Adzuna · East York",
+     "gated": false
+    },
+    {
+     "source": "LinkedIn",
+     "url": "https://ca.linkedin.com/jobs/view/rq11853-itsm-specialist-senior-at-a-t-consulting-recruiting-inc-4500198616",
+     "label": "LinkedIn · Toronto",
+     "gated": false
+    }
+   ],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=RQ11853%20-%20ITSM%20Specialist%20-%20Senior%20Maarut+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=RQ11853%20-%20ITSM%20Specialist%20-%20Senior%20Maarut&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=RQ11853%20-%20ITSM%20Specialist%20-%20Senior%20Maarut&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=RQ11853%20-%20ITSM%20Specialist%20-%20Senior%20Maarut&loc=Toronto"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-12",
+   "title": "Junior and Senior ITSM Specialist",
+   "company": "Spareminds Consulting Services Inc.",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6001271683",
+   "note": "readme",
+   "family": "servicenow",
+   "familyLabel": "ServiceNow",
+   "source": "Adzuna",
+   "verified": "Aggregator",
+   "match": 46,
+   "matchReasons": [
+    "ITSM",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "junior and senior itsm specialist spareminds consulting services inc. toronto, ontario adzuna servicenow readme itsm role fit toronto area  ",
    "alternates": [],
    "gated": false,
    "xref": [
     {
      "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=RQ11852%20-%20ITSM%20Specialist%20-%20Senior%20Maarut+Toronto+jobs&ibp=htl;jobs"
+     "url": "https://www.google.com/search?q=Junior%20and%20Senior%20ITSM%20Specialist%20Spareminds%20Consulting%20Services%20Inc.+Toronto+jobs&ibp=htl;jobs"
     },
     {
      "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=RQ11852%20-%20ITSM%20Specialist%20-%20Senior%20Maarut&location=Toronto"
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Junior%20and%20Senior%20ITSM%20Specialist%20Spareminds%20Consulting%20Services%20Inc.&location=Toronto"
     },
     {
      "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=RQ11852%20-%20ITSM%20Specialist%20-%20Senior%20Maarut&l=Toronto"
+     "url": "https://ca.indeed.com/jobs?q=Junior%20and%20Senior%20ITSM%20Specialist%20Spareminds%20Consulting%20Services%20Inc.&l=Toronto"
     },
     {
      "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=RQ11852%20-%20ITSM%20Specialist%20-%20Senior%20Maarut&loc=Toronto"
+     "url": "https://www.adzuna.ca/search?q=Junior%20and%20Senior%20ITSM%20Specialist%20Spareminds%20Consulting%20Services%20Inc.&loc=Toronto"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-12",
+   "title": "ITSM Specialist",
+   "company": "Cleo Consulting",
+   "location": "Regent Park, City of Toronto",
+   "url": "https://www.adzuna.ca/details/6001538264",
+   "note": "readme",
+   "family": "servicenow",
+   "familyLabel": "ServiceNow",
+   "source": "Adzuna",
+   "verified": "Aggregator",
+   "match": 46,
+   "matchReasons": [
+    "ITSM",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "itsm specialist cleo consulting regent park, city of toronto adzuna servicenow readme itsm role fit toronto area  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=ITSM%20Specialist%20Cleo%20Consulting+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=ITSM%20Specialist%20Cleo%20Consulting&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=ITSM%20Specialist%20Cleo%20Consulting&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=ITSM%20Specialist%20Cleo%20Consulting&loc=Toronto"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-12",
+   "title": "Senior ITSM Service Designer",
+   "company": "vTech Solution",
+   "location": "Ontario, Canada",
+   "url": "https://www.adzuna.ca/details/6001538263",
+   "note": "readme",
+   "family": "servicenow",
+   "familyLabel": "ServiceNow",
+   "source": "Adzuna",
+   "verified": "Aggregator",
+   "match": 38,
+   "matchReasons": [
+    "ITSM",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "senior itsm service designer vtech solution ontario, canada adzuna servicenow readme itsm toronto area  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Senior%20ITSM%20Service%20Designer%20vTech%20Solution+Canada+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Senior%20ITSM%20Service%20Designer%20vTech%20Solution&location=Canada"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Senior%20ITSM%20Service%20Designer%20vTech%20Solution&l=Canada"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Senior%20ITSM%20Service%20Designer%20vTech%20Solution&loc=Canada"
+    }
+   ],
+   "toronto": false
+  },
+  {
+   "posted": "2026-12-12",
+   "title": "Sr. Full Stack Developer, TD Securities",
+   "company": "TD Bank",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6000976327",
+   "note": "adzuna",
+   "family": "other",
+   "familyLabel": "Other",
+   "source": "Adzuna",
+   "verified": "Aggregator",
+   "match": 20,
+   "matchReasons": [
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "sr. full stack developer, td securities td bank toronto, ontario adzuna other adzuna role fit toronto area  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Sr.%20Full%20Stack%20Developer%2C%20TD%20Securities%20TD%20Bank+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Sr.%20Full%20Stack%20Developer%2C%20TD%20Securities%20TD%20Bank&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Sr.%20Full%20Stack%20Developer%2C%20TD%20Securities%20TD%20Bank&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Sr.%20Full%20Stack%20Developer%2C%20TD%20Securities%20TD%20Bank&loc=Toronto"
     }
    ],
    "toronto": true
@@ -395,6 +813,47 @@
     }
    ],
    "toronto": true
+  },
+  {
+   "posted": "2026-12-12",
+   "title": "2027 Insurance, Summer Business and Data Analyst (4-16 months)",
+   "company": "Royal Bank of Canada",
+   "location": "Canada",
+   "url": "https://www.adzuna.ca/details/6001006780",
+   "note": "adzuna",
+   "family": "other",
+   "familyLabel": "Other",
+   "source": "Adzuna",
+   "verified": "Aggregator",
+   "match": 16,
+   "matchReasons": [
+    "Role fit",
+    "Canada / remote"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "2027 insurance, summer business and data analyst (4-16 months) royal bank of canada canada adzuna other adzuna role fit canada / remote  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=2027%20Insurance%2C%20Summer%20Business%20and%20Data%20Analyst%20%284-16%20months%29%20Royal%20Bank%20of%20Canada+Canada+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=2027%20Insurance%2C%20Summer%20Business%20and%20Data%20Analyst%20%284-16%20months%29%20Royal%20Bank%20of%20Canada&location=Canada"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=2027%20Insurance%2C%20Summer%20Business%20and%20Data%20Analyst%20%284-16%20months%29%20Royal%20Bank%20of%20Canada&l=Canada"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=2027%20Insurance%2C%20Summer%20Business%20and%20Data%20Analyst%20%284-16%20months%29%20Royal%20Bank%20of%20Canada&loc=Canada"
+    }
+   ],
+   "toronto": false
   },
   {
    "posted": "2026-12-12",
@@ -1645,6 +2104,90 @@
   },
   {
    "posted": "2026-12-11",
+   "title": "Canada Hiring: ServiceNow Professionals / Toronto (Onsite and Remote Roles) - USG, Inc. - Toronto, ON, CA",
+   "company": "Dice",
+   "location": "Toronto, Ontario, Canada",
+   "url": "https://www.dice.com/job-detail/ae6e606f-40bc-41d6-a077-8b579522ddf5",
+   "note": "readme",
+   "family": "servicenow",
+   "familyLabel": "ServiceNow",
+   "source": "dice.com",
+   "verified": "Employer board",
+   "match": 80,
+   "matchReasons": [
+    "ServiceNow",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "canada hiring: servicenow professionals / toronto (onsite and remote roles) - usg, inc. - toronto, on, ca dice toronto, ontario, canada dice.com servicenow readme servicenow toronto area  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Canada%20Hiring%3A%20ServiceNow%20Professionals%20/%20Toronto%20%28Onsite%20and%20Remote%20Roles%29%20-%20USG%2C%20Inc.%20-%20Toronto%2C%20ON%2C%20CA%20Dice+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Canada%20Hiring%3A%20ServiceNow%20Professionals%20/%20Toronto%20%28Onsite%20and%20Remote%20Roles%29%20-%20USG%2C%20Inc.%20-%20Toronto%2C%20ON%2C%20CA%20Dice&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Canada%20Hiring%3A%20ServiceNow%20Professionals%20/%20Toronto%20%28Onsite%20and%20Remote%20Roles%29%20-%20USG%2C%20Inc.%20-%20Toronto%2C%20ON%2C%20CA%20Dice&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Canada%20Hiring%3A%20ServiceNow%20Professionals%20/%20Toronto%20%28Onsite%20and%20Remote%20Roles%29%20-%20USG%2C%20Inc.%20-%20Toronto%2C%20ON%2C%20CA%20Dice&loc=Toronto"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-11",
+   "title": "Salesforce QA Engineer – Integration",
+   "company": "TechDoQuest",
+   "location": "Scarborough, Ontario, Canada",
+   "url": "https://ca.linkedin.com/jobs/view/salesforce-qa-engineer-%E2%80%93-integration-at-techdoquest-4499500608",
+   "note": "readme",
+   "family": "salesforce",
+   "familyLabel": "Salesforce",
+   "source": "LinkedIn",
+   "verified": "Aggregator",
+   "match": 78,
+   "matchReasons": [
+    "Integration",
+    "Salesforce",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "salesforce qa engineer – integration techdoquest scarborough, ontario, canada linkedin salesforce readme integration salesforce role fit toronto area  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Salesforce%20QA%20Engineer%20%E2%80%93%20Integration%20TechDoQuest+Canada+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20QA%20Engineer%20%E2%80%93%20Integration%20TechDoQuest&location=Canada"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Salesforce%20QA%20Engineer%20%E2%80%93%20Integration%20TechDoQuest&l=Canada"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Salesforce%20QA%20Engineer%20%E2%80%93%20Integration%20TechDoQuest&loc=Canada"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-11",
    "title": "Salesforce Developer – Integration",
    "company": "TechDoQuest",
    "location": "Scarborough, Ontario, Canada",
@@ -1774,46 +2317,85 @@
   },
   {
    "posted": "2026-12-11",
-   "title": "Salesforce QA Engineer – Integration",
-   "company": "TechDoQuest",
-   "location": "Scarborough, Ontario, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/salesforce-qa-engineer-%E2%80%93-integration-at-techdoquest-4499500608",
-   "note": "via linkedin-guest--2026-12-12--v1.md",
-   "family": "salesforce",
-   "familyLabel": "Salesforce",
-   "source": "LinkedIn",
+   "title": "ServiceNow Enterprise Architect - Security Clearance",
+   "company": "MIRDigital",
+   "location": "Ottawa, Ottawa region",
+   "url": "https://www.adzuna.ca/details/6000635215",
+   "note": "adzuna",
+   "family": "servicenow",
+   "familyLabel": "ServiceNow",
+   "source": "Adzuna",
    "verified": "Aggregator",
-   "match": 78,
+   "match": 76,
    "matchReasons": [
-    "Integration",
-    "Salesforce",
-    "Role fit",
-    "Toronto area"
+    "ServiceNow",
+    "Role fit"
    ],
    "certs": [],
    "french": false,
-   "search": "salesforce qa engineer – integration techdoquest scarborough, ontario, canada linkedin salesforce via linkedin-guest--2026-12-12--v1.md integration salesforce role fit toronto area  ",
+   "search": "servicenow enterprise architect - security clearance mirdigital ottawa, ottawa region adzuna servicenow adzuna servicenow role fit  ",
    "alternates": [],
    "gated": false,
    "xref": [
     {
      "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Salesforce%20QA%20Engineer%20%E2%80%93%20Integration%20TechDoQuest+Canada+jobs&ibp=htl;jobs"
+     "url": "https://www.google.com/search?q=ServiceNow%20Enterprise%20Architect%20-%20Security%20Clearance%20MIRDigital+Ottawa+jobs&ibp=htl;jobs"
     },
     {
      "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20QA%20Engineer%20%E2%80%93%20Integration%20TechDoQuest&location=Canada"
+     "url": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20Enterprise%20Architect%20-%20Security%20Clearance%20MIRDigital&location=Ottawa"
     },
     {
      "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Salesforce%20QA%20Engineer%20%E2%80%93%20Integration%20TechDoQuest&l=Canada"
+     "url": "https://ca.indeed.com/jobs?q=ServiceNow%20Enterprise%20Architect%20-%20Security%20Clearance%20MIRDigital&l=Ottawa"
     },
     {
      "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Salesforce%20QA%20Engineer%20%E2%80%93%20Integration%20TechDoQuest&loc=Canada"
+     "url": "https://www.adzuna.ca/search?q=ServiceNow%20Enterprise%20Architect%20-%20Security%20Clearance%20MIRDigital&loc=Ottawa"
     }
    ],
-   "toronto": true
+   "toronto": false
+  },
+  {
+   "posted": "2026-12-11",
+   "title": "ServiceNow Tester",
+   "company": "Millennium Software and Staffing Inc",
+   "location": "Canada",
+   "url": "https://ca.linkedin.com/jobs/view/servicenow-tester-at-millennium-software-and-staffing-inc-4500188982",
+   "note": "readme",
+   "family": "servicenow",
+   "familyLabel": "ServiceNow",
+   "source": "LinkedIn",
+   "verified": "Aggregator",
+   "match": 76,
+   "matchReasons": [
+    "ServiceNow",
+    "Canada / remote"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "servicenow tester millennium software and staffing inc canada linkedin servicenow readme servicenow canada / remote  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=ServiceNow%20Tester%20Millennium%20Software%20and%20Staffing%20Inc+Canada+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20Tester%20Millennium%20Software%20and%20Staffing%20Inc&location=Canada"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=ServiceNow%20Tester%20Millennium%20Software%20and%20Staffing%20Inc&l=Canada"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=ServiceNow%20Tester%20Millennium%20Software%20and%20Staffing%20Inc&loc=Canada"
+    }
+   ],
+   "toronto": false
   },
   {
    "posted": "2026-12-11",
@@ -1899,44 +2481,46 @@
   },
   {
    "posted": "2026-12-11",
-   "title": "ServiceNow Tester",
-   "company": "Millennium Software and Staffing Inc",
-   "location": "Canada",
-   "url": "https://ca.linkedin.com/jobs/view/servicenow-tester-at-millennium-software-and-staffing-inc-4500188982",
-   "note": "via linkedin-guest--2026-12-12--v1.md",
-   "family": "servicenow",
-   "familyLabel": "ServiceNow",
-   "source": "LinkedIn",
+   "title": "Salesforce Business Analyst",
+   "company": "OSI Digital",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6000634265",
+   "note": "adzuna",
+   "family": "salesforce",
+   "familyLabel": "Salesforce",
+   "source": "Adzuna",
    "verified": "Aggregator",
-   "match": 76,
+   "match": 70,
    "matchReasons": [
-    "ServiceNow",
-    "Canada / remote"
+    "Salesforce",
+    "Consulting/BA",
+    "Role fit",
+    "Toronto area"
    ],
    "certs": [],
    "french": false,
-   "search": "servicenow tester millennium software and staffing inc canada linkedin servicenow via linkedin-guest--2026-12-12--v1.md servicenow canada / remote  ",
+   "search": "salesforce business analyst osi digital toronto, ontario adzuna salesforce adzuna salesforce consulting/ba role fit toronto area  ",
    "alternates": [],
    "gated": false,
    "xref": [
     {
      "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=ServiceNow%20Tester%20Millennium%20Software%20and%20Staffing%20Inc+Canada+jobs&ibp=htl;jobs"
+     "url": "https://www.google.com/search?q=Salesforce%20Business%20Analyst%20OSI%20Digital+Toronto+jobs&ibp=htl;jobs"
     },
     {
      "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20Tester%20Millennium%20Software%20and%20Staffing%20Inc&location=Canada"
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Business%20Analyst%20OSI%20Digital&location=Toronto"
     },
     {
      "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=ServiceNow%20Tester%20Millennium%20Software%20and%20Staffing%20Inc&l=Canada"
+     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Business%20Analyst%20OSI%20Digital&l=Toronto"
     },
     {
      "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=ServiceNow%20Tester%20Millennium%20Software%20and%20Staffing%20Inc&loc=Canada"
+     "url": "https://www.adzuna.ca/search?q=Salesforce%20Business%20Analyst%20OSI%20Digital&loc=Toronto"
     }
    ],
-   "toronto": false
+   "toronto": true
   },
   {
    "posted": "2026-12-11",
@@ -2142,6 +2726,116 @@
   },
   {
    "posted": "2026-12-11",
+   "title": "Salesforce Developer",
+   "company": "OSI Digital",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6000633730",
+   "note": "adzuna",
+   "family": "salesforce",
+   "familyLabel": "Salesforce",
+   "source": "Adzuna",
+   "verified": "Aggregator",
+   "match": 60,
+   "matchReasons": [
+    "Salesforce",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "salesforce developer osi digital toronto, ontario adzuna salesforce adzuna salesforce role fit toronto area  ",
+   "alternates": [
+    {
+     "source": "LinkedIn",
+     "url": "https://ca.linkedin.com/jobs/view/salesforce-developer-at-osi-digital-4490077712",
+     "label": "LinkedIn · Vancouver",
+     "gated": false
+    },
+    {
+     "source": "LinkedIn",
+     "url": "https://ca.linkedin.com/jobs/view/salesforce-developer-at-osi-digital-4490093184",
+     "label": "LinkedIn · Toronto",
+     "gated": false
+    }
+   ],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Salesforce%20Developer%20OSI%20Digital+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Developer%20OSI%20Digital&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Developer%20OSI%20Digital&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Salesforce%20Developer%20OSI%20Digital&loc=Toronto"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-11",
+   "title": "Salesforce Quality Analyst Tester",
+   "company": "OSI Digital",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6000633020",
+   "note": "adzuna",
+   "family": "salesforce",
+   "familyLabel": "Salesforce",
+   "source": "Adzuna",
+   "verified": "Aggregator",
+   "match": 60,
+   "matchReasons": [
+    "Salesforce",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "salesforce quality analyst tester osi digital toronto, ontario adzuna salesforce adzuna salesforce role fit toronto area  ",
+   "alternates": [
+    {
+     "source": "LinkedIn",
+     "url": "https://ca.linkedin.com/jobs/view/salesforce-quality-analyst-tester-at-osi-digital-4490095070",
+     "label": "LinkedIn · Vancouver",
+     "gated": false
+    },
+    {
+     "source": "LinkedIn",
+     "url": "https://ca.linkedin.com/jobs/view/salesforce-quality-analyst-tester-at-osi-digital-4490076753",
+     "label": "LinkedIn · Toronto",
+     "gated": false
+    }
+   ],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Salesforce%20Quality%20Analyst%20Tester%20OSI%20Digital+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Quality%20Analyst%20Tester%20OSI%20Digital&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Quality%20Analyst%20Tester%20OSI%20Digital&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Salesforce%20Quality%20Analyst%20Tester%20OSI%20Digital&loc=Toronto"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-11",
    "title": "Senior Consultant, Salesforce Platform (Deloitte Technology Canada (DTC), Platform Team)",
    "company": "Deloitte",
    "location": "Toronto, Ontario",
@@ -2215,6 +2909,216 @@
     {
      "name": "Adzuna",
      "url": "https://www.adzuna.ca/search?q=Senior%20Consultant%2C%20Salesforce%20Platform%20%28Deloitte%20Technology%20Canada%20%28DTC%29%2C%20Platform%20Team%29%20Deloitte&loc=Toronto"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-11",
+   "title": "Salesforce Data Engineer 1 Foundation Load",
+   "company": "TechDoQuest",
+   "location": "Scarborough, Ontario, Canada",
+   "url": "https://ca.linkedin.com/jobs/view/salesforce-data-engineer-1-foundation-load-at-techdoquest-4499515034",
+   "note": "readme",
+   "family": "salesforce",
+   "familyLabel": "Salesforce",
+   "source": "LinkedIn",
+   "verified": "Aggregator",
+   "match": 60,
+   "matchReasons": [
+    "Salesforce",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "salesforce data engineer 1 foundation load techdoquest scarborough, ontario, canada linkedin salesforce readme salesforce role fit toronto area  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Salesforce%20Data%20Engineer%201%20Foundation%20Load%20TechDoQuest+Canada+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Data%20Engineer%201%20Foundation%20Load%20TechDoQuest&location=Canada"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Data%20Engineer%201%20Foundation%20Load%20TechDoQuest&l=Canada"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Salesforce%20Data%20Engineer%201%20Foundation%20Load%20TechDoQuest&loc=Canada"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-11",
+   "title": "Salesforce Data Engineer - Data Migration",
+   "company": "TechDoQuest",
+   "location": "Scarborough, Ontario, Canada",
+   "url": "https://ca.linkedin.com/jobs/view/salesforce-data-engineer-data-migration-at-techdoquest-4499192927",
+   "note": "readme",
+   "family": "salesforce",
+   "familyLabel": "Salesforce",
+   "source": "LinkedIn",
+   "verified": "Aggregator",
+   "match": 60,
+   "matchReasons": [
+    "Salesforce",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "salesforce data engineer - data migration techdoquest scarborough, ontario, canada linkedin salesforce readme salesforce role fit toronto area  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Salesforce%20Data%20Engineer%20-%20Data%20Migration%20TechDoQuest+Canada+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Data%20Engineer%20-%20Data%20Migration%20TechDoQuest&location=Canada"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Data%20Engineer%20-%20Data%20Migration%20TechDoQuest&l=Canada"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Salesforce%20Data%20Engineer%20-%20Data%20Migration%20TechDoQuest&loc=Canada"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-11",
+   "title": "Salesforce Developer",
+   "company": "MSR Technology Group",
+   "location": "Ontario, Canada",
+   "url": "https://ca.linkedin.com/jobs/view/salesforce-developer-at-msr-technology-group-4500185108",
+   "note": "readme",
+   "family": "salesforce",
+   "familyLabel": "Salesforce",
+   "source": "LinkedIn",
+   "verified": "Aggregator",
+   "match": 60,
+   "matchReasons": [
+    "Salesforce",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "salesforce developer msr technology group ontario, canada linkedin salesforce readme salesforce role fit toronto area  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Salesforce%20Developer%20MSR%20Technology%20Group+Canada+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Developer%20MSR%20Technology%20Group&location=Canada"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Developer%20MSR%20Technology%20Group&l=Canada"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Salesforce%20Developer%20MSR%20Technology%20Group&loc=Canada"
+    }
+   ],
+   "toronto": false
+  },
+  {
+   "posted": "2026-12-11",
+   "title": "Salesforce Architect",
+   "company": "Envision Technology Solutions",
+   "location": "Toronto, Ontario, Canada",
+   "url": "https://ca.linkedin.com/jobs/view/salesforce-architect-at-envision-technology-solutions-4500508257",
+   "note": "readme",
+   "family": "salesforce",
+   "familyLabel": "Salesforce",
+   "source": "LinkedIn",
+   "verified": "Aggregator",
+   "match": 60,
+   "matchReasons": [
+    "Salesforce",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "salesforce architect envision technology solutions toronto, ontario, canada linkedin salesforce readme salesforce role fit toronto area  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Salesforce%20Architect%20Envision%20Technology%20Solutions+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Architect%20Envision%20Technology%20Solutions&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Architect%20Envision%20Technology%20Solutions&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Salesforce%20Architect%20Envision%20Technology%20Solutions&loc=Toronto"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-11",
+   "title": "Salesforce Solution Architect – Data Migration",
+   "company": "TechDoQuest",
+   "location": "Scarborough, Ontario, Canada",
+   "url": "https://ca.linkedin.com/jobs/view/salesforce-solution-architect-%E2%80%93-data-migration-at-techdoquest-4499504699",
+   "note": "readme",
+   "family": "salesforce",
+   "familyLabel": "Salesforce",
+   "source": "LinkedIn",
+   "verified": "Aggregator",
+   "match": 60,
+   "matchReasons": [
+    "Salesforce",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "salesforce solution architect – data migration techdoquest scarborough, ontario, canada linkedin salesforce readme salesforce role fit toronto area  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Salesforce%20Solution%20Architect%20%E2%80%93%20Data%20Migration%20TechDoQuest+Canada+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Solution%20Architect%20%E2%80%93%20Data%20Migration%20TechDoQuest&location=Canada"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Solution%20Architect%20%E2%80%93%20Data%20Migration%20TechDoQuest&l=Canada"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Salesforce%20Solution%20Architect%20%E2%80%93%20Data%20Migration%20TechDoQuest&loc=Canada"
     }
    ],
    "toronto": true
@@ -3373,216 +4277,6 @@
   },
   {
    "posted": "2026-12-11",
-   "title": "Salesforce Data Engineer 1 Foundation Load",
-   "company": "TechDoQuest",
-   "location": "Scarborough, Ontario, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/salesforce-data-engineer-1-foundation-load-at-techdoquest-4499515034",
-   "note": "via linkedin-guest--2026-12-12--v1.md",
-   "family": "salesforce",
-   "familyLabel": "Salesforce",
-   "source": "LinkedIn",
-   "verified": "Aggregator",
-   "match": 60,
-   "matchReasons": [
-    "Salesforce",
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "salesforce data engineer 1 foundation load techdoquest scarborough, ontario, canada linkedin salesforce via linkedin-guest--2026-12-12--v1.md salesforce role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Salesforce%20Data%20Engineer%201%20Foundation%20Load%20TechDoQuest+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Data%20Engineer%201%20Foundation%20Load%20TechDoQuest&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Data%20Engineer%201%20Foundation%20Load%20TechDoQuest&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Salesforce%20Data%20Engineer%201%20Foundation%20Load%20TechDoQuest&loc=Canada"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-12-11",
-   "title": "Salesforce Data Engineer - Data Migration",
-   "company": "TechDoQuest",
-   "location": "Scarborough, Ontario, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/salesforce-data-engineer-data-migration-at-techdoquest-4499192927",
-   "note": "via linkedin-guest--2026-12-12--v1.md",
-   "family": "salesforce",
-   "familyLabel": "Salesforce",
-   "source": "LinkedIn",
-   "verified": "Aggregator",
-   "match": 60,
-   "matchReasons": [
-    "Salesforce",
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "salesforce data engineer - data migration techdoquest scarborough, ontario, canada linkedin salesforce via linkedin-guest--2026-12-12--v1.md salesforce role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Salesforce%20Data%20Engineer%20-%20Data%20Migration%20TechDoQuest+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Data%20Engineer%20-%20Data%20Migration%20TechDoQuest&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Data%20Engineer%20-%20Data%20Migration%20TechDoQuest&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Salesforce%20Data%20Engineer%20-%20Data%20Migration%20TechDoQuest&loc=Canada"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-12-11",
-   "title": "Salesforce Developer",
-   "company": "MSR Technology Group",
-   "location": "Ontario, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/salesforce-developer-at-msr-technology-group-4500185108",
-   "note": "via linkedin-guest--2026-12-12--v1.md",
-   "family": "salesforce",
-   "familyLabel": "Salesforce",
-   "source": "LinkedIn",
-   "verified": "Aggregator",
-   "match": 60,
-   "matchReasons": [
-    "Salesforce",
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "salesforce developer msr technology group ontario, canada linkedin salesforce via linkedin-guest--2026-12-12--v1.md salesforce role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Salesforce%20Developer%20MSR%20Technology%20Group+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Developer%20MSR%20Technology%20Group&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Developer%20MSR%20Technology%20Group&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Salesforce%20Developer%20MSR%20Technology%20Group&loc=Canada"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-12-11",
-   "title": "Salesforce Architect",
-   "company": "Envision Technology Solutions",
-   "location": "Toronto, Ontario, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/salesforce-architect-at-envision-technology-solutions-4500508257",
-   "note": "via linkedin-guest--2026-12-12--v1.md",
-   "family": "salesforce",
-   "familyLabel": "Salesforce",
-   "source": "LinkedIn",
-   "verified": "Aggregator",
-   "match": 60,
-   "matchReasons": [
-    "Salesforce",
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "salesforce architect envision technology solutions toronto, ontario, canada linkedin salesforce via linkedin-guest--2026-12-12--v1.md salesforce role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Salesforce%20Architect%20Envision%20Technology%20Solutions+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Architect%20Envision%20Technology%20Solutions&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Architect%20Envision%20Technology%20Solutions&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Salesforce%20Architect%20Envision%20Technology%20Solutions&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-12-11",
-   "title": "Salesforce Solution Architect – Data Migration",
-   "company": "TechDoQuest",
-   "location": "Scarborough, Ontario, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/salesforce-solution-architect-%E2%80%93-data-migration-at-techdoquest-4499504699",
-   "note": "via linkedin-guest--2026-12-12--v1.md",
-   "family": "salesforce",
-   "familyLabel": "Salesforce",
-   "source": "LinkedIn",
-   "verified": "Aggregator",
-   "match": 60,
-   "matchReasons": [
-    "Salesforce",
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "salesforce solution architect – data migration techdoquest scarborough, ontario, canada linkedin salesforce via linkedin-guest--2026-12-12--v1.md salesforce role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Salesforce%20Solution%20Architect%20%E2%80%93%20Data%20Migration%20TechDoQuest+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Solution%20Architect%20%E2%80%93%20Data%20Migration%20TechDoQuest&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Solution%20Architect%20%E2%80%93%20Data%20Migration%20TechDoQuest&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Salesforce%20Solution%20Architect%20%E2%80%93%20Data%20Migration%20TechDoQuest&loc=Canada"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-12-11",
    "title": "Salesforce Technical Architect",
    "company": "NeuraFlash",
    "location": "Remote - United States",
@@ -3661,48 +4355,6 @@
     {
      "name": "Adzuna",
      "url": "https://www.adzuna.ca/search?q=Conseiller%20en%20architecture%20Salesforce%20COFOMO&loc=Montreal"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-12-11",
-   "title": "Conseiller principal ou conseillère principale en architecture de solutions Salesforce - FSC et gestion de patrimoine",
-   "company": "Alithya",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/conseiller-principal-ou-conseill%C3%A8re-principale-en-architecture-de-solutions-salesforce-fsc-et-gestion-de-patrimoine-at-alithya-4459567272",
-   "note": "linkedin",
-   "family": "salesforce",
-   "familyLabel": "Salesforce",
-   "source": "LinkedIn",
-   "verified": "Aggregator",
-   "match": 56,
-   "matchReasons": [
-    "Salesforce",
-    "Role fit",
-    "Canada / remote"
-   ],
-   "certs": [],
-   "french": true,
-   "search": "conseiller principal ou conseillere principale en architecture de solutions salesforce - fsc et gestion de patrimoine alithya montreal, quebec, canada linkedin salesforce linkedin salesforce role fit canada / remote  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Conseiller%20principal%20ou%20conseill%C3%A8re%20principale%20en%20architecture%20de%20solutions%20Salesforce%20-%20FSC%20et%20gestion%20de%20patrimoine%20Alithya+Montreal+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Conseiller%20principal%20ou%20conseill%C3%A8re%20principale%20en%20architecture%20de%20solutions%20Salesforce%20-%20FSC%20et%20gestion%20de%20patrimoine%20Alithya&location=Montreal"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Conseiller%20principal%20ou%20conseill%C3%A8re%20principale%20en%20architecture%20de%20solutions%20Salesforce%20-%20FSC%20et%20gestion%20de%20patrimoine%20Alithya&l=Montreal"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Conseiller%20principal%20ou%20conseill%C3%A8re%20principale%20en%20architecture%20de%20solutions%20Salesforce%20-%20FSC%20et%20gestion%20de%20patrimoine%20Alithya&loc=Montreal"
     }
    ],
    "toronto": false
@@ -3793,6 +4445,48 @@
   },
   {
    "posted": "2026-12-11",
+   "title": "Conseiller principal ou conseillère principale en architecture de solutions Salesforce - FSC et gestion de patrimoine",
+   "company": "Alithya",
+   "location": "Montreal, Quebec, Canada",
+   "url": "https://ca.linkedin.com/jobs/view/conseiller-principal-ou-conseill%C3%A8re-principale-en-architecture-de-solutions-salesforce-fsc-et-gestion-de-patrimoine-at-alithya-4459567272",
+   "note": "linkedin",
+   "family": "salesforce",
+   "familyLabel": "Salesforce",
+   "source": "LinkedIn",
+   "verified": "Aggregator",
+   "match": 56,
+   "matchReasons": [
+    "Salesforce",
+    "Role fit",
+    "Canada / remote"
+   ],
+   "certs": [],
+   "french": true,
+   "search": "conseiller principal ou conseillere principale en architecture de solutions salesforce - fsc et gestion de patrimoine alithya montreal, quebec, canada linkedin salesforce linkedin salesforce role fit canada / remote  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Conseiller%20principal%20ou%20conseill%C3%A8re%20principale%20en%20architecture%20de%20solutions%20Salesforce%20-%20FSC%20et%20gestion%20de%20patrimoine%20Alithya+Montreal+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Conseiller%20principal%20ou%20conseill%C3%A8re%20principale%20en%20architecture%20de%20solutions%20Salesforce%20-%20FSC%20et%20gestion%20de%20patrimoine%20Alithya&location=Montreal"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Conseiller%20principal%20ou%20conseill%C3%A8re%20principale%20en%20architecture%20de%20solutions%20Salesforce%20-%20FSC%20et%20gestion%20de%20patrimoine%20Alithya&l=Montreal"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Conseiller%20principal%20ou%20conseill%C3%A8re%20principale%20en%20architecture%20de%20solutions%20Salesforce%20-%20FSC%20et%20gestion%20de%20patrimoine%20Alithya&loc=Montreal"
+    }
+   ],
+   "toronto": false
+  },
+  {
+   "posted": "2026-12-11",
    "title": "EverPro - Salesforce Administrator (Remote, Canada)",
    "company": "EverCommerce",
    "location": "Canada",
@@ -3839,6 +4533,47 @@
     }
    ],
    "toronto": false
+  },
+  {
+   "posted": "2026-12-11",
+   "title": "salesforce quality",
+   "company": "VySystems",
+   "location": "Greater Toronto Area, Canada",
+   "url": "https://ca.linkedin.com/jobs/view/salesforce-quality-at-vysystems-4501510232",
+   "note": "readme",
+   "family": "salesforce",
+   "familyLabel": "Salesforce",
+   "source": "LinkedIn",
+   "verified": "Aggregator",
+   "match": 52,
+   "matchReasons": [
+    "Salesforce",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "salesforce quality vysystems greater toronto area, canada linkedin salesforce readme salesforce toronto area  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=salesforce%20quality%20VySystems+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=salesforce%20quality%20VySystems&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=salesforce%20quality%20VySystems&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=salesforce%20quality%20VySystems&loc=Toronto"
+    }
+   ],
+   "toronto": true
   },
   {
    "posted": "2026-12-11",
@@ -3896,47 +4631,6 @@
   },
   {
    "posted": "2026-12-11",
-   "title": "salesforce quality",
-   "company": "VySystems",
-   "location": "Greater Toronto Area, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/salesforce-quality-at-vysystems-4501510232",
-   "note": "via linkedin-guest--2026-12-12--v1.md",
-   "family": "salesforce",
-   "familyLabel": "Salesforce",
-   "source": "LinkedIn",
-   "verified": "Aggregator",
-   "match": 52,
-   "matchReasons": [
-    "Salesforce",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "salesforce quality vysystems greater toronto area, canada linkedin salesforce via linkedin-guest--2026-12-12--v1.md salesforce toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=salesforce%20quality%20VySystems+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=salesforce%20quality%20VySystems&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=salesforce%20quality%20VySystems&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=salesforce%20quality%20VySystems&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-12-11",
    "title": "Manager, Tableau",
    "company": "Salesforce",
    "location": "Taiwan - Remote",
@@ -3984,7 +4678,7 @@
    "company": "J&amp;M Group",
    "location": "Toronto, Ontario, Canada",
    "url": "https://ca.linkedin.com/jobs/view/sr-itsm-specialist-at-j-m-group-4501540503",
-   "note": "via linkedin-guest--2026-12-12--v1.md",
+   "note": "readme",
    "family": "servicenow",
    "familyLabel": "ServiceNow",
    "source": "LinkedIn",
@@ -3997,7 +4691,7 @@
    ],
    "certs": [],
    "french": false,
-   "search": "sr. itsm specialist j&amp;m group toronto, ontario, canada linkedin servicenow via linkedin-guest--2026-12-12--v1.md itsm role fit toronto area  ",
+   "search": "sr. itsm specialist j&amp;m group toronto, ontario, canada linkedin servicenow readme itsm role fit toronto area  ",
    "alternates": [],
    "gated": false,
    "xref": [
@@ -4022,53 +4716,11 @@
   },
   {
    "posted": "2026-12-11",
-   "title": "RQ11853 - ITSM Specialist - Senior",
-   "company": "A.T. Consulting &amp; Recruiting Inc.",
-   "location": "Toronto, Ontario, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/rq11853-itsm-specialist-senior-at-a-t-consulting-recruiting-inc-4500198616",
-   "note": "via linkedin-guest--2026-12-12--v1.md",
-   "family": "servicenow",
-   "familyLabel": "ServiceNow",
-   "source": "LinkedIn",
-   "verified": "Aggregator",
-   "match": 46,
-   "matchReasons": [
-    "ITSM",
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "rq11853 - itsm specialist - senior a.t. consulting &amp; recruiting inc. toronto, ontario, canada linkedin servicenow via linkedin-guest--2026-12-12--v1.md itsm role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=RQ11853%20-%20ITSM%20Specialist%20-%20Senior%20A.T.%20Consulting%20%26amp%3B%20Recruiting%20Inc.+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=RQ11853%20-%20ITSM%20Specialist%20-%20Senior%20A.T.%20Consulting%20%26amp%3B%20Recruiting%20Inc.&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=RQ11853%20-%20ITSM%20Specialist%20-%20Senior%20A.T.%20Consulting%20%26amp%3B%20Recruiting%20Inc.&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=RQ11853%20-%20ITSM%20Specialist%20-%20Senior%20A.T.%20Consulting%20%26amp%3B%20Recruiting%20Inc.&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-12-11",
    "title": "ITSM Specialist - Senior",
    "company": "vTech Solution Canada",
    "location": "Mississauga, Ontario, Canada",
    "url": "https://ca.linkedin.com/jobs/view/itsm-specialist-senior-at-vtech-solution-canada-4499504746",
-   "note": "via linkedin-guest--2026-12-12--v1.md",
+   "note": "readme",
    "family": "servicenow",
    "familyLabel": "ServiceNow",
    "source": "LinkedIn",
@@ -4081,7 +4733,7 @@
    ],
    "certs": [],
    "french": false,
-   "search": "itsm specialist - senior vtech solution canada mississauga, ontario, canada linkedin servicenow via linkedin-guest--2026-12-12--v1.md itsm role fit toronto area  ",
+   "search": "itsm specialist - senior vtech solution canada mississauga, ontario, canada linkedin servicenow readme itsm role fit toronto area  ",
    "alternates": [],
    "gated": false,
    "xref": [
@@ -4110,7 +4762,7 @@
    "company": "Bevertec",
    "location": "Toronto, Ontario, Canada",
    "url": "https://ca.linkedin.com/jobs/view/senior-itsm-specialist-at-bevertec-4501543017",
-   "note": "via linkedin-guest--2026-12-12--v1.md",
+   "note": "readme",
    "family": "servicenow",
    "familyLabel": "ServiceNow",
    "source": "LinkedIn",
@@ -4123,7 +4775,7 @@
    ],
    "certs": [],
    "french": false,
-   "search": "senior itsm specialist bevertec toronto, ontario, canada linkedin servicenow via linkedin-guest--2026-12-12--v1.md itsm role fit toronto area  ",
+   "search": "senior itsm specialist bevertec toronto, ontario, canada linkedin servicenow readme itsm role fit toronto area  ",
    "alternates": [],
    "gated": false,
    "xref": [
@@ -4148,11 +4800,53 @@
   },
   {
    "posted": "2026-12-11",
+   "title": "ITSM Specialist - Senior",
+   "company": "Procom",
+   "location": "Toronto, Ontario, CA",
+   "url": "https://myprocom-portal.procomservices.com/jobs/itsm-specialist-senior-toronto-c6f18e2f",
+   "note": "readme",
+   "family": "servicenow",
+   "familyLabel": "ServiceNow",
+   "source": "myprocom-portal.procomservices.com",
+   "verified": "Employer board",
+   "match": 46,
+   "matchReasons": [
+    "ITSM",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "itsm specialist - senior procom toronto, ontario, ca myprocom-portal.procomservices.com servicenow readme itsm role fit toronto area  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=ITSM%20Specialist%20-%20Senior%20Procom+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=ITSM%20Specialist%20-%20Senior%20Procom&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=ITSM%20Specialist%20-%20Senior%20Procom&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=ITSM%20Specialist%20-%20Senior%20Procom&loc=Toronto"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-11",
    "title": "Senior ITSM Service Designer – Cybersecurity Platforms",
    "company": "ThoughtStorm",
    "location": "Toronto, Ontario, Canada",
    "url": "https://ca.linkedin.com/jobs/view/senior-itsm-service-designer-%E2%80%93-cybersecurity-platforms-at-thoughtstorm-4500517360",
-   "note": "via linkedin-guest--2026-12-12--v1.md",
+   "note": "readme",
    "family": "servicenow",
    "familyLabel": "ServiceNow",
    "source": "LinkedIn",
@@ -4164,7 +4858,7 @@
    ],
    "certs": [],
    "french": false,
-   "search": "senior itsm service designer – cybersecurity platforms thoughtstorm toronto, ontario, canada linkedin servicenow via linkedin-guest--2026-12-12--v1.md itsm toronto area  ",
+   "search": "senior itsm service designer – cybersecurity platforms thoughtstorm toronto, ontario, canada linkedin servicenow readme itsm toronto area  ",
    "alternates": [
     {
      "source": "LinkedIn",
@@ -5613,6 +6307,48 @@
   },
   {
    "posted": "2026-12-10",
+   "title": "ServiceNow QA / ATF Specialist – Junior",
+   "company": "Aptino, Inc.",
+   "location": "Canada",
+   "url": "https://ca.linkedin.com/jobs/view/servicenow-qa-atf-specialist-%E2%80%93-junior-at-aptino-inc-4498776570",
+   "note": "readme",
+   "family": "servicenow",
+   "familyLabel": "ServiceNow",
+   "source": "LinkedIn",
+   "verified": "Aggregator",
+   "match": 84,
+   "matchReasons": [
+    "ServiceNow",
+    "Role fit",
+    "Canada / remote"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "servicenow qa / atf specialist – junior aptino, inc. canada linkedin servicenow readme servicenow role fit canada / remote  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=ServiceNow%20QA%20/%20ATF%20Specialist%20%E2%80%93%20Junior%20Aptino%2C%20Inc.+Canada+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20QA%20/%20ATF%20Specialist%20%E2%80%93%20Junior%20Aptino%2C%20Inc.&location=Canada"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=ServiceNow%20QA%20/%20ATF%20Specialist%20%E2%80%93%20Junior%20Aptino%2C%20Inc.&l=Canada"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=ServiceNow%20QA%20/%20ATF%20Specialist%20%E2%80%93%20Junior%20Aptino%2C%20Inc.&loc=Canada"
+    }
+   ],
+   "toronto": false
+  },
+  {
+   "posted": "2026-12-10",
    "title": "ServiceNow Developer - Platform Configuration, Scripting and Administration",
    "company": "LGS, an IBM Company",
    "location": "Ville-Marie, Quebec, Canada",
@@ -5824,48 +6560,6 @@
     {
      "name": "Adzuna",
      "url": "https://www.adzuna.ca/search?q=Sp%C3%A9cialiste%20de%20l%27IA%20ServiceNow%20%E2%80%93%20Now%20Assist%2C%20AI%20Agents%20et%20connaissances%20LGS%2C%20an%20IBM%20Company&loc=Quebec"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-12-10",
-   "title": "ServiceNow QA / ATF Specialist – Junior",
-   "company": "Aptino, Inc.",
-   "location": "Canada",
-   "url": "https://ca.linkedin.com/jobs/view/servicenow-qa-atf-specialist-%E2%80%93-junior-at-aptino-inc-4498776570",
-   "note": "via linkedin-guest--2026-12-12--v1.md",
-   "family": "servicenow",
-   "familyLabel": "ServiceNow",
-   "source": "LinkedIn",
-   "verified": "Aggregator",
-   "match": 84,
-   "matchReasons": [
-    "ServiceNow",
-    "Role fit",
-    "Canada / remote"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "servicenow qa / atf specialist – junior aptino, inc. canada linkedin servicenow via linkedin-guest--2026-12-12--v1.md servicenow role fit canada / remote  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=ServiceNow%20QA%20/%20ATF%20Specialist%20%E2%80%93%20Junior%20Aptino%2C%20Inc.+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20QA%20/%20ATF%20Specialist%20%E2%80%93%20Junior%20Aptino%2C%20Inc.&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=ServiceNow%20QA%20/%20ATF%20Specialist%20%E2%80%93%20Junior%20Aptino%2C%20Inc.&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=ServiceNow%20QA%20/%20ATF%20Specialist%20%E2%80%93%20Junior%20Aptino%2C%20Inc.&loc=Canada"
     }
    ],
    "toronto": false
@@ -7209,6 +7903,48 @@
   },
   {
    "posted": "2026-12-10",
+   "title": "Salesforce Loyalty Management Technical Lead",
+   "company": "GSPANN Technologies, Inc",
+   "location": "Calgary, Alberta, Canada",
+   "url": "https://ca.linkedin.com/jobs/view/salesforce-loyalty-management-technical-lead-at-gspann-technologies-inc-4500886088",
+   "note": "readme",
+   "family": "salesforce",
+   "familyLabel": "Salesforce",
+   "source": "LinkedIn",
+   "verified": "Aggregator",
+   "match": 56,
+   "matchReasons": [
+    "Salesforce",
+    "Role fit",
+    "Canada / remote"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "salesforce loyalty management technical lead gspann technologies, inc calgary, alberta, canada linkedin salesforce readme salesforce role fit canada / remote  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Salesforce%20Loyalty%20Management%20Technical%20Lead%20GSPANN%20Technologies%2C%20Inc+Calgary+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Loyalty%20Management%20Technical%20Lead%20GSPANN%20Technologies%2C%20Inc&location=Calgary"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Loyalty%20Management%20Technical%20Lead%20GSPANN%20Technologies%2C%20Inc&l=Calgary"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Salesforce%20Loyalty%20Management%20Technical%20Lead%20GSPANN%20Technologies%2C%20Inc&loc=Calgary"
+    }
+   ],
+   "toronto": false
+  },
+  {
+   "posted": "2026-12-10",
    "title": "Salesforce Administrator",
    "company": "SOTICAN SOTI",
    "location": "Canada",
@@ -7517,48 +8253,6 @@
     {
      "name": "Adzuna",
      "url": "https://www.adzuna.ca/search?q=Salesforce%20Tech%20Lead%20%28Canada-Remote%29%20CloudLabs%20Inc&loc=Canada"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-12-10",
-   "title": "Salesforce Loyalty Management Technical Lead",
-   "company": "GSPANN Technologies, Inc",
-   "location": "Calgary, Alberta, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/salesforce-loyalty-management-technical-lead-at-gspann-technologies-inc-4500886088",
-   "note": "via linkedin-guest--2026-12-12--v1.md",
-   "family": "salesforce",
-   "familyLabel": "Salesforce",
-   "source": "LinkedIn",
-   "verified": "Aggregator",
-   "match": 56,
-   "matchReasons": [
-    "Salesforce",
-    "Role fit",
-    "Canada / remote"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "salesforce loyalty management technical lead gspann technologies, inc calgary, alberta, canada linkedin salesforce via linkedin-guest--2026-12-12--v1.md salesforce role fit canada / remote  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Salesforce%20Loyalty%20Management%20Technical%20Lead%20GSPANN%20Technologies%2C%20Inc+Calgary+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Loyalty%20Management%20Technical%20Lead%20GSPANN%20Technologies%2C%20Inc&location=Calgary"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Loyalty%20Management%20Technical%20Lead%20GSPANN%20Technologies%2C%20Inc&l=Calgary"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Salesforce%20Loyalty%20Management%20Technical%20Lead%20GSPANN%20Technologies%2C%20Inc&loc=Calgary"
     }
    ],
    "toronto": false
@@ -8291,6 +8985,48 @@
   },
   {
    "posted": "2026-12-09",
+   "title": "ServiceNow Developer - Contract",
+   "company": "Compugen Inc",
+   "location": "Toronto, Ontario, Canada",
+   "url": "https://ca.linkedin.com/jobs/view/servicenow-developer-contract-at-compugen-inc-4499380792",
+   "note": "readme",
+   "family": "servicenow",
+   "familyLabel": "ServiceNow",
+   "source": "LinkedIn",
+   "verified": "Aggregator",
+   "match": 88,
+   "matchReasons": [
+    "ServiceNow",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "servicenow developer - contract compugen inc toronto, ontario, canada linkedin servicenow readme servicenow role fit toronto area  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=ServiceNow%20Developer%20-%20Contract%20Compugen%20Inc+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20Developer%20-%20Contract%20Compugen%20Inc&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=ServiceNow%20Developer%20-%20Contract%20Compugen%20Inc&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=ServiceNow%20Developer%20-%20Contract%20Compugen%20Inc&loc=Toronto"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-09",
    "title": "ServiceNow IRMSecOps Senior Manager",
    "company": "EY",
    "location": "Toronto, Ontario",
@@ -8673,48 +9409,6 @@
     {
      "name": "Adzuna",
      "url": "https://www.adzuna.ca/search?q=ServiceNow%20Architect%20Pacer%20Group&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-12-09",
-   "title": "ServiceNow Developer - Contract",
-   "company": "Compugen Inc",
-   "location": "Toronto, Ontario, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/servicenow-developer-contract-at-compugen-inc-4499380792",
-   "note": "via linkedin-guest--2026-12-12--v1.md",
-   "family": "servicenow",
-   "familyLabel": "ServiceNow",
-   "source": "LinkedIn",
-   "verified": "Aggregator",
-   "match": 88,
-   "matchReasons": [
-    "ServiceNow",
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "servicenow developer - contract compugen inc toronto, ontario, canada linkedin servicenow via linkedin-guest--2026-12-12--v1.md servicenow role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=ServiceNow%20Developer%20-%20Contract%20Compugen%20Inc+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20Developer%20-%20Contract%20Compugen%20Inc&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=ServiceNow%20Developer%20-%20Contract%20Compugen%20Inc&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=ServiceNow%20Developer%20-%20Contract%20Compugen%20Inc&loc=Toronto"
     }
    ],
    "toronto": true
@@ -10488,6 +11182,48 @@
   },
   {
    "posted": "2026-12-08",
+   "title": "ServiceNow Developer - Prospance Inc. - Toronto, ON, CA",
+   "company": "Dice",
+   "location": "Toronto, Ontario, Canada",
+   "url": "https://www.dice.com/job-detail/59b398d4-1ff9-41dc-a564-195b397fd261",
+   "note": "readme",
+   "family": "servicenow",
+   "familyLabel": "ServiceNow",
+   "source": "dice.com",
+   "verified": "Employer board",
+   "match": 88,
+   "matchReasons": [
+    "ServiceNow",
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "servicenow developer - prospance inc. - toronto, on, ca dice toronto, ontario, canada dice.com servicenow readme servicenow role fit toronto area  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=ServiceNow%20Developer%20-%20Prospance%20Inc.%20-%20Toronto%2C%20ON%2C%20CA%20Dice+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20Developer%20-%20Prospance%20Inc.%20-%20Toronto%2C%20ON%2C%20CA%20Dice&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=ServiceNow%20Developer%20-%20Prospance%20Inc.%20-%20Toronto%2C%20ON%2C%20CA%20Dice&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=ServiceNow%20Developer%20-%20Prospance%20Inc.%20-%20Toronto%2C%20ON%2C%20CA%20Dice&loc=Toronto"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-12-08",
    "title": "Senior - ServiceNow Developer (Certified System Administrator & Service Management)",
    "company": "Innosystech Inc",
    "location": "Toronto, Ontario",
@@ -11974,14 +12710,7 @@
    "certs": [],
    "french": false,
    "search": "senior servicenow developer procom toronto, ontario, ca myprocom-portal.procomservices.com servicenow readme servicenow role fit toronto area  ",
-   "alternates": [
-    {
-     "source": "myprocom-portal.procomservices.com",
-     "url": "https://myprocom-portal.procomservices.com/jobs/senior-servicenow-developer-toronto-0fe02eb9",
-     "label": "myprocom-portal.procomservices.com · Toronto",
-     "gated": false
-    }
-   ],
+   "alternates": [],
    "gated": false,
    "xref": [
     {
@@ -13211,12 +13940,6 @@
      "source": "Adzuna",
      "url": "https://www.adzuna.ca/details/5975311367",
      "label": "Adzuna · Rua Açores",
-     "gated": false
-    },
-    {
-     "source": "Adzuna",
-     "url": "https://www.adzuna.ca/details/5963510486?utm_medium=api&utm_source=54ce986e",
-     "label": "Adzuna · Montréal",
      "gated": false
     }
    ],
@@ -16726,7 +17449,7 @@
    "company": "ServiceNow",
    "location": "Toronto, Ontario, Canada",
    "url": "https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4498165777",
-   "note": "via hermes-desktop--2026-12-05--v14.md",
+   "note": "readme",
    "family": "servicenow",
    "familyLabel": "ServiceNow",
    "source": "LinkedIn",
@@ -16738,7 +17461,7 @@
    ],
    "certs": [],
    "french": false,
-   "search": "solution sales executive, moveworks servicenow toronto, ontario, canada linkedin servicenow via hermes-desktop--2026-12-05--v14.md servicenow toronto area  ",
+   "search": "solution sales executive, moveworks servicenow toronto, ontario, canada linkedin servicenow readme servicenow toronto area  ",
    "alternates": [
     {
      "source": "LinkedIn",
@@ -19870,7 +20593,7 @@
    "company": "ServiceNow",
    "location": "Toronto, Ontario, Canada",
    "url": "https://ca.linkedin.com/jobs/view/sales-director-crm-sales-at-servicenow-4498174551",
-   "note": "via hermes-desktop--2026-12-04--v13.md",
+   "note": "readme",
    "family": "servicenow",
    "familyLabel": "ServiceNow",
    "source": "LinkedIn",
@@ -19882,7 +20605,7 @@
    ],
    "certs": [],
    "french": false,
-   "search": "sales director - crm sales servicenow toronto, ontario, canada linkedin servicenow via hermes-desktop--2026-12-04--v13.md servicenow toronto area  ",
+   "search": "sales director - crm sales servicenow toronto, ontario, canada linkedin servicenow readme servicenow toronto area  ",
    "alternates": [],
    "gated": false,
    "xref": [
@@ -38361,14 +39084,7 @@
    "certs": [],
    "french": false,
    "search": "servicenow expert ktek resourcing canada linkedin servicenow linkedin servicenow canada / remote  ",
-   "alternates": [
-    {
-     "source": "LinkedIn",
-     "url": "https://ca.linkedin.com/jobs/view/servicenow-expert-at-ktek-resourcing-4490333984",
-     "label": "LinkedIn · Canada (Remote)",
-     "gated": false
-    }
-   ],
+   "alternates": [],
    "gated": false,
    "xref": [
     {
@@ -39705,47 +40421,6 @@
   },
   {
    "posted": "2026-11-22",
-   "title": "RQ00788 - Software Developer - Full Stack - Seniorx3",
-   "company": "Source Code",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5975114230",
-   "note": "adzuna",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 20,
-   "matchReasons": [
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "rq00788 - software developer - full stack - seniorx3 source code toronto, ontario adzuna other adzuna role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=RQ00788%20-%20Software%20Developer%20-%20Full%20Stack%20-%20Seniorx3%20Source%20Code+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=RQ00788%20-%20Software%20Developer%20-%20Full%20Stack%20-%20Seniorx3%20Source%20Code&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=RQ00788%20-%20Software%20Developer%20-%20Full%20Stack%20-%20Seniorx3%20Source%20Code&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=RQ00788%20-%20Software%20Developer%20-%20Full%20Stack%20-%20Seniorx3%20Source%20Code&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-22",
    "title": "Group Sales Operations & Execution Manager",
    "company": "Triumph Group of Companies",
    "location": "Brampton, Peel region",
@@ -40721,47 +41396,6 @@
   },
   {
    "posted": "2026-11-21",
-   "title": "Senior AI Data Engineer - Remote / Telecommute",
-   "company": "CYNET SYSTEMS",
-   "location": "King and Spadina, City of Toronto",
-   "url": "https://www.adzuna.ca/details/5974418405?utm_medium=api&utm_source=54ce986e",
-   "note": "adzuna",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 20,
-   "matchReasons": [
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "senior ai data engineer - remote / telecommute cynet systems king and spadina, city of toronto adzuna other adzuna role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Senior%20AI%20Data%20Engineer%20-%20Remote%20/%20Telecommute%20CYNET%20SYSTEMS+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Senior%20AI%20Data%20Engineer%20-%20Remote%20/%20Telecommute%20CYNET%20SYSTEMS&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Senior%20AI%20Data%20Engineer%20-%20Remote%20/%20Telecommute%20CYNET%20SYSTEMS&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Senior%20AI%20Data%20Engineer%20-%20Remote%20/%20Telecommute%20CYNET%20SYSTEMS&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-21",
    "title": "Senior Data Analyst",
    "company": "Parkinson Canada",
    "location": "Toronto, Ontario",
@@ -40807,47 +41441,6 @@
     }
    ],
    "toronto": true
-  },
-  {
-   "posted": "2026-11-21",
-   "title": "Senior qTest Technical Product Consultant",
-   "company": "J M Group Inc",
-   "location": "Canada",
-   "url": "https://www.adzuna.ca/details/5974418423?utm_medium=api&utm_source=54ce986e",
-   "note": "adzuna",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 16,
-   "matchReasons": [
-    "Role fit",
-    "Canada / remote"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "senior qtest technical product consultant j m group inc canada adzuna other adzuna role fit canada / remote  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Senior%20qTest%20Technical%20Product%20Consultant%20J%20M%20Group%20Inc+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Senior%20qTest%20Technical%20Product%20Consultant%20J%20M%20Group%20Inc&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Senior%20qTest%20Technical%20Product%20Consultant%20J%20M%20Group%20Inc&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Senior%20qTest%20Technical%20Product%20Consultant%20J%20M%20Group%20Inc&loc=Canada"
-    }
-   ],
-   "toronto": false
   },
   {
    "posted": "2026-11-21",
@@ -40970,46 +41563,6 @@
     }
    ],
    "toronto": false
-  },
-  {
-   "posted": "2026-11-21",
-   "title": "CW Associate_USA_USD",
-   "company": "Lancesoft Europe",
-   "location": "Harbourfront, City of Toronto",
-   "url": "https://www.adzuna.ca/details/5974418399?utm_medium=api&utm_source=54ce986e",
-   "note": "adzuna",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 12,
-   "matchReasons": [
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "cw associate_usa_usd lancesoft europe harbourfront, city of toronto adzuna other adzuna toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=CW%20Associate_USA_USD%20Lancesoft%20Europe+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=CW%20Associate_USA_USD%20Lancesoft%20Europe&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=CW%20Associate_USA_USD%20Lancesoft%20Europe&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=CW%20Associate_USA_USD%20Lancesoft%20Europe&loc=Toronto"
-    }
-   ],
-   "toronto": true
   },
   {
    "posted": "2026-11-21",
@@ -41168,46 +41721,6 @@
     {
      "name": "Adzuna",
      "url": "https://www.adzuna.ca/search?q=Senior%20Manager%2C%20Highway%20and%20Municipal%20Roads%20WSP%20Canada&loc=Ottawa"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-21",
-   "title": "IT Technician - Information Security Specialist",
-   "company": "OpenRoad Auto Group",
-   "location": "Richmond, Greater Vancouver",
-   "url": "https://www.adzuna.ca/details/5974549724?utm_medium=api&utm_source=54ce986e",
-   "note": "adzuna",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 8,
-   "matchReasons": [
-    "Role fit"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "it technician - information security specialist openroad auto group richmond, greater vancouver adzuna other adzuna role fit  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=IT%20Technician%20-%20Information%20Security%20Specialist%20OpenRoad%20Auto%20Group+Vancouver+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=IT%20Technician%20-%20Information%20Security%20Specialist%20OpenRoad%20Auto%20Group&location=Vancouver"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=IT%20Technician%20-%20Information%20Security%20Specialist%20OpenRoad%20Auto%20Group&l=Vancouver"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=IT%20Technician%20-%20Information%20Security%20Specialist%20OpenRoad%20Auto%20Group&loc=Vancouver"
     }
    ],
    "toronto": false
@@ -48073,6 +48586,55 @@
   },
   {
    "posted": "2026-11-17",
+   "title": "Sr Solution Sales Executive CRM (CPQ)",
+   "company": "ServiceNow",
+   "location": "Toronto, ca",
+   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162166739",
+   "note": "readme",
+   "family": "servicenow",
+   "familyLabel": "ServiceNow",
+   "source": "SmartRecruiters",
+   "verified": "Employer board",
+   "match": 86,
+   "matchReasons": [
+    "ServiceNow",
+    "Salesforce",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "sr solution sales executive crm (cpq) servicenow toronto, ca smartrecruiters servicenow readme servicenow salesforce toronto area  ",
+   "alternates": [
+    {
+     "source": "SmartRecruiters",
+     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162143024",
+     "label": "SmartRecruiters · Toronto",
+     "gated": false
+    }
+   ],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Sr%20Solution%20Sales%20Executive%20CRM%20%28CPQ%29%20ServiceNow+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Sr%20Solution%20Sales%20Executive%20CRM%20%28CPQ%29%20ServiceNow&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Sr%20Solution%20Sales%20Executive%20CRM%20%28CPQ%29%20ServiceNow&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Sr%20Solution%20Sales%20Executive%20CRM%20%28CPQ%29%20ServiceNow&loc=Toronto"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-11-17",
    "title": "Responsable, Technologie RH & ServiceNow HRSD",
    "company": "IG Wealth Management",
    "location": "Manitoba, Canada",
@@ -48125,55 +48687,6 @@
     }
    ],
    "toronto": false
-  },
-  {
-   "posted": "2026-11-17",
-   "title": "Sr Solution Sales Executive CRM (CPQ)",
-   "company": "ServiceNow",
-   "location": "Toronto, ca",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162166739",
-   "note": "via ats--2026-11-17--v141.md",
-   "family": "servicenow",
-   "familyLabel": "ServiceNow",
-   "source": "SmartRecruiters",
-   "verified": "Employer board",
-   "match": 86,
-   "matchReasons": [
-    "ServiceNow",
-    "Salesforce",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "sr solution sales executive crm (cpq) servicenow toronto, ca smartrecruiters servicenow via ats--2026-11-17--v141.md servicenow salesforce toronto area  ",
-   "alternates": [
-    {
-     "source": "SmartRecruiters",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162143024",
-     "label": "SmartRecruiters · Toronto",
-     "gated": false
-    }
-   ],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Sr%20Solution%20Sales%20Executive%20CRM%20%28CPQ%29%20ServiceNow+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Sr%20Solution%20Sales%20Executive%20CRM%20%28CPQ%29%20ServiceNow&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Sr%20Solution%20Sales%20Executive%20CRM%20%28CPQ%29%20ServiceNow&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Sr%20Solution%20Sales%20Executive%20CRM%20%28CPQ%29%20ServiceNow&loc=Toronto"
-    }
-   ],
-   "toronto": true
   },
   {
    "posted": "2026-11-17",
@@ -50446,12 +50959,6 @@
     {
      "source": "LinkedIn",
      "url": "https://ca.linkedin.com/jobs/view/servicenow-itam-itom-architect-at-raas-infotek-4490793038",
-     "label": "LinkedIn · Canada",
-     "gated": false
-    },
-    {
-     "source": "LinkedIn",
-     "url": "https://ca.linkedin.com/jobs/view/servicenow-itam-itom-architect-at-raas-infotek-4490395721",
      "label": "LinkedIn · Canada",
      "gated": false
     }
@@ -57173,55 +57680,6 @@
   },
   {
    "posted": "2026-11-15",
-   "title": "Software Engineer III - Salesforce Data 360",
-   "company": "TD Bank",
-   "location": "Toronto, Ontario",
-   "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-III---Salesforce-Data-360_R_1515074",
-   "note": "workday",
-   "family": "salesforce",
-   "familyLabel": "Salesforce",
-   "source": "Workday ATS",
-   "verified": "Employer board",
-   "match": 60,
-   "matchReasons": [
-    "Salesforce",
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "software engineer iii - salesforce data 360 td bank toronto, ontario workday ats salesforce workday salesforce role fit toronto area  ",
-   "alternates": [
-    {
-     "source": "Adzuna",
-     "url": "https://www.adzuna.ca/details/5966728505?utm_medium=api&utm_source=54ce986e",
-     "label": "Adzuna · Canada",
-     "gated": false
-    }
-   ],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Software%20Engineer%20III%20-%20Salesforce%20Data%20360%20TD%20Bank+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Software%20Engineer%20III%20-%20Salesforce%20Data%20360%20TD%20Bank&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Software%20Engineer%20III%20-%20Salesforce%20Data%20360%20TD%20Bank&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Software%20Engineer%20III%20-%20Salesforce%20Data%20360%20TD%20Bank&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-15",
    "title": "Remote Salesforce Consultant - Cloud Solutions & Growth",
    "company": "Ensiti",
    "location": "Canada",
@@ -60093,12 +60551,6 @@
      "source": "Adzuna",
      "url": "https://www.adzuna.ca/details/5964820250",
      "label": "Adzuna · Canada",
-     "gated": false
-    },
-    {
-     "source": "Adzuna",
-     "url": "https://www.adzuna.ca/details/5963510721",
-     "label": "Adzuna · Burlington",
      "gated": false
     }
    ],
@@ -64586,54 +65038,6 @@
     {
      "name": "Adzuna",
      "url": "https://www.adzuna.ca/search?q=DevOps%20Engineer%2C%20AFT%20Amazon%20Development%20Centre%20Canada%20ULC&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-14",
-   "title": "Data Analyst",
-   "company": "J M Group Inc",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5965975221",
-   "note": "adzuna",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 20,
-   "matchReasons": [
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "data analyst j m group inc toronto, ontario adzuna other adzuna role fit toronto area  ",
-   "alternates": [
-    {
-     "source": "LinkedIn",
-     "url": "https://ca.linkedin.com/jobs/view/data-analyst-at-j-m-group-4490752589",
-     "label": "LinkedIn · Toronto",
-     "gated": false
-    }
-   ],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Data%20Analyst%20J%20M%20Group%20Inc+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Data%20Analyst%20J%20M%20Group%20Inc&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Data%20Analyst%20J%20M%20Group%20Inc&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Data%20Analyst%20J%20M%20Group%20Inc&loc=Toronto"
     }
    ],
    "toronto": true
@@ -69400,55 +69804,6 @@
   },
   {
    "posted": "2026-11-13",
-   "title": "Senior ServiceNow Platform Architect - Remote / Telecommute",
-   "company": "CYNET SYSTEMS",
-   "location": "Canada",
-   "url": "https://www.adzuna.ca/details/5964546298",
-   "note": "adzuna",
-   "family": "servicenow",
-   "familyLabel": "ServiceNow",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 84,
-   "matchReasons": [
-    "ServiceNow",
-    "Role fit",
-    "Canada / remote"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "senior servicenow platform architect - remote / telecommute cynet systems canada adzuna servicenow adzuna servicenow role fit canada / remote  ",
-   "alternates": [
-    {
-     "source": "Adzuna",
-     "url": "https://www.adzuna.ca/details/5963558170",
-     "label": "Adzuna · Hastings-Sunrise",
-     "gated": false
-    }
-   ],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Senior%20ServiceNow%20Platform%20Architect%20-%20Remote%20/%20Telecommute%20CYNET%20SYSTEMS+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Senior%20ServiceNow%20Platform%20Architect%20-%20Remote%20/%20Telecommute%20CYNET%20SYSTEMS&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Senior%20ServiceNow%20Platform%20Architect%20-%20Remote%20/%20Telecommute%20CYNET%20SYSTEMS&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Senior%20ServiceNow%20Platform%20Architect%20-%20Remote%20/%20Telecommute%20CYNET%20SYSTEMS&loc=Canada"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-13",
    "title": "ServiceNow Manager",
    "company": "10 Ledcor Industries Inc.",
    "location": "Greater Vancouver, British Columbia",
@@ -69825,48 +70180,6 @@
     {
      "name": "Adzuna",
      "url": "https://www.adzuna.ca/search?q=Salesforce%20Technical%20Architect%20Experis%20Canada&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-13",
-   "title": "Salesforce Developer (Marketing Cloud)",
-   "company": "HRC Global Services",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5964587960",
-   "note": "adzuna",
-   "family": "salesforce",
-   "familyLabel": "Salesforce",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 60,
-   "matchReasons": [
-    "Salesforce",
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "salesforce developer (marketing cloud) hrc global services toronto, ontario adzuna salesforce adzuna salesforce role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Salesforce%20Developer%20%28Marketing%20Cloud%29%20HRC%20Global%20Services+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Developer%20%28Marketing%20Cloud%29%20HRC%20Global%20Services&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Developer%20%28Marketing%20Cloud%29%20HRC%20Global%20Services&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Salesforce%20Developer%20%28Marketing%20Cloud%29%20HRC%20Global%20Services&loc=Toronto"
     }
    ],
    "toronto": true
@@ -71298,6 +71611,47 @@
   },
   {
    "posted": "2026-11-13",
+   "title": "Data Analyst",
+   "company": "J&M Group",
+   "location": "Toronto, Ontario, Canada",
+   "url": "https://ca.linkedin.com/jobs/view/data-analyst-at-j-m-group-4490752589",
+   "note": "readme",
+   "family": "other",
+   "familyLabel": "Other",
+   "source": "LinkedIn",
+   "verified": "Aggregator",
+   "match": 20,
+   "matchReasons": [
+    "Role fit",
+    "Toronto area"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "data analyst j&m group toronto, ontario, canada linkedin other readme role fit toronto area  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=Data%20Analyst%20J%26M%20Group+Toronto+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Data%20Analyst%20J%26M%20Group&location=Toronto"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=Data%20Analyst%20J%26M%20Group&l=Toronto"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=Data%20Analyst%20J%26M%20Group&loc=Toronto"
+    }
+   ],
+   "toronto": true
+  },
+  {
+   "posted": "2026-11-13",
    "title": "RQ11755 - Software Developer - Full Stack - Senior I Toronto - Onsite I 1 Year",
    "company": "Analyst Technical Solutions",
    "location": "Toronto, Ontario",
@@ -72549,133 +72903,6 @@
   },
   {
    "posted": "2026-11-12",
-   "title": "ServiceNow Specialist & Developer - Remote/Hybrid ITIL Expert",
-   "company": "TEHORA",
-   "location": "Laval, Laval region",
-   "url": "https://www.adzuna.ca/details/5963510820",
-   "note": "readme",
-   "family": "servicenow",
-   "familyLabel": "ServiceNow",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 96,
-   "matchReasons": [
-    "ServiceNow",
-    "ITIL",
-    "Role fit",
-    "Quebec"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "servicenow specialist & developer - remote/hybrid itil expert tehora laval, laval region adzuna servicenow readme servicenow itil role fit quebec  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=ServiceNow%20Specialist%20%26%20Developer%20-%20Remote/Hybrid%20ITIL%20Expert%20TEHORA+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20Specialist%20%26%20Developer%20-%20Remote/Hybrid%20ITIL%20Expert%20TEHORA&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=ServiceNow%20Specialist%20%26%20Developer%20-%20Remote/Hybrid%20ITIL%20Expert%20TEHORA&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=ServiceNow%20Specialist%20%26%20Developer%20-%20Remote/Hybrid%20ITIL%20Expert%20TEHORA&loc=Canada"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Service Now Implementation Architect",
-   "company": "Nityo Infotech",
-   "location": "Toronto, Ontario, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/service-now-implementation-architect-at-nityo-infotech-4490522653",
-   "note": "readme",
-   "family": "servicenow",
-   "familyLabel": "ServiceNow",
-   "source": "LinkedIn",
-   "verified": "Aggregator",
-   "match": 88,
-   "matchReasons": [
-    "ServiceNow",
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "service now implementation architect nityo infotech toronto, ontario, canada linkedin servicenow readme servicenow role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Service%20Now%20Implementation%20Architect%20Nityo%20Infotech+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Service%20Now%20Implementation%20Architect%20Nityo%20Infotech&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Service%20Now%20Implementation%20Architect%20Nityo%20Infotech&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Service%20Now%20Implementation%20Architect%20Nityo%20Infotech&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "ServiceNow Technical Architect",
-   "company": "Accenture PLC",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5963510770",
-   "note": "readme",
-   "family": "servicenow",
-   "familyLabel": "ServiceNow",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 88,
-   "matchReasons": [
-    "ServiceNow",
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "servicenow technical architect accenture plc toronto, ontario adzuna servicenow readme servicenow role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=ServiceNow%20Technical%20Architect%20Accenture%20PLC+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20Technical%20Architect%20Accenture%20PLC&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=ServiceNow%20Technical%20Architect%20Accenture%20PLC&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=ServiceNow%20Technical%20Architect%20Accenture%20PLC&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
    "title": "Sr. ServiceNow Developer",
    "company": "TekStaff IT Solutions (end client)",
    "location": "Toronto, ON - Hybrid (2-3 days/week onsite)",
@@ -72720,7 +72947,7 @@
    "posted": "2026-11-12",
    "title": "ServiceNow Developer",
    "company": "Swoon",
-   "location": "Toronto, Ontario, Canada",
+   "location": "Toronto, ON",
    "url": "https://ca.linkedin.com/jobs/view/servicenow-developer-at-swoon-4490348678",
    "note": "readme",
    "family": "servicenow",
@@ -72735,7 +72962,7 @@
    ],
    "certs": [],
    "french": false,
-   "search": "servicenow developer swoon toronto, ontario, canada linkedin servicenow readme servicenow role fit toronto area  ",
+   "search": "servicenow developer swoon toronto, on linkedin servicenow readme servicenow role fit toronto area  ",
    "alternates": [],
    "gated": false,
    "xref": [
@@ -72757,174 +72984,6 @@
     }
    ],
    "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "ServiceNow Developer Sr Principal",
-   "company": "GDIT",
-   "location": "Any Location / Remote",
-   "url": "https://gdit.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Any-Location--Remote/ServiceNow-Developer-Sr-Principal_RQ232247-1",
-   "note": "readme",
-   "family": "servicenow",
-   "familyLabel": "ServiceNow",
-   "source": "Workday ATS",
-   "verified": "Employer board",
-   "match": 84,
-   "matchReasons": [
-    "ServiceNow",
-    "Role fit",
-    "Canada / remote"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "servicenow developer sr principal gdit any location / remote workday ats servicenow readme servicenow role fit canada / remote  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=ServiceNow%20Developer%20Sr%20Principal%20GDIT+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20Developer%20Sr%20Principal%20GDIT&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=ServiceNow%20Developer%20Sr%20Principal%20GDIT&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=ServiceNow%20Developer%20Sr%20Principal%20GDIT&loc=Canada"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "ServiceNow Platform Specialist",
-   "company": "Cyber StrategiX",
-   "location": "Canada",
-   "url": "https://www.adzuna.ca/details/5963510756",
-   "note": "readme",
-   "family": "servicenow",
-   "familyLabel": "ServiceNow",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 84,
-   "matchReasons": [
-    "ServiceNow",
-    "Role fit",
-    "Canada / remote"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "servicenow platform specialist cyber strategix canada adzuna servicenow readme servicenow role fit canada / remote  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=ServiceNow%20Platform%20Specialist%20Cyber%20StrategiX+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20Platform%20Specialist%20Cyber%20StrategiX&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=ServiceNow%20Platform%20Specialist%20Cyber%20StrategiX&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=ServiceNow%20Platform%20Specialist%20Cyber%20StrategiX&loc=Canada"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "ServiceNow CTA consultant",
-   "company": "KTek Resourcing",
-   "location": "Canada",
-   "url": "https://ca.linkedin.com/jobs/view/servicenow-cta-consultant-at-ktek-resourcing-4490355074",
-   "note": "readme",
-   "family": "servicenow",
-   "familyLabel": "ServiceNow",
-   "source": "LinkedIn",
-   "verified": "Aggregator",
-   "match": 84,
-   "matchReasons": [
-    "ServiceNow",
-    "Role fit",
-    "Canada / remote"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "servicenow cta consultant ktek resourcing canada linkedin servicenow readme servicenow role fit canada / remote  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=ServiceNow%20CTA%20consultant%20KTek%20Resourcing+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20CTA%20consultant%20KTek%20Resourcing&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=ServiceNow%20CTA%20consultant%20KTek%20Resourcing&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=ServiceNow%20CTA%20consultant%20KTek%20Resourcing&loc=Canada"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "ServiceNow Certified Technical Architect (CTA)",
-   "company": "Raas Infotek",
-   "location": "Canada",
-   "url": "https://ca.linkedin.com/jobs/view/servicenow-certified-technical-architect-cta-at-raas-infotek-4490365820",
-   "note": "readme",
-   "family": "servicenow",
-   "familyLabel": "ServiceNow",
-   "source": "LinkedIn",
-   "verified": "Aggregator",
-   "match": 84,
-   "matchReasons": [
-    "ServiceNow",
-    "Role fit",
-    "Canada / remote"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "servicenow certified technical architect (cta) raas infotek canada linkedin servicenow readme servicenow role fit canada / remote  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=ServiceNow%20Certified%20Technical%20Architect%20%28CTA%29%20Raas%20Infotek+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20Certified%20Technical%20Architect%20%28CTA%29%20Raas%20Infotek&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=ServiceNow%20Certified%20Technical%20Architect%20%28CTA%29%20Raas%20Infotek&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=ServiceNow%20Certified%20Technical%20Architect%20%28CTA%29%20Raas%20Infotek&loc=Canada"
-    }
-   ],
-   "toronto": false
   },
   {
    "posted": "2026-11-12",
@@ -73012,10 +73071,94 @@
   },
   {
    "posted": "2026-11-12",
-   "title": "Salesforce Technical Architect - Strong in Revenue Cloud Advanced RCA",
-   "company": "Smart IT Frame LLC",
-   "location": "Toronto, Ontario, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/salesforce-technical-architect-strong-in-revenue-cloud-advanced-rca-at-smart-it-frame-llc-4489256411",
+   "title": "ServiceNow Certified Technical Architect (CTA)",
+   "company": "Raas Infotek",
+   "location": "Canada",
+   "url": "https://ca.linkedin.com/jobs/view/servicenow-certified-technical-architect-cta-at-raas-infotek-4490365820",
+   "note": "readme",
+   "family": "servicenow",
+   "familyLabel": "ServiceNow",
+   "source": "LinkedIn",
+   "verified": "Aggregator",
+   "match": 84,
+   "matchReasons": [
+    "ServiceNow",
+    "Role fit",
+    "Canada / remote"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "servicenow certified technical architect (cta) raas infotek canada linkedin servicenow readme servicenow role fit canada / remote  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=ServiceNow%20Certified%20Technical%20Architect%20%28CTA%29%20Raas%20Infotek+Canada+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20Certified%20Technical%20Architect%20%28CTA%29%20Raas%20Infotek&location=Canada"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=ServiceNow%20Certified%20Technical%20Architect%20%28CTA%29%20Raas%20Infotek&l=Canada"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=ServiceNow%20Certified%20Technical%20Architect%20%28CTA%29%20Raas%20Infotek&loc=Canada"
+    }
+   ],
+   "toronto": false
+  },
+  {
+   "posted": "2026-11-12",
+   "title": "ServiceNow CTA consultant",
+   "company": "KTek Resourcing",
+   "location": "Canada",
+   "url": "https://ca.linkedin.com/jobs/view/servicenow-cta-consultant-at-ktek-resourcing-4490355074",
+   "note": "readme",
+   "family": "servicenow",
+   "familyLabel": "ServiceNow",
+   "source": "LinkedIn",
+   "verified": "Aggregator",
+   "match": 84,
+   "matchReasons": [
+    "ServiceNow",
+    "Role fit",
+    "Canada / remote"
+   ],
+   "certs": [],
+   "french": false,
+   "search": "servicenow cta consultant ktek resourcing canada linkedin servicenow readme servicenow role fit canada / remote  ",
+   "alternates": [],
+   "gated": false,
+   "xref": [
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q=ServiceNow%20CTA%20consultant%20KTek%20Resourcing+Canada+jobs&ibp=htl;jobs"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20CTA%20consultant%20KTek%20Resourcing&location=Canada"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://ca.indeed.com/jobs?q=ServiceNow%20CTA%20consultant%20KTek%20Resourcing&l=Canada"
+    },
+    {
+     "name": "Adzuna",
+     "url": "https://www.adzuna.ca/search?q=ServiceNow%20CTA%20consultant%20KTek%20Resourcing&loc=Canada"
+    }
+   ],
+   "toronto": false
+  },
+  {
+   "posted": "2026-11-12",
+   "title": "Salesforce OmniStudio Developer",
+   "company": "Galent",
+   "location": "Toronto, ON",
+   "url": "https://ca.linkedin.com/jobs/view/salesforce-omnistudio-developer-at-galent-4488534223",
    "note": "readme",
    "family": "salesforce",
    "familyLabel": "Salesforce",
@@ -73029,25 +73172,25 @@
    ],
    "certs": [],
    "french": false,
-   "search": "salesforce technical architect - strong in revenue cloud advanced rca smart it frame llc toronto, ontario, canada linkedin salesforce readme salesforce role fit toronto area  ",
+   "search": "salesforce omnistudio developer galent toronto, on linkedin salesforce readme salesforce role fit toronto area  ",
    "alternates": [],
    "gated": false,
    "xref": [
     {
      "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Salesforce%20Technical%20Architect%20-%20Strong%20in%20Revenue%20Cloud%20Advanced%20RCA%20Smart%20IT%20Frame%20LLC+Toronto+jobs&ibp=htl;jobs"
+     "url": "https://www.google.com/search?q=Salesforce%20OmniStudio%20Developer%20Galent+Toronto+jobs&ibp=htl;jobs"
     },
     {
      "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Technical%20Architect%20-%20Strong%20in%20Revenue%20Cloud%20Advanced%20RCA%20Smart%20IT%20Frame%20LLC&location=Toronto"
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20OmniStudio%20Developer%20Galent&location=Toronto"
     },
     {
      "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Technical%20Architect%20-%20Strong%20in%20Revenue%20Cloud%20Advanced%20RCA%20Smart%20IT%20Frame%20LLC&l=Toronto"
+     "url": "https://ca.indeed.com/jobs?q=Salesforce%20OmniStudio%20Developer%20Galent&l=Toronto"
     },
     {
      "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Salesforce%20Technical%20Architect%20-%20Strong%20in%20Revenue%20Cloud%20Advanced%20RCA%20Smart%20IT%20Frame%20LLC&loc=Toronto"
+     "url": "https://www.adzuna.ca/search?q=Salesforce%20OmniStudio%20Developer%20Galent&loc=Toronto"
     }
    ],
    "toronto": true
@@ -73096,10 +73239,10 @@
   },
   {
    "posted": "2026-11-12",
-   "title": "Salesforce OmniStudio Developer",
-   "company": "Galent",
-   "location": "Toronto, ON",
-   "url": "https://ca.linkedin.com/jobs/view/salesforce-omnistudio-developer-at-galent-4488534223",
+   "title": "Salesforce Technical Architect - Strong in Revenue Cloud Advanced RCA",
+   "company": "Smart IT Frame LLC",
+   "location": "Toronto, Ontario, Canada",
+   "url": "https://ca.linkedin.com/jobs/view/salesforce-technical-architect-strong-in-revenue-cloud-advanced-rca-at-smart-it-frame-llc-4489256411",
    "note": "readme",
    "family": "salesforce",
    "familyLabel": "Salesforce",
@@ -73113,25 +73256,25 @@
    ],
    "certs": [],
    "french": false,
-   "search": "salesforce omnistudio developer galent toronto, on linkedin salesforce readme salesforce role fit toronto area  ",
+   "search": "salesforce technical architect - strong in revenue cloud advanced rca smart it frame llc toronto, ontario, canada linkedin salesforce readme salesforce role fit toronto area  ",
    "alternates": [],
    "gated": false,
    "xref": [
     {
      "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Salesforce%20OmniStudio%20Developer%20Galent+Toronto+jobs&ibp=htl;jobs"
+     "url": "https://www.google.com/search?q=Salesforce%20Technical%20Architect%20-%20Strong%20in%20Revenue%20Cloud%20Advanced%20RCA%20Smart%20IT%20Frame%20LLC+Toronto+jobs&ibp=htl;jobs"
     },
     {
      "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20OmniStudio%20Developer%20Galent&location=Toronto"
+     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Technical%20Architect%20-%20Strong%20in%20Revenue%20Cloud%20Advanced%20RCA%20Smart%20IT%20Frame%20LLC&location=Toronto"
     },
     {
      "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Salesforce%20OmniStudio%20Developer%20Galent&l=Toronto"
+     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Technical%20Architect%20-%20Strong%20in%20Revenue%20Cloud%20Advanced%20RCA%20Smart%20IT%20Frame%20LLC&l=Toronto"
     },
     {
      "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Salesforce%20OmniStudio%20Developer%20Galent&loc=Toronto"
+     "url": "https://www.adzuna.ca/search?q=Salesforce%20Technical%20Architect%20-%20Strong%20in%20Revenue%20Cloud%20Advanced%20RCA%20Smart%20IT%20Frame%20LLC&loc=Toronto"
     }
    ],
    "toronto": true
@@ -73223,55 +73366,6 @@
   },
   {
    "posted": "2026-11-12",
-   "title": "Salesforce Quality Analyst Tester",
-   "company": "OSI Digital",
-   "location": "Vancouver, British Columbia, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/salesforce-quality-analyst-tester-at-osi-digital-4490095070",
-   "note": "readme",
-   "family": "salesforce",
-   "familyLabel": "Salesforce",
-   "source": "LinkedIn",
-   "verified": "Aggregator",
-   "match": 56,
-   "matchReasons": [
-    "Salesforce",
-    "Role fit",
-    "Canada / remote"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "salesforce quality analyst tester osi digital vancouver, british columbia, canada linkedin salesforce readme salesforce role fit canada / remote  ",
-   "alternates": [
-    {
-     "source": "LinkedIn",
-     "url": "https://ca.linkedin.com/jobs/view/salesforce-quality-analyst-tester-at-osi-digital-4490076753",
-     "label": "LinkedIn · Toronto",
-     "gated": false
-    }
-   ],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Salesforce%20Quality%20Analyst%20Tester%20OSI%20Digital+Vancouver+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Quality%20Analyst%20Tester%20OSI%20Digital&location=Vancouver"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Quality%20Analyst%20Tester%20OSI%20Digital&l=Vancouver"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Salesforce%20Quality%20Analyst%20Tester%20OSI%20Digital&loc=Vancouver"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
    "title": "Salesforce Product Manager",
    "company": "OSI Digital",
    "location": "Vancouver, British Columbia, Canada",
@@ -73308,1851 +73402,6 @@
     {
      "name": "Adzuna",
      "url": "https://www.adzuna.ca/search?q=Salesforce%20Product%20Manager%20OSI%20Digital&loc=Vancouver"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Salesforce Developer",
-   "company": "OSI Digital",
-   "location": "Vancouver, British Columbia, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/salesforce-developer-at-osi-digital-4490077712",
-   "note": "readme",
-   "family": "salesforce",
-   "familyLabel": "Salesforce",
-   "source": "LinkedIn",
-   "verified": "Aggregator",
-   "match": 56,
-   "matchReasons": [
-    "Salesforce",
-    "Role fit",
-    "Canada / remote"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "salesforce developer osi digital vancouver, british columbia, canada linkedin salesforce readme salesforce role fit canada / remote  ",
-   "alternates": [
-    {
-     "source": "LinkedIn",
-     "url": "https://ca.linkedin.com/jobs/view/salesforce-developer-at-osi-digital-4490093184",
-     "label": "LinkedIn · Toronto",
-     "gated": false
-    }
-   ],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Salesforce%20Developer%20OSI%20Digital+Vancouver+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Developer%20OSI%20Digital&location=Vancouver"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Salesforce%20Developer%20OSI%20Digital&l=Vancouver"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Salesforce%20Developer%20OSI%20Digital&loc=Vancouver"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Q2C Senior Business Analyst",
-   "company": "Salesforce",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5962895995",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 50,
-   "matchReasons": [
-    "Salesforce",
-    "Consulting/BA",
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "q2c senior business analyst salesforce toronto, ontario adzuna other readme salesforce consulting/ba role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Q2C%20Senior%20Business%20Analyst%20Salesforce+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Q2C%20Senior%20Business%20Analyst%20Salesforce&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Q2C%20Senior%20Business%20Analyst%20Salesforce&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Q2C%20Senior%20Business%20Analyst%20Salesforce&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "SYSTEMS INTEGRATION SPECIALIST (AMANDA Developer/Administrator)",
-   "company": "City of Toronto",
-   "location": "Toronto, ON M5V 3C6",
-   "url": "https://jobs.toronto.ca/jobsatcity/job/Toronto-SYSTEMS-INTEGRATION-SPECIALIST-%28AMANDA-DeveloperAdministrator%29-ON-M5V-3C6/607899017/",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "jobs.toronto.ca",
-   "verified": "Employer board",
-   "match": 38,
-   "matchReasons": [
-    "Integration",
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "systems integration specialist (amanda developer/administrator) city of toronto toronto, on m5v 3c6 jobs.toronto.ca other readme integration role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=SYSTEMS%20INTEGRATION%20SPECIALIST%20%28AMANDA%20Developer/Administrator%29%20City%20of%20Toronto+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=SYSTEMS%20INTEGRATION%20SPECIALIST%20%28AMANDA%20Developer/Administrator%29%20City%20of%20Toronto&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=SYSTEMS%20INTEGRATION%20SPECIALIST%20%28AMANDA%20Developer/Administrator%29%20City%20of%20Toronto&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=SYSTEMS%20INTEGRATION%20SPECIALIST%20%28AMANDA%20Developer/Administrator%29%20City%20of%20Toronto&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Technical Architect - Azure + .NET + REST API + onPrem &amp; Cloud connections using Mulesoft + enterprise integration experience Toronto, Ontario(Onsite)",
-   "company": "Verito Solutions Inc",
-   "location": "Toronto, Ontario, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/technical-architect-azure-%2B-net-%2B-rest-api-%2B-onprem-cloud-connections-using-mulesoft-%2B-enterprise-integration-experience-toronto-ontario-onsite-at-verito-solutions-inc-4488565685",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "LinkedIn",
-   "verified": "Aggregator",
-   "match": 38,
-   "matchReasons": [
-    "Integration",
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "technical architect - azure + .net + rest api + onprem &amp; cloud connections using mulesoft + enterprise integration experience toronto, ontario(onsite) verito solutions inc toronto, ontario, canada linkedin other readme integration role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Technical%20Architect%20-%20Azure%20%2B%20.NET%20%2B%20REST%20API%20%2B%20onPrem%20%26amp%3B%20Cloud%20connections%20using%20Mulesoft%20%2B%20enterprise%20integration%20experience%20Toronto%2C%20Ontario%28Onsite%29%20Verito%20Solutions%20Inc+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Technical%20Architect%20-%20Azure%20%2B%20.NET%20%2B%20REST%20API%20%2B%20onPrem%20%26amp%3B%20Cloud%20connections%20using%20Mulesoft%20%2B%20enterprise%20integration%20experience%20Toronto%2C%20Ontario%28Onsite%29%20Verito%20Solutions%20Inc&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Technical%20Architect%20-%20Azure%20%2B%20.NET%20%2B%20REST%20API%20%2B%20onPrem%20%26amp%3B%20Cloud%20connections%20using%20Mulesoft%20%2B%20enterprise%20integration%20experience%20Toronto%2C%20Ontario%28Onsite%29%20Verito%20Solutions%20Inc&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Technical%20Architect%20-%20Azure%20%2B%20.NET%20%2B%20REST%20API%20%2B%20onPrem%20%26amp%3B%20Cloud%20connections%20using%20Mulesoft%20%2B%20enterprise%20integration%20experience%20Toronto%2C%20Ontario%28Onsite%29%20Verito%20Solutions%20Inc&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Remote Senior AI Research Scientist - Enterprise Agents",
-   "company": "ServiceNow",
-   "location": "Montréal, Québec",
-   "url": "https://www.adzuna.ca/details/5963510453",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 38,
-   "matchReasons": [
-    "ServiceNow",
-    "Quebec"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "remote senior ai research scientist - enterprise agents servicenow montreal, quebec adzuna other readme servicenow quebec  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Remote%20Senior%20AI%20Research%20Scientist%20-%20Enterprise%20Agents%20ServiceNow+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Remote%20Senior%20AI%20Research%20Scientist%20-%20Enterprise%20Agents%20ServiceNow&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Remote%20Senior%20AI%20Research%20Scientist%20-%20Enterprise%20Agents%20ServiceNow&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Remote%20Senior%20AI%20Research%20Scientist%20-%20Enterprise%20Agents%20ServiceNow&loc=Canada"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Azure Synapse Data Engineer (Alteryx Migration)",
-   "company": "Cyber Space Technologies LLC",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5963511153",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 32,
-   "matchReasons": [
-    "Data/reporting",
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "azure synapse data engineer (alteryx migration) cyber space technologies llc toronto, ontario adzuna other readme data/reporting role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Azure%20Synapse%20Data%20Engineer%20%28Alteryx%20Migration%29%20Cyber%20Space%20Technologies%20LLC+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Azure%20Synapse%20Data%20Engineer%20%28Alteryx%20Migration%29%20Cyber%20Space%20Technologies%20LLC&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Azure%20Synapse%20Data%20Engineer%20%28Alteryx%20Migration%29%20Cyber%20Space%20Technologies%20LLC&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Azure%20Synapse%20Data%20Engineer%20%28Alteryx%20Migration%29%20Cyber%20Space%20Technologies%20LLC&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "IT Support Analyst",
-   "company": "CorGTA",
-   "location": "Design Exchange, City of Toronto",
-   "url": "https://www.adzuna.ca/details/5964042436",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 30,
-   "matchReasons": [
-    "IT operations",
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "it support analyst corgta design exchange, city of toronto adzuna other readme it operations role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=IT%20Support%20Analyst%20CorGTA+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=IT%20Support%20Analyst%20CorGTA&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=IT%20Support%20Analyst%20CorGTA&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=IT%20Support%20Analyst%20CorGTA&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "IT Auditor",
-   "company": "Bevertec",
-   "location": "Grange Park, City of Toronto",
-   "url": "https://www.adzuna.ca/details/5962900450",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 22,
-   "matchReasons": [
-    "Controls/ACL",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "it auditor bevertec grange park, city of toronto adzuna other readme controls/acl toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=IT%20Auditor%20Bevertec+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=IT%20Auditor%20Bevertec&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=IT%20Auditor%20Bevertec&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=IT%20Auditor%20Bevertec&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Certinia PSA Architect - Senior Principal",
-   "company": "Slalom Build",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5963511305",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 20,
-   "matchReasons": [
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "certinia psa architect - senior principal slalom build toronto, ontario adzuna other readme role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Certinia%20PSA%20Architect%20-%20Senior%20Principal%20Slalom%20Build+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Certinia%20PSA%20Architect%20-%20Senior%20Principal%20Slalom%20Build&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Certinia%20PSA%20Architect%20-%20Senior%20Principal%20Slalom%20Build&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Certinia%20PSA%20Architect%20-%20Senior%20Principal%20Slalom%20Build&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Senior Manager, IT Projects",
-   "company": "United Way Greater Toronto",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5962885676",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 20,
-   "matchReasons": [
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "senior manager, it projects united way greater toronto toronto, ontario adzuna other readme role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Senior%20Manager%2C%20IT%20Projects%20United%20Way%20Greater%20Toronto+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Manager%2C%20IT%20Projects%20United%20Way%20Greater%20Toronto&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Senior%20Manager%2C%20IT%20Projects%20United%20Way%20Greater%20Toronto&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Senior%20Manager%2C%20IT%20Projects%20United%20Way%20Greater%20Toronto&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Sr. eCommerce Site Specialist-Canada",
-   "company": "Carter's",
-   "location": "Mississauga, Peel region",
-   "url": "https://www.adzuna.ca/details/5962882387",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 20,
-   "matchReasons": [
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "sr. ecommerce site specialist-canada carter's mississauga, peel region adzuna other readme role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Sr.%20eCommerce%20Site%20Specialist-Canada%20Carter%27s+Mississauga+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Sr.%20eCommerce%20Site%20Specialist-Canada%20Carter%27s&location=Mississauga"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Sr.%20eCommerce%20Site%20Specialist-Canada%20Carter%27s&l=Mississauga"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Sr.%20eCommerce%20Site%20Specialist-Canada%20Carter%27s&loc=Mississauga"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "IT Project Manager- Telecom",
-   "company": "J M Group Inc",
-   "location": "Brampton, Peel region",
-   "url": "https://www.adzuna.ca/details/5963558195",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 20,
-   "matchReasons": [
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "it project manager- telecom j m group inc brampton, peel region adzuna other readme role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=IT%20Project%20Manager-%20Telecom%20J%20M%20Group%20Inc+Brampton+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=IT%20Project%20Manager-%20Telecom%20J%20M%20Group%20Inc&location=Brampton"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=IT%20Project%20Manager-%20Telecom%20J%20M%20Group%20Inc&l=Brampton"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=IT%20Project%20Manager-%20Telecom%20J%20M%20Group%20Inc&loc=Brampton"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Manager, Information & Communication Technology (ICT)",
-   "company": "Lumenus Community Services",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5963223317",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 20,
-   "matchReasons": [
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "manager, information & communication technology (ict) lumenus community services toronto, ontario adzuna other readme role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Manager%2C%20Information%20%26%20Communication%20Technology%20%28ICT%29%20Lumenus%20Community%20Services+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Manager%2C%20Information%20%26%20Communication%20Technology%20%28ICT%29%20Lumenus%20Community%20Services&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Manager%2C%20Information%20%26%20Communication%20Technology%20%28ICT%29%20Lumenus%20Community%20Services&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Manager%2C%20Information%20%26%20Communication%20Technology%20%28ICT%29%20Lumenus%20Community%20Services&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "RQ11335 - Sr. Project Manager/Leader",
-   "company": "Source Code",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5963200890",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 20,
-   "matchReasons": [
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "rq11335 - sr. project manager/leader source code toronto, ontario adzuna other readme role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=RQ11335%20-%20Sr.%20Project%20Manager/Leader%20Source%20Code+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=RQ11335%20-%20Sr.%20Project%20Manager/Leader%20Source%20Code&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=RQ11335%20-%20Sr.%20Project%20Manager/Leader%20Source%20Code&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=RQ11335%20-%20Sr.%20Project%20Manager/Leader%20Source%20Code&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Senior I&IT Project Manager",
-   "company": "Innosystech Inc",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5963200184",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 20,
-   "matchReasons": [
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "senior i&it project manager innosystech inc toronto, ontario adzuna other readme role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Senior%20I%26IT%20Project%20Manager%20Innosystech%20Inc+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Senior%20I%26IT%20Project%20Manager%20Innosystech%20Inc&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Senior%20I%26IT%20Project%20Manager%20Innosystech%20Inc&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Senior%20I%26IT%20Project%20Manager%20Innosystech%20Inc&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Manager, Security & Compliance",
-   "company": "Mattamy Homes",
-   "location": "Etobicoke, Toronto",
-   "url": "https://www.adzuna.ca/details/5962894329",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 20,
-   "matchReasons": [
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "manager, security & compliance mattamy homes etobicoke, toronto adzuna other readme role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Manager%2C%20Security%20%26%20Compliance%20Mattamy%20Homes+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Manager%2C%20Security%20%26%20Compliance%20Mattamy%20Homes&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Manager%2C%20Security%20%26%20Compliance%20Mattamy%20Homes&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Manager%2C%20Security%20%26%20Compliance%20Mattamy%20Homes&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Manager, Security & Compliance",
-   "company": "Stelumar Advanced Manufacturing",
-   "location": "Etobicoke, Toronto",
-   "url": "https://www.adzuna.ca/details/5962876355",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 20,
-   "matchReasons": [
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "manager, security & compliance stelumar advanced manufacturing etobicoke, toronto adzuna other readme role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Manager%2C%20Security%20%26%20Compliance%20Stelumar%20Advanced%20Manufacturing+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Manager%2C%20Security%20%26%20Compliance%20Stelumar%20Advanced%20Manufacturing&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Manager%2C%20Security%20%26%20Compliance%20Stelumar%20Advanced%20Manufacturing&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Manager%2C%20Security%20%26%20Compliance%20Stelumar%20Advanced%20Manufacturing&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Senior Manager, Technology Risk",
-   "company": "DUCA Financial Services Credit Union Ltd.",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5963199477",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 20,
-   "matchReasons": [
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "senior manager, technology risk duca financial services credit union ltd. toronto, ontario adzuna other readme role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Senior%20Manager%2C%20Technology%20Risk%20DUCA%20Financial%20Services%20Credit%20Union%20Ltd.+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Manager%2C%20Technology%20Risk%20DUCA%20Financial%20Services%20Credit%20Union%20Ltd.&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Senior%20Manager%2C%20Technology%20Risk%20DUCA%20Financial%20Services%20Credit%20Union%20Ltd.&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Senior%20Manager%2C%20Technology%20Risk%20DUCA%20Financial%20Services%20Credit%20Union%20Ltd.&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Systems Administrator",
-   "company": "Choice Properties General Partnership",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5962899389",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 20,
-   "matchReasons": [
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "systems administrator choice properties general partnership toronto, ontario adzuna other readme role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Systems%20Administrator%20Choice%20Properties%20General%20Partnership+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Systems%20Administrator%20Choice%20Properties%20General%20Partnership&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Systems%20Administrator%20Choice%20Properties%20General%20Partnership&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Systems%20Administrator%20Choice%20Properties%20General%20Partnership&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Project Lead, Construction (Hybrid- Toronto, ON)",
-   "company": "LifeLabs",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5962886791",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 20,
-   "matchReasons": [
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "project lead, construction (hybrid- toronto, on) lifelabs toronto, ontario adzuna other readme role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Project%20Lead%2C%20Construction%20%28Hybrid-%20Toronto%2C%20ON%29%20LifeLabs+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Project%20Lead%2C%20Construction%20%28Hybrid-%20Toronto%2C%20ON%29%20LifeLabs&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Project%20Lead%2C%20Construction%20%28Hybrid-%20Toronto%2C%20ON%29%20LifeLabs&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Project%20Lead%2C%20Construction%20%28Hybrid-%20Toronto%2C%20ON%29%20LifeLabs&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Junior Fullstack Engineer",
-   "company": "Quo",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5963510565",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 20,
-   "matchReasons": [
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "junior fullstack engineer quo toronto, ontario adzuna other readme role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Junior%20Fullstack%20Engineer%20Quo+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Junior%20Fullstack%20Engineer%20Quo&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Junior%20Fullstack%20Engineer%20Quo&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Junior%20Fullstack%20Engineer%20Quo&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Senior Site Reliability Engineer - (Canada-Remote)",
-   "company": "ClickHouse",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5963511009",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 20,
-   "matchReasons": [
-    "Role fit",
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "senior site reliability engineer - (canada-remote) clickhouse toronto, ontario adzuna other readme role fit toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Senior%20Site%20Reliability%20Engineer%20-%20%28Canada-Remote%29%20ClickHouse+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Site%20Reliability%20Engineer%20-%20%28Canada-Remote%29%20ClickHouse&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Senior%20Site%20Reliability%20Engineer%20-%20%28Canada-Remote%29%20ClickHouse&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Senior%20Site%20Reliability%20Engineer%20-%20%28Canada-Remote%29%20ClickHouse&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Specialist, Systems Support",
-   "company": "Sunrise Credit Union",
-   "location": "Canada",
-   "url": "https://www.adzuna.ca/details/5962889213",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 16,
-   "matchReasons": [
-    "Role fit",
-    "Canada / remote"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "specialist, systems support sunrise credit union canada adzuna other readme role fit canada / remote  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Specialist%2C%20Systems%20Support%20Sunrise%20Credit%20Union+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Specialist%2C%20Systems%20Support%20Sunrise%20Credit%20Union&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Specialist%2C%20Systems%20Support%20Sunrise%20Credit%20Union&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Specialist%2C%20Systems%20Support%20Sunrise%20Credit%20Union&loc=Canada"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "CX Strategy & Enablement, Analyst",
-   "company": "Interac",
-   "location": "Canada",
-   "url": "https://www.adzuna.ca/details/5962870918",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 16,
-   "matchReasons": [
-    "Role fit",
-    "Canada / remote"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "cx strategy & enablement, analyst interac canada adzuna other readme role fit canada / remote  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=CX%20Strategy%20%26%20Enablement%2C%20Analyst%20Interac+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=CX%20Strategy%20%26%20Enablement%2C%20Analyst%20Interac&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=CX%20Strategy%20%26%20Enablement%2C%20Analyst%20Interac&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=CX%20Strategy%20%26%20Enablement%2C%20Analyst%20Interac&loc=Canada"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Business Performance Manager",
-   "company": "Nesto Group",
-   "location": "Canada",
-   "url": "https://www.adzuna.ca/details/5962882525",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 16,
-   "matchReasons": [
-    "Role fit",
-    "Canada / remote"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "business performance manager nesto group canada adzuna other readme role fit canada / remote  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Business%20Performance%20Manager%20Nesto%20Group+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Business%20Performance%20Manager%20Nesto%20Group&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Business%20Performance%20Manager%20Nesto%20Group&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Business%20Performance%20Manager%20Nesto%20Group&loc=Canada"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Project Manager (Marketing / Digital Marketing) - 12 month contract",
-   "company": "CorGTA",
-   "location": "Canada",
-   "url": "https://www.adzuna.ca/details/5964042425",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 16,
-   "matchReasons": [
-    "Role fit",
-    "Canada / remote"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "project manager (marketing / digital marketing) - 12 month contract corgta canada adzuna other readme role fit canada / remote  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Project%20Manager%20%28Marketing%20/%20Digital%20Marketing%29%20-%2012%20month%20contract%20CorGTA+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Project%20Manager%20%28Marketing%20/%20Digital%20Marketing%29%20-%2012%20month%20contract%20CorGTA&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Project%20Manager%20%28Marketing%20/%20Digital%20Marketing%29%20-%2012%20month%20contract%20CorGTA&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Project%20Manager%20%28Marketing%20/%20Digital%20Marketing%29%20-%2012%20month%20contract%20CorGTA&loc=Canada"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Technical Program Manager",
-   "company": "estaffing Inc",
-   "location": "Alberta, Canada",
-   "url": "https://www.adzuna.ca/details/5963558051",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 16,
-   "matchReasons": [
-    "Role fit",
-    "Canada / remote"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "technical program manager estaffing inc alberta, canada adzuna other readme role fit canada / remote  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Technical%20Program%20Manager%20estaffing%20Inc+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Technical%20Program%20Manager%20estaffing%20Inc&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Technical%20Program%20Manager%20estaffing%20Inc&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Technical%20Program%20Manager%20estaffing%20Inc&loc=Canada"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Sr. Project Manager, IT",
-   "company": "Canadian Imperial Bank of Commerce",
-   "location": "Canada",
-   "url": "https://www.adzuna.ca/details/5962896545",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 16,
-   "matchReasons": [
-    "Role fit",
-    "Canada / remote"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "sr. project manager, it canadian imperial bank of commerce canada adzuna other readme role fit canada / remote  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Sr.%20Project%20Manager%2C%20IT%20Canadian%20Imperial%20Bank%20of%20Commerce+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Sr.%20Project%20Manager%2C%20IT%20Canadian%20Imperial%20Bank%20of%20Commerce&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Sr.%20Project%20Manager%2C%20IT%20Canadian%20Imperial%20Bank%20of%20Commerce&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Sr.%20Project%20Manager%2C%20IT%20Canadian%20Imperial%20Bank%20of%20Commerce&loc=Canada"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "GTM Program Manager",
-   "company": "Dropbox",
-   "location": "Canada",
-   "url": "https://www.adzuna.ca/details/5962874285",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 16,
-   "matchReasons": [
-    "Role fit",
-    "Canada / remote"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "gtm program manager dropbox canada adzuna other readme role fit canada / remote  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=GTM%20Program%20Manager%20Dropbox+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=GTM%20Program%20Manager%20Dropbox&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=GTM%20Program%20Manager%20Dropbox&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=GTM%20Program%20Manager%20Dropbox&loc=Canada"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "AVP, Client Engagement & Communications",
-   "company": "Mackenzie Investments",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5964046497",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 12,
-   "matchReasons": [
-    "Toronto area"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "avp, client engagement & communications mackenzie investments toronto, ontario adzuna other readme toronto area  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=AVP%2C%20Client%20Engagement%20%26%20Communications%20Mackenzie%20Investments+Toronto+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=AVP%2C%20Client%20Engagement%20%26%20Communications%20Mackenzie%20Investments&location=Toronto"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=AVP%2C%20Client%20Engagement%20%26%20Communications%20Mackenzie%20Investments&l=Toronto"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=AVP%2C%20Client%20Engagement%20%26%20Communications%20Mackenzie%20Investments&loc=Toronto"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Senior IT Project Manager - Montreal, QC - Hybrid - Contract 24 months",
-   "company": "CorGTA",
-   "location": "Montréal, Québec",
-   "url": "https://www.adzuna.ca/details/5964042426",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 12,
-   "matchReasons": [
-    "Role fit",
-    "Quebec"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "senior it project manager - montreal, qc - hybrid - contract 24 months corgta montreal, quebec adzuna other readme role fit quebec  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Senior%20IT%20Project%20Manager%20-%20Montreal%2C%20QC%20-%20Hybrid%20-%20Contract%2024%20months%20CorGTA+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Senior%20IT%20Project%20Manager%20-%20Montreal%2C%20QC%20-%20Hybrid%20-%20Contract%2024%20months%20CorGTA&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Senior%20IT%20Project%20Manager%20-%20Montreal%2C%20QC%20-%20Hybrid%20-%20Contract%2024%20months%20CorGTA&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Senior%20IT%20Project%20Manager%20-%20Montreal%2C%20QC%20-%20Hybrid%20-%20Contract%2024%20months%20CorGTA&loc=Canada"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Principal Applied AI Architect",
-   "company": "Showcify, Inc.",
-   "location": "Montréal, Québec",
-   "url": "https://www.adzuna.ca/details/5963510576",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 12,
-   "matchReasons": [
-    "Role fit",
-    "Quebec"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "principal applied ai architect showcify, inc. montreal, quebec adzuna other readme role fit quebec  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Principal%20Applied%20AI%20Architect%20Showcify%2C%20Inc.+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Principal%20Applied%20AI%20Architect%20Showcify%2C%20Inc.&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Principal%20Applied%20AI%20Architect%20Showcify%2C%20Inc.&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Principal%20Applied%20AI%20Architect%20Showcify%2C%20Inc.&loc=Canada"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Director, Growth Strategy & Operations (Remote)",
-   "company": "Raising the Village",
-   "location": "Canada",
-   "url": "https://www.adzuna.ca/details/5963223831",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 8,
-   "matchReasons": [
-    "Canada / remote"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "director, growth strategy & operations (remote) raising the village canada adzuna other readme canada / remote  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Director%2C%20Growth%20Strategy%20%26%20Operations%20%28Remote%29%20Raising%20the%20Village+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Director%2C%20Growth%20Strategy%20%26%20Operations%20%28Remote%29%20Raising%20the%20Village&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Director%2C%20Growth%20Strategy%20%26%20Operations%20%28Remote%29%20Raising%20the%20Village&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Director%2C%20Growth%20Strategy%20%26%20Operations%20%28Remote%29%20Raising%20the%20Village&loc=Canada"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Director of Revenue Operations",
-   "company": "Riva",
-   "location": "Canada",
-   "url": "https://www.adzuna.ca/details/5962874048",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 8,
-   "matchReasons": [
-    "Canada / remote"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "director of revenue operations riva canada adzuna other readme canada / remote  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Director%20of%20Revenue%20Operations%20Riva+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Director%20of%20Revenue%20Operations%20Riva&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Director%20of%20Revenue%20Operations%20Riva&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Director%20of%20Revenue%20Operations%20Riva&loc=Canada"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Deputy Program Manager (DPM) - Program Enablement",
-   "company": "Equest",
-   "location": "Ottawa, Ottawa region",
-   "url": "https://www.adzuna.ca/details/5963810453",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 8,
-   "matchReasons": [
-    "Role fit"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "deputy program manager (dpm) - program enablement equest ottawa, ottawa region adzuna other readme role fit  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Deputy%20Program%20Manager%20%28DPM%29%20-%20Program%20Enablement%20Equest+Ottawa+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Deputy%20Program%20Manager%20%28DPM%29%20-%20Program%20Enablement%20Equest&location=Ottawa"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Deputy%20Program%20Manager%20%28DPM%29%20-%20Program%20Enablement%20Equest&l=Ottawa"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Deputy%20Program%20Manager%20%28DPM%29%20-%20Program%20Enablement%20Equest&loc=Ottawa"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Manager, Information Systems & Technology-Biomedical Technology",
-   "company": "Schroeder Ambulatory Centre",
-   "location": "Richmond Hill, York region",
-   "url": "https://www.adzuna.ca/details/5963511268",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 8,
-   "matchReasons": [
-    "Role fit"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "manager, information systems & technology-biomedical technology schroeder ambulatory centre richmond hill, york region adzuna other readme role fit  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Manager%2C%20Information%20Systems%20%26%20Technology-Biomedical%20Technology%20Schroeder%20Ambulatory%20Centre+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Manager%2C%20Information%20Systems%20%26%20Technology-Biomedical%20Technology%20Schroeder%20Ambulatory%20Centre&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Manager%2C%20Information%20Systems%20%26%20Technology-Biomedical%20Technology%20Schroeder%20Ambulatory%20Centre&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Manager%2C%20Information%20Systems%20%26%20Technology-Biomedical%20Technology%20Schroeder%20Ambulatory%20Centre&loc=Canada"
-    }
-   ],
-   "toronto": true
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Project Manager (IT) - Senior ___ Calgary, Alberta (Onsite) ____ Contract",
-   "company": "Acestack",
-   "location": "Calgary, Calgary region",
-   "url": "https://www.adzuna.ca/details/5963223445",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 8,
-   "matchReasons": [
-    "Role fit"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "project manager (it) - senior ___ calgary, alberta (onsite) ____ contract acestack calgary, calgary region adzuna other readme role fit  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Project%20Manager%20%28IT%29%20-%20Senior%20___%20Calgary%2C%20Alberta%20%28Onsite%29%20____%20Contract%20Acestack+Calgary+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Project%20Manager%20%28IT%29%20-%20Senior%20___%20Calgary%2C%20Alberta%20%28Onsite%29%20____%20Contract%20Acestack&location=Calgary"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Project%20Manager%20%28IT%29%20-%20Senior%20___%20Calgary%2C%20Alberta%20%28Onsite%29%20____%20Contract%20Acestack&l=Calgary"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Project%20Manager%20%28IT%29%20-%20Senior%20___%20Calgary%2C%20Alberta%20%28Onsite%29%20____%20Contract%20Acestack&loc=Calgary"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Senior Enterprise IT and AI Project Manager",
-   "company": "CYNET SYSTEMS",
-   "location": "Edmonton, Edmonton region",
-   "url": "https://www.adzuna.ca/details/5963140260",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 8,
-   "matchReasons": [
-    "Role fit"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "senior enterprise it and ai project manager cynet systems edmonton, edmonton region adzuna other readme role fit  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Senior%20Enterprise%20IT%20and%20AI%20Project%20Manager%20CYNET%20SYSTEMS+Edmonton+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Enterprise%20IT%20and%20AI%20Project%20Manager%20CYNET%20SYSTEMS&location=Edmonton"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Senior%20Enterprise%20IT%20and%20AI%20Project%20Manager%20CYNET%20SYSTEMS&l=Edmonton"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Senior%20Enterprise%20IT%20and%20AI%20Project%20Manager%20CYNET%20SYSTEMS&loc=Edmonton"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "ERP & Systems Manager",
-   "company": "Discover Your Next Opportunity Below",
-   "location": "Foothills Industrial, Calgary",
-   "url": "https://www.adzuna.ca/details/5962898897",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 8,
-   "matchReasons": [
-    "Role fit"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "erp & systems manager discover your next opportunity below foothills industrial, calgary adzuna other readme role fit  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=ERP%20%26%20Systems%20Manager%20Discover%20Your%20Next%20Opportunity%20Below+Calgary+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=ERP%20%26%20Systems%20Manager%20Discover%20Your%20Next%20Opportunity%20Below&location=Calgary"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=ERP%20%26%20Systems%20Manager%20Discover%20Your%20Next%20Opportunity%20Below&l=Calgary"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=ERP%20%26%20Systems%20Manager%20Discover%20Your%20Next%20Opportunity%20Below&loc=Calgary"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Manager IM/IT",
-   "company": "Scc Ccn",
-   "location": "Ottawa, Ottawa region",
-   "url": "https://www.adzuna.ca/details/5963511187",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 8,
-   "matchReasons": [
-    "Role fit"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "manager im/it scc ccn ottawa, ottawa region adzuna other readme role fit  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Manager%20IM/IT%20Scc%20Ccn+Ottawa+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Manager%20IM/IT%20Scc%20Ccn&location=Ottawa"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Manager%20IM/IT%20Scc%20Ccn&l=Ottawa"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Manager%20IM/IT%20Scc%20Ccn&loc=Ottawa"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "IT Project Manager - Sports, Entertainment & Events",
-   "company": "Brandt Jobs in Canada",
-   "location": "Regina, Regina region",
-   "url": "https://www.adzuna.ca/details/5962870984",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 8,
-   "matchReasons": [
-    "Role fit"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "it project manager - sports, entertainment & events brandt jobs in canada regina, regina region adzuna other readme role fit  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=IT%20Project%20Manager%20-%20Sports%2C%20Entertainment%20%26%20Events%20Brandt%20Jobs%20in%20Canada+Regina+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=IT%20Project%20Manager%20-%20Sports%2C%20Entertainment%20%26%20Events%20Brandt%20Jobs%20in%20Canada&location=Regina"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=IT%20Project%20Manager%20-%20Sports%2C%20Entertainment%20%26%20Events%20Brandt%20Jobs%20in%20Canada&l=Regina"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=IT%20Project%20Manager%20-%20Sports%2C%20Entertainment%20%26%20Events%20Brandt%20Jobs%20in%20Canada&loc=Regina"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Sr Analyst, IT- DevOps Lead",
-   "company": "Aspire Bakeries",
-   "location": "Brantford, Brant region",
-   "url": "https://www.adzuna.ca/details/5963511040",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 8,
-   "matchReasons": [
-    "Role fit"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "sr analyst, it- devops lead aspire bakeries brantford, brant region adzuna other readme role fit  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Sr%20Analyst%2C%20IT-%20DevOps%20Lead%20Aspire%20Bakeries+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Sr%20Analyst%2C%20IT-%20DevOps%20Lead%20Aspire%20Bakeries&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Sr%20Analyst%2C%20IT-%20DevOps%20Lead%20Aspire%20Bakeries&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Sr%20Analyst%2C%20IT-%20DevOps%20Lead%20Aspire%20Bakeries&loc=Canada"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Représentant(e) Technique",
-   "company": "DMC Recruitment",
-   "location": "Laval, Laval region",
-   "url": "https://www.adzuna.ca/details/5963156265",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 4,
-   "matchReasons": [
-    "Quebec"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "representant(e) technique dmc recruitment laval, laval region adzuna other readme quebec  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Repr%C3%A9sentant%28e%29%20Technique%20DMC%20Recruitment+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Repr%C3%A9sentant%28e%29%20Technique%20DMC%20Recruitment&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Repr%C3%A9sentant%28e%29%20Technique%20DMC%20Recruitment&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Repr%C3%A9sentant%28e%29%20Technique%20DMC%20Recruitment&loc=Canada"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "Senior Accurate and Cloud AWS Developper",
-   "company": "Banque Nationale du Canada",
-   "location": "Montréal, Québec",
-   "url": "https://www.adzuna.ca/details/5963510835",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 4,
-   "matchReasons": [
-    "Quebec"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "senior accurate and cloud aws developper banque nationale du canada montreal, quebec adzuna other readme quebec  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=Senior%20Accurate%20and%20Cloud%20AWS%20Developper%20Banque%20Nationale%20du%20Canada+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Accurate%20and%20Cloud%20AWS%20Developper%20Banque%20Nationale%20du%20Canada&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=Senior%20Accurate%20and%20Cloud%20AWS%20Developper%20Banque%20Nationale%20du%20Canada&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=Senior%20Accurate%20and%20Cloud%20AWS%20Developper%20Banque%20Nationale%20du%20Canada&loc=Canada"
-    }
-   ],
-   "toronto": false
-  },
-  {
-   "posted": "2026-11-12",
-   "title": "11916",
-   "company": "Maarut",
-   "location": "Montréal, Québec",
-   "url": "https://www.adzuna.ca/details/5963510945",
-   "note": "readme",
-   "family": "other",
-   "familyLabel": "Other",
-   "source": "Adzuna",
-   "verified": "Aggregator",
-   "match": 4,
-   "matchReasons": [
-    "Quebec"
-   ],
-   "certs": [],
-   "french": false,
-   "search": "11916 maarut montreal, quebec adzuna other readme quebec  ",
-   "alternates": [],
-   "gated": false,
-   "xref": [
-    {
-     "name": "Google Jobs",
-     "url": "https://www.google.com/search?q=11916%20Maarut+Canada+jobs&ibp=htl;jobs"
-    },
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/search/?keywords=11916%20Maarut&location=Canada"
-    },
-    {
-     "name": "Indeed",
-     "url": "https://ca.indeed.com/jobs?q=11916%20Maarut&l=Canada"
-    },
-    {
-     "name": "Adzuna",
-     "url": "https://www.adzuna.ca/search?q=11916%20Maarut&loc=Canada"
     }
    ],
    "toronto": false
