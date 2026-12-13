@@ -5,4 +5,3 @@ Window: 2026-11-12. Sources: Indeed.ca (Toronto ServiceNow/Salesforce), Dice.ca,
 
 | Posted | Role | Company | Location | URL | Note |
 |--------|------|---------|----------|-----|------|
-| 2026-11-12 | [ServiceNow Developer - Senior (CMDB, HAM, SAM)](https://ca.indeed.com/viewjob?jk=6d12ca9d15fb67dc) | Spectra Group Inc | Toronto, ON, Canada | via hermes-agent--2026-11-12--v1.md · indeed |
