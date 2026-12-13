@@ -3,14 +3,16 @@ name: Fresh CA sweep (today + yesterday)
 # The hourly scan is breadth-first: it fills seven-day windows from aggregators
 # and ATS APIs, so a posting made this morning can lose the table to older rows
 # that were already queued. This workflow runs the freshness-first adapter on a
-# short cadence instead, so ServiceNow / Salesforce roles dated today or
+# two-day cadence instead, so ServiceNow / Salesforce roles dated today or
 # yesterday reach the board within a few hours without a human starting a round.
 #
 # It is the schedule the manual rounds ran by hand on 2026-11-09.
 
 on:
   schedule:
-    # :25 past every third hour — deliberately off the hourly scan's :00 slot.
+    # 09:25 every 2 days (reduced 2026-12-05, fleet audit) — off the daily
+    # scan's 10:00 slot. NOTE: 2-day cadence no longer delivers "within a few
+    # hours" freshness; flagged to owner, schedule not changed here.
     - cron: '25 9 */2 * *'
   workflow_dispatch:
     inputs:
