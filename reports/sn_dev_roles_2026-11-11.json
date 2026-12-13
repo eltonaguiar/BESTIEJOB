@@ -1,7 +1,7 @@
 {
  "status": {
   "GC Jobs (federal)": {
-   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31622B",
+   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31621B",
    "raw": 0
   },
   "RemoteOK": {
@@ -13,11 +13,11 @@
    "raw": 12
   },
   "Himalayas": {
-   "status": "p0:20/123052, p1:20/123085, p2:20/123052, p3:20/123052, p4:20/123052",
+   "status": "p0:20/124617, p1:20/124629, p2:20/124617, p3:20/124617, p4:20/124617",
    "raw": 0
   },
   "Jobboom (QC)": {
-   "status": "http 403, 5968B; http 403, 5998B",
+   "status": "http 403, 5980B; http 403, 6009B",
    "raw": 0
   },
   "We Work Remotely": {
@@ -65,6 +65,11 @@
  ],
  "undated": [],
  "dropped": [
+  {
+   "source": "Remotive",
+   "title": "Remote Office Assistant",
+   "why": "title filter"
+  },
   {
    "source": "Remotive",
    "title": "Customer Service Representative",
@@ -118,11 +123,6 @@
   {
    "source": "Remotive",
    "title": "Tech Lead Full-Stack Rails Engineer",
-   "why": "title filter"
-  },
-  {
-   "source": "Remotive",
-   "title": "Senior Data Engineer",
    "why": "title filter"
   }
  ]
