@@ -1,8 +1,9 @@
-name: Hourly Job Scan
+name: Daily Job Scan
 
 on:
   schedule:
-    # Every hour at :00 UTC
+    # Daily at 10:00 UTC. Reduced from hourly on 2026-12-05 (fleet audit,
+    # f7c545e4); the name lagged the schedule change.
     - cron: '0 10 * * *'
   workflow_dispatch:
 
