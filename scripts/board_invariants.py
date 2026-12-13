@@ -99,6 +99,20 @@ PLACEHOLDER = re.compile(
     re.I)
 
 
+def is_vendor_sales(company: str, title: str) -> bool:
+    """A sales/exec role at the product vendor, which the board excludes.
+
+    Shared so the audit, the inbox guard and the inbox merger reject exactly the
+    same rows. A row can name a sales motion and still be an engineering role,
+    so an engineering title wins.
+    """
+    return bool(
+        VENDOR_CO.search(company or "")
+        and SALES_TITLE.search(title or "")
+        and not ENG_TITLE.search(title or "")
+    )
+
+
 def strip_scan_echo(text: str) -> str:
     """Drop the verbatim scanner echo block, which repeats rows by design."""
     if SCAN_START in text and SCAN_END in text:

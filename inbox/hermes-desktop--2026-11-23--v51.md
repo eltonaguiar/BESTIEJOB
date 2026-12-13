@@ -6,4 +6,3 @@ Parsed postedDate from LinkedIn relative age ("5 days ago" relative to scan date
 
 | Posted | Role | Company | Location | URL |
 |---|---|---|---|---|
-| 2026-11-23 | Solution Sales Executive - Moveworks | ServiceNow | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/solution-sales-executive-moveworks-at-servicenow-4493259173?position=10&pageNum=0&refId=Fl37mjQ5r2RDKEw%2BdHEBHA%3D%3D&trackingId=4Q8hxDm4qtzLAq1jt8%2BjNA%3D%3D |
