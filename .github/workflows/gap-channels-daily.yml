@@ -10,7 +10,8 @@ name: Gap channels (Workday / Phenom / Oracle / Job Bank / Workable)
 
 on:
   schedule:
-    # Every 6 hours at :40, off the hourly scan's :00 and fresh-ca's :25 slots.
+    # Every 2 days at 12:40 (reduced 2026-12-05, fleet audit), off the daily
+    # scan's 10:00 and fresh-ca's 09:25 slots.
     - cron: '40 12 */2 * *'
   workflow_dispatch:
     inputs:
