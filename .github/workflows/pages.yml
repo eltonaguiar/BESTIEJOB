@@ -13,7 +13,9 @@ on:
   # never triggers this workflow. Redeploy as soon as a scan finishes instead
   # of waiting for the daily fallback below.
   workflow_run:
-    workflows: ["Hourly Job Scan"]
+    # Renamed to "Daily Job Scan" in PR #69; keep both so a redeploy still fires
+    # whichever name is live.
+    workflows: ["Hourly Job Scan", "Daily Job Scan"]
     types: [completed]
     branches: [main]
   schedule:
