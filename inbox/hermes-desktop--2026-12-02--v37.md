@@ -5,7 +5,6 @@ Rows absent from jobs.json by title+company; each carries a real parsed posting 
 
 | Posted | Role | Company | Location | URL |
 |---|---|---|---|---|
-| 2026-11-30 | ServiceNow Architect/ServiceNow Solution Architect | Hire'in Solutions | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/servicenow-architect-servicenow-solution-architect-at-hire-in-solutions-4489582503 |
 | 2026-11-23 | Senior Salesforce Loyalty Developer | Konrad Group | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/senior-salesforce-loyalty-developer-at-konrad-4491312520 |
 | 2026-11-19 | Senior Salesforce Developer | Coforge | Markham, Ontario, Canada | https://ca.linkedin.com/jobs/view/senior-salesforce-developer-at-coforge-4492193291 |
 | 2026-11-30 | Salesforce Developer- Enhance & Operate | Slalom | Greater Vancouver Metropolitan Area, Canada | https://ca.linkedin.com/jobs/view/salesforce-developer-enhance-operate-at-slalom-4409358117 |

@@ -8,10 +8,6 @@ notes: 2863 cards scanned, 16 not already listed.
 
 | Posted | Role | Company | Location | URL | Note |
 |---|---|---|---|---|---|
-| 2026-11-13 | Technical Salesforce Associate | PwC Canada | Calgary, Alberta, Canada | https://ca.linkedin.com/jobs/view/technical-salesforce-associate-at-pwc-canada-4490549176 | LinkedIn guest
-| 2026-11-13 | Enterprise Implementation Consultant (Salesforce Commerce Migration) | VTRAC Consulting Corporation (WBE) | Greater Toronto Area, Canada | https://ca.linkedin.com/jobs/view/enterprise-implementation-consultant-salesforce-commerce-migration-at-vtrac-consulting-corporation-wbe-4489538546 | LinkedIn guest
-| 2026-11-13 | Solution Architect, Salesforce Voice | Jobgether | Canada | https://ca.linkedin.com/jobs/view/solution-architect-salesforce-voice-at-jobgether-4489523848 | LinkedIn guest
-| 2026-11-13 | Associate Vice President, Salesforce Engineering &amp; Development | Jobgether | Canada | https://ca.linkedin.com/jobs/view/associate-vice-president-salesforce-engineering-development-at-jobgether-4490561491 | LinkedIn guest
 | 2026-11-12 | ServiceNow Developer | Swoon | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/servicenow-developer-at-swoon-4490348678 | LinkedIn guest
 | 2026-11-12 | Certified Technical Architect – ServiceNow | Raas Infotek | Canada | https://ca.linkedin.com/jobs/view/certified-technical-architect-%E2%80%93-servicenow-at-raas-infotek-4490371608 | LinkedIn guest
 | 2026-11-12 | Salesforce Technical Architect - Strong in Revenue Cloud Advanced RCA | Smart IT Frame LLC | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/salesforce-technical-architect-strong-in-revenue-cloud-advanced-rca-at-smart-it-frame-llc-4489256411 | LinkedIn guest

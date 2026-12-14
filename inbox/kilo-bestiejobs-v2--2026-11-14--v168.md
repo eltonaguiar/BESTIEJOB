@@ -20,7 +20,6 @@ task: servicenow-salesforce-other
 | 2026-11-09 | Salesforce Technical Lead | March Networks | Ottawa, ON | https://ca.linkedin.com/jobs/view/salesforce-technical-lead-at-march-networks-4489131103 | LinkedIn |
 | 2026-11-12 | ServiceNow Senior Developer | BDO Canada | Ottawa, ON | https://ca.linkedin.com/jobs/view/servicenow-senior-developer-at-bdo-canada-4489934361 | LinkedIn |
 | 2026-11-12 | ServiceNow Senior Developer | BDO Canada | Barrie, ON | https://ca.linkedin.com/jobs/view/servicenow-senior-developer-at-bdo-canada-4489939243 | LinkedIn |
-| 2026-11-13 | Senior Consultant - ServiceNow HRSD | Avance Consulting | Ontario | https://ca.linkedin.com/jobs/view/senior-consultant-servicenow-hrsd-at-avance-consulting-4489814875 | LinkedIn |
 | 2026-11-10 | Software Engineer (Salesforce) — Canada Remote | Motorola Solutions | Greater Vancouver | https://ca.linkedin.com/jobs/view/software-engineer-salesforce-canada-remote-at-motorola-solutions-4487847136 | LinkedIn |
 | 2026-10-31 | Senior Consultant, AI – NowAssist | Deloitte | Toronto, ON | https://ca.linkedin.com/jobs/view/senior-consultant-artificial-intelligence-nowassist-at-deloitte-4460501313 | LinkedIn |
 | 2026-10-31 | Forward Deployed Engineer (Mid/Senior) | Salesforce | Toronto, ON | https://ca.linkedin.com/jobs/view/forward-deployed-engineer-fde-mid-senior-level-at-salesforce-4460136898 | LinkedIn |
@@ -71,10 +70,6 @@ task: servicenow-salesforce-other
 | 2026-11-12 | Salesforce Technical Architect Revenue Cloud CPQ (RCA) | Smart IT Frame LLC | Toronto, ON | https://ca.linkedin.com/jobs/view/salesforce-technical-architect-revenue-cloud-cpq-rca-at-smart-it-frame-llc-4486765411 | LinkedIn |
 | 2026-11-12 | ServiceNow Technical Lead | CAAT Pension Plan | Toronto, ON | https://ca.linkedin.com/jobs/view/servicenow-technical-lead-at-caat-pension-plan-4481155245 | LinkedIn |
 | 2026-11-12 | Senior/Lead Salesforce Marketing Cloud Engineer | Diligente Technologies | Mississauga, ON | https://ca.linkedin.com/jobs/view/senior-lead-salesforce-marketing-cloud-engineer-at-diligente-technologies-4477699547 | LinkedIn |
-| 2026-11-13 | Senior Salesforce Developer | Zodiac Solutions | Toronto, ON | https://ca.linkedin.com/jobs/view/senior-salesforce-developer-at-zodiac-solutions-inc-4488960373 | LinkedIn |
-| 2026-11-13 | Solution Architect — Healthcare/LS or FS | Salesforce | Toronto, ON | https://ca.linkedin.com/jobs/view/solution-architect-healthcare-life-sciences-or-financial-services-at-salesforce-4457037698 | LinkedIn |
-| 2026-11-13 | Salesforce Technical Architect — Revenue Cloud Advanced RCA | Smart IT Frame LLC | Toronto, ON | https://ca.linkedin.com/jobs/view/salesforce-technical-architect-strong-in-revenue-cloud-advanced-rca-at-smart-it-frame-llc-4489587262 | LinkedIn |
-| 2026-11-13 | ServiceNow Architect / Solution Architect | Hire'in Solutions | Toronto, ON | https://ca.linkedin.com/jobs/view/servicenow-architect-servicenow-solution-architect-at-hire-in-solutions-4489582503 | LinkedIn |
 | 2026-11-13 | Salesforce Marketing Cloud Developer | McKesson | Mississauga, ON | https://ca.linkedin.com/jobs/view/salesforce-marketing-cloud-developer-at-mckesson-4428388178 | LinkedIn |
 | 2026-10-27 | Forward Deployed Engineer, AI & Agentforce | NeuraFlash | Remote Canada | https://job-boards.greenhouse.io/neuraflash/jobs/6225939004 | Greenhouse |
 | 2026-10-27 | Functional Lead, AI & Agentforce Delivery | NeuraFlash | Remote Canada | https://job-boards.greenhouse.io/neuraflash/jobs/6228522004 | Greenhouse |
@@ -98,4 +93,3 @@ task: servicenow-salesforce-other
 | 2026-11-04 | Senior Consultant, Product Delivery (Salesforce) | CIBC | Toronto, ON | https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Toronto-ON/Senior-Manager--Salesforce-Delivery_2621330 | Workday |
 | 2026-11-04 | ServiceNow Associate Software Engineer | Sun Life | Waterloo, ON | https://sunlife.wd3.myworkdayjobs.com/en-US/Experienced-Jobs/job/Waterloo-Ontario/ServiceNow-Associate-Software-Engineer_JR00129490 | Workday |
 | 2026-11-02 | Salesforce Functional Analyst | Manulife | Waterloo, ON | https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Waterloo-Ontario/Salesforce-Functional-Analyst_JR26101237 | Workday |
-| 2026-11-13 | Software Engineer III - Salesforce Data 360 | TD | Toronto, ON | https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-III---Salesforce-Data-360_R_1515074 | Workday |
