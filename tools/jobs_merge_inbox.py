@@ -49,7 +49,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 # The same classifiers `scripts/board_invariants.py` audits with, so ingest and
 # audit cannot disagree about what the board's rules mean.
-from board_invariants import PLACEHOLDER  # noqa: E402
+from board_invariants import PLACEHOLDER, is_vendor_sales  # noqa: E402
 from locscope import is_foreign  # noqa: E402
 
 from jobs_consolidate import (  # noqa: E402
@@ -396,6 +396,13 @@ def main() -> int:
                 gated += 1
                 continue
             if EXCL.search(row.get("title") or ""):
+                bad += 1
+                continue
+            # A sales/exec role at the product vendor is excluded by the board's
+            # own rules (scripts/board_invariants.py). Reject it at ingest the
+            # same way scripts/check_inbox.py does, so no scanner can re-merge a
+            # vendor-sales row that still sits in inbox/.
+            if is_vendor_sales(row.get("company"), row.get("title")):
                 bad += 1
                 continue
             known.add(key)

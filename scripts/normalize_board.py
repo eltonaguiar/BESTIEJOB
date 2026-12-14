@@ -54,6 +54,19 @@ import board_invariants as B  # noqa: E402  (the gate's own parser, by design)
 # judgement kinds so a purge can never quietly decide them.
 PURGEABLE = ("non-canada", "outside-window", "vendor-sales", "split-row", "placeholder-cell")
 
+# Inbox rows store the URL bare in a table cell ("| … | https://… |"), not as a
+# [title](url) markdown link, so board_invariants.LINK_RE never sees them. Match
+# both shapes so the prune actually reaches the source rows the hourly merge
+# re-reads (the 2026-12-12 vendor-sales re-ingest survived because this missed).
+BARE_URL_RE = re.compile(r"https?://[^\s|)]+")
+
+
+def _urls_in_text(text: str) -> list[str]:
+    """Every URL in a chunk, whether a [title](url) link or a bare cell URL."""
+    urls = [u for _, u in B.LINK_RE.findall(text)]
+    urls.extend(BARE_URL_RE.findall(text))
+    return urls
+
 
 def readme_paths() -> tuple[Path, Path, Path]:
     return ROOT / "README.md", ROOT / "jobs.json", ROOT / "inbox"
@@ -91,8 +104,7 @@ def plan(only: tuple[str, ...]) -> dict:
     if inbox.is_dir():
         for p in sorted(inbox.glob("*.md")):
             text = p.read_text(encoding="utf-8", errors="replace")
-            hits = sum(1 for link in B.LINK_RE.findall(text)
-                       if B.normalise_url(link[1]) in urls)
+            hits = sum(1 for u in _urls_in_text(text) if B.normalise_url(u) in urls)
             if hits:
                 in_inbox[p.name] = hits
                 inbox_files.append(p)
@@ -154,8 +166,7 @@ def _prune_inbox(urls: set[str], files: list[Path]) -> int:
         out: list[str] = []
         for line in p.read_text(encoding="utf-8", errors="replace").splitlines(keepends=True):
             if _is_dated_row(line):
-                links = B.LINK_RE.findall(line)
-                if links and B.normalise_url(links[0][1]) in urls:
+                if any(B.normalise_url(u) in urls for u in _urls_in_text(line)):
                     removed += 1
                     continue
             out.append(line)
@@ -216,10 +227,12 @@ def main(argv: list[str] | None = None) -> int:
     lines = readme.read_text(encoding="utf-8").splitlines()
     new_lines = _strip_readme(lines, set(p["lines"]))
     readme.write_text("\n".join(new_lines) + "\n", encoding="utf-8")
-    _sync_count()
     after = len(B.parse_readme(readme)[0])
     j_before, j_removed = _prune_jobs_json(p["urls"])
     i_removed = _prune_inbox(p["urls"], p["inbox_files"])
+    # Sync the header *after* jobs.json is pruned, so the "N live postings" claim
+    # matches the board it now holds (syncing first left it stale by j_removed).
+    _sync_count()
 
     if not ns.json:
         print(f"normalize: removed={p['readme_rows'] - after} rows")  # parsed by hourly-scan
