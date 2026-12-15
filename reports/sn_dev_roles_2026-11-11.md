@@ -1,6 +1,6 @@
 # ServiceNow developer roles outside the current feeds
 
-Run: 2026-12-14 13:31 local. Term: `servicenow`.
+Run: 2026-12-15 13:29 local. Term: `servicenow`.
 
 Sources already feeding bestiejob (Job Bank, GoJobs, SmartRecruiters,
 Greenhouse, Lever, Ashby, Workday tenants, CareerBeacon, Dice, Procom,
@@ -10,16 +10,16 @@ Built In) are excluded by design.
 
 | Source | Result | Raw hits |
 | --- | --- | --- |
-| GC Jobs (federal) | emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31621B | 0 |
+| GC Jobs (federal) | emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31619B | 0 |
 | RemoteOK | http 200, 101 jobs | 0 |
-| Remotive | http 200, 12 jobs | 12 |
-| Himalayas | p0:20/126549, p1:20/126568, p2:20/126549, p3:20/126549, p4:20/126549 | 0 |
-| Jobboom (QC) | http 403, 5963B; http 403, 5996B | 0 |
+| Remotive | http 200, 11 jobs | 11 |
+| Himalayas | p0:20/124878, p1:20/124916, p2:20/124878, p3:20/124878, p4:20/124878 | 0 |
+| Jobboom (QC) | http 403, 5956B; http 403, 5993B | 0 |
 | We Work Remotely | http 200; http 200 | 1 |
 | Hacker News hiring | thread 22665398, 0 SN comments | 0 |
 | Reddit r/servicenow | http 403 (blocked) | 0 |
-| Careerjet CA | Timeout; Timeout | 0 |
-| Jobrapido CA | http 403 | 0 |
+| Careerjet CA | http 200; http 200 | 0 |
+| Jobrapido CA | http 200, 0 SN links | 0 |
 | Monster.ca | http 403 | 0 |
 | Jobs.ca | http 404 | 0 |
 | _verify | liveness checked, 1 live | 1 |
@@ -53,4 +53,3 @@ They are not eligible to become dated board rows.
 | Remotive | Produktspezialist:in (German-speaking) | title filter |
 | Remotive | WordPress Theme & Plugin Developer | title filter |
 | Remotive | Content Reviewer - United States | title filter |
-| Remotive | Tech Lead Full-Stack Rails Engineer | title filter |

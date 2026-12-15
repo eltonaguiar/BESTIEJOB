@@ -1,7 +1,7 @@
 {
  "status": {
   "GC Jobs (federal)": {
-   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31621B",
+   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31619B",
    "raw": 0
   },
   "RemoteOK": {
@@ -9,15 +9,15 @@
    "raw": 0
   },
   "Remotive": {
-   "status": "http 200, 12 jobs",
-   "raw": 12
+   "status": "http 200, 11 jobs",
+   "raw": 11
   },
   "Himalayas": {
-   "status": "p0:20/126549, p1:20/126568, p2:20/126549, p3:20/126549, p4:20/126549",
+   "status": "p0:20/124878, p1:20/124916, p2:20/124878, p3:20/124878, p4:20/124878",
    "raw": 0
   },
   "Jobboom (QC)": {
-   "status": "http 403, 5963B; http 403, 5996B",
+   "status": "http 403, 5956B; http 403, 5993B",
    "raw": 0
   },
   "We Work Remotely": {
@@ -33,11 +33,11 @@
    "raw": 0
   },
   "Careerjet CA": {
-   "status": "Timeout; Timeout",
+   "status": "http 200; http 200",
    "raw": 0
   },
   "Jobrapido CA": {
-   "status": "http 403",
+   "status": "http 200, 0 SN links",
    "raw": 0
   },
   "Monster.ca": {
@@ -118,11 +118,6 @@
   {
    "source": "Remotive",
    "title": "Content Reviewer - United States",
-   "why": "title filter"
-  },
-  {
-   "source": "Remotive",
-   "title": "Tech Lead Full-Stack Rails Engineer",
    "why": "title filter"
   }
  ]
