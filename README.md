@@ -5,7 +5,7 @@
 <!-- DAILY-SCAN:START -->
 ## Latest auto-scanned jobs (newest first)
 
-**Scan: 2026-12-15T12:15:26.025Z** · 1,726 live postings from 6 public sources · full list in [FRESH_JOBS.md](FRESH_JOBS.md)
+**Scan: 2026-12-16T10:08:57.718Z** · 1,734 live postings from 6 public sources · full list in [FRESH_JOBS.md](FRESH_JOBS.md)
 
 ### ServiceNow — newest 12
 
@@ -1273,14 +1273,6 @@ Two employer-direct requisitions verified live this hour; not in the Adzuna / Jo
 | 2026-11-16 | [Analyste organique Salesforce](https://ca.linkedin.com/jobs/view/analyste-organique-salesforce-at-xideral-canada-4490956317) | Xideral Canada | Montreal, Quebec, Canada | via linkedin-guest--2026-11-19--v31.md |
 | 2026-11-16 | [Software Engineering MTS](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Canada---Toronto/Software-Engineering-MTS_JR367059) | Salesforce | Toronto, Ontario, Canada | via hermes-cron--2026-11-23--v7.md |
 | 2026-11-16 | [Senior Software Developer – Salesforce](https://ca.linkedin.com/jobs/view/senior-software-developer-%E2%80%93-salesforce-at-four-seasons-4466719005) | Four Seasons | Toronto, Ontario, Canada | via hermes-desktop--2026-11-30--v1.md |
-| 2026-11-15 | [Senior Salesforce Marketing Cloud Engineer](https://www.adzuna.ca/details/5967039572?utm_medium=api&utm_source=54ce986e) | 407 ETR Concession Company Limited | Vaughan, York region | via fresh-ca--2026-11-15--v55.md |
-| 2026-11-15 | [Solution Architect, Salesforce Voice](https://www.adzuna.ca/details/5967041010) | Jobgether | Alberta, Canada | via hermes-cron--2026-11-17--v43.md |
-| 2026-11-15 | [Salesforce Developer](https://www.adzuna.ca/details/5967041009) | LGS, an IBM Company | Québec, Canada | via hermes-cron--2026-11-17--v43.md |
-| 2026-11-15 | [Salesforce Developer](https://www.adzuna.ca/details/5967040901) | Clarity | Greater Vancouver, British Columbia | via hermes-cron--2026-11-17--v43.md |
-| 2026-11-15 | [Senior Salesforce Technical Architect to lead the technical architecture, design, and](https://www.adzuna.ca/details/5967040684) | S.i. Systems | Greater Vancouver, British Columbia | via hermes-cron--2026-11-17--v43.md |
-| 2026-11-15 | [Architecte Salesforce FSC – Architecture Financières Senior](https://www.adzuna.ca/details/5967040267) | EY | Canada | via hermes-cron--2026-11-17--v43.md |
-| 2026-11-15 | [Remote Salesforce Consultant - Cloud Solutions & Growth](https://www.adzuna.ca/details/5967039718) | Ensiti | Canada | via hermes-cron--2026-11-17--v43.md |
-| 2026-11-15 | [Salesforce Administrator, Experience Cloud](https://ca.linkedin.com/jobs/view/salesforce-administrator-experience-cloud-at-braze-4426344471) | Braze | Toronto, Ontario, Canada | LinkedIn guest page: posted '1 week ago' (~2026-11-15); Experience Cloud/PRM admin, 5+ yrs, cert required |
 | 2026-11-24 | [Software Engineer II (Salesforce Loyalty Management Developer)](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-II--Salesforce-Loyalty-Management-Developer-_R_1509038) | TD Bank | Toronto, Ontario | via freebuff--2026-11-05--v98.md |
 
 ## Verified fresh additions — hourly scan 2026-11-24T04:00EST
