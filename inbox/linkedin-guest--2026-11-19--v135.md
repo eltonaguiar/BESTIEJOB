@@ -21,6 +21,3 @@ notes: 2308 cards scanned, 16 not already listed.
 | 2026-11-18 | Consultant, GRC Technology | Deloitte | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/consultant-grc-technology-at-deloitte-4492207522 | LinkedIn guest
 | 2026-11-17 | Salesforce Business Process Analyst | Nuvei | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/salesforce-business-process-analyst-at-nuvei-4491413880 | LinkedIn guest
 | 2026-11-17 | Salesforce Delivery Manager | Financial Services | Plative | Canada | https://ca.linkedin.com/jobs/view/salesforce-delivery-manager-financial-services-at-plative-4491588074 | LinkedIn guest
-| 2026-11-16 | Salesforce Technical Architect - Strong CPQ and Revenue Cloud Advanced | Smart IT Frame LLC | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/salesforce-technical-architect-strong-cpq-and-revenue-cloud-advanced-at-smart-it-frame-llc-4490945616 | LinkedIn guest
-| 2026-11-16 | Salesforce Consultant | Robert Half | Canada | https://ca.linkedin.com/jobs/view/salesforce-consultant-at-robert-half-4490919505 | LinkedIn guest
-| 2026-11-16 | Analyste organique Salesforce | Xideral Canada | Montreal, Quebec, Canada | https://ca.linkedin.com/jobs/view/analyste-organique-salesforce-at-xideral-canada-4490956317 | LinkedIn guest

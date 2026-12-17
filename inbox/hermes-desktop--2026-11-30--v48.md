@@ -14,4 +14,3 @@
 | 2026-11-18 | Sr. Software Engineer (Salesforce), Specialty Health Technology | Loblaw Companies Limited | Brampton, Ontario, Canada | https://ca.linkedin.com/jobs/view/sr-software-engineer-salesforce-specialty-health-technology-at-loblaw-companies-limited-4490857015 |
 | 2026-11-18 | Senior Salesforce Developer | Tata Consultancy Services | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/senior-salesforce-developer-at-tata-consultancy-services-4491845382 |
 | 2026-11-18 | Senior Salesforce Developer | Tata Consultancy Services | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/senior-salesforce-developer-at-tata-consultancy-services-4491853255 |
-| 2026-11-16 | Senior Software Developer – Salesforce | Four Seasons | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/senior-software-developer-%E2%80%93-salesforce-at-four-seasons-4466719005 |
