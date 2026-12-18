@@ -19,5 +19,3 @@ notes: 2308 cards scanned, 16 not already listed.
 | 2026-11-18 | Développeur ServiceNow | DELAN - IT Talent Solutions | Montreal, Quebec, Canada | https://ca.linkedin.com/jobs/view/d%C3%A9veloppeur-servicenow-at-delan-it-talent-solutions-4491864144 | LinkedIn guest
 | 2026-11-18 | Manager, GRC Technology Delivery (Archer) | Deloitte | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/manager-grc-technology-delivery-archer-at-deloitte-4492214105 | LinkedIn guest
 | 2026-11-18 | Consultant, GRC Technology | Deloitte | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/consultant-grc-technology-at-deloitte-4492207522 | LinkedIn guest
-| 2026-11-17 | Salesforce Business Process Analyst | Nuvei | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/salesforce-business-process-analyst-at-nuvei-4491413880 | LinkedIn guest
-| 2026-11-17 | Salesforce Delivery Manager | Financial Services | Plative | Canada | https://ca.linkedin.com/jobs/view/salesforce-delivery-manager-financial-services-at-plative-4491588074 | LinkedIn guest
