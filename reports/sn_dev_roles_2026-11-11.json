@@ -1,7 +1,7 @@
 {
  "status": {
   "GC Jobs (federal)": {
-   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 31033B",
+   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 30951B",
    "raw": 0
   },
   "RemoteOK": {
@@ -9,20 +9,20 @@
    "raw": 0
   },
   "Remotive": {
-   "status": "http 200, 12 jobs",
-   "raw": 12
+   "status": "http 200, 13 jobs",
+   "raw": 13
   },
   "Himalayas": {
-   "status": "p0:20/123960, p1:20/123986, p2:20/123960, p3:20/123960, p4:20/123960",
+   "status": "p0:20/124535, p1:20/124562, p2:20/124535, p3:20/124535, p4:20/124535",
    "raw": 0
   },
   "Jobboom (QC)": {
-   "status": "http 403, 5975B; http 403, 6003B",
+   "status": "http 403, 5976B; http 403, 6009B",
    "raw": 0
   },
   "We Work Remotely": {
    "status": "http 200; http 200",
-   "raw": 1
+   "raw": 0
   },
   "Hacker News hiring": {
    "status": "thread 22665398, 0 SN comments",
@@ -49,22 +49,18 @@
    "raw": 0
   },
   "_verify": {
-   "status": "liveness checked, 1 live",
-   "raw": 1
+   "status": "liveness checked, 0 live",
+   "raw": 0
   }
  },
- "dated": [
-  {
-   "title": "ProArch: Senior ServiceNow Developer",
-   "url": "https://weworkremotely.com/remote-jobs/proarch-senior-servicenow-developer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-   "company": "",
-   "location": "Remote",
-   "posted": "2026-11-18",
-   "source": "We Work Remotely"
-  }
- ],
+ "dated": [],
  "undated": [],
  "dropped": [
+  {
+   "source": "Remotive",
+   "title": "Relentlessly Curious Payments Operations Specialist",
+   "why": "title filter"
+  },
   {
    "source": "Remotive",
    "title": "Tech Lead Full-Stack Rails Engineer",
