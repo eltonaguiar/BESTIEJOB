@@ -30,4 +30,3 @@ notes: 2299 cards scanned, 23 not already listed.
 | 2026-11-19 | Senior Systems Developer - Salesforce (Temp Full-Time - 12 mths) | Co-operators | Mississauga, Ontario, Canada | https://ca.linkedin.com/jobs/view/senior-systems-developer-salesforce-temp-full-time-12-mths-at-co-operators-4492464622 | LinkedIn guest
 | 2026-11-19 | Salesforce Developer | Insight Global | Guelph, Ontario, Canada | https://ca.linkedin.com/jobs/view/salesforce-developer-at-insight-global-4492193845 | LinkedIn guest
 | 2026-11-19 | QA Automation Engineer (Salesforce Financial Services Cloud) | PLATO | Canada | https://ca.linkedin.com/jobs/view/qa-automation-engineer-salesforce-financial-services-cloud-at-plato-4492712220 | LinkedIn guest
-| 2026-11-18 | Salesforce Marketing Cloud Consultant | Munvo | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/salesforce-marketing-cloud-consultant-at-munvo-4492091649 | LinkedIn guest
