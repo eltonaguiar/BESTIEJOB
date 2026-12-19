@@ -1,11 +1,11 @@
 {
  "status": {
   "GC Jobs (federal)": {
-   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 30951B",
+   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 30949B",
    "raw": 0
   },
   "RemoteOK": {
-   "status": "http 200, 101 jobs",
+   "status": "http 200, 100 jobs",
    "raw": 0
   },
   "Remotive": {
@@ -13,11 +13,11 @@
    "raw": 13
   },
   "Himalayas": {
-   "status": "p0:20/124535, p1:20/124562, p2:20/124535, p3:20/124535, p4:20/124535",
+   "status": "crashed TypeError",
    "raw": 0
   },
   "Jobboom (QC)": {
-   "status": "http 403, 5976B; http 403, 6009B",
+   "status": "http 403, 5982B; http 403, 6009B",
    "raw": 0
   },
   "We Work Remotely": {
