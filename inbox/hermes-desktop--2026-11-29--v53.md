@@ -6,5 +6,3 @@ Dedupe: title+company absent from BESTIEJOB jobs.json (commit 9e815de5, 5142 lis
 Posted date = LinkedIn job-card listdate (absolute).
 
 | Posted | Role | Company | Location | URL |
-| 2026-11-19 | Architecte de solutions ServiceNow – HRSD, CSM, IRM, IA et plateforme | LGS, an IBM Company | Ville-Marie, Quebec, Canada | https://ca.linkedin.com/jobs/view/architecte-de-solutions-servicenow-%E2%80%93-hrsd-csm-irm-ia-et-plateforme-at-lgs-an-ibm-company-4492252142 |
-| 2026-11-19 | ServiceNow CSM Functional Consultant – Customer Service Management, Omni-Channel and Portals | LGS | Ville-Marie, Quebec, Canada | https://ca.linkedin.com/jobs/view/servicenow-csm-functional-consultant-%E2%80%93-customer-service-management-omni-channel-and-portals-at-lgs-an-ibm-company-4492111464 |

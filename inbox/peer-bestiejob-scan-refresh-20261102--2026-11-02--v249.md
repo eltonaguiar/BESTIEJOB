@@ -573,7 +573,6 @@ rows: 781
 | 2026-10-28 | SAS/Python Developer | Insight Global | Toronto, Ontario | https://www.adzuna.ca/details/5944215406?utm_medium=api&utm_source=54ce986e |
 | 2026-10-28 | Principle Salesforce Developer (JR106006) - Moneris | Canada: Toronto; hybrid; full-time | Full-time | https://moneris.wd3.myworkdayjobs.com/Moneris/job/Toronto/Principle-Software-Developer_JR106006-2 |
 | 2026-10-28 | Principle Salesforce Developer | Moneris | Toronto | https://moneris.wd3.myworkdayjobs.com/en-US/Moneris/job/Toronto/Principle-Software-Developer_JR106006-2 |
-| 2026-10-28 | Principal Salesforce Architect (CA) | PointClickCare | Mississauga, Ontario, Canada | https://ca.linkedin.com/jobs/view/principal-salesforce-architect-ca-at-pointclickcare-4460996487 |
 | 2026-10-28 | Manager, Systems Development - Agentic Salesforce Delivery | Co-operators Career | Guelph, Wellington region | https://www.adzuna.ca/details/5944360162?utm_medium=api&utm_source=54ce986e |
 | 2026-10-28 | Développeur Salesforce | LGS, an IBM Company | Ville-Marie, Quebec, Canada | https://ca.linkedin.com/jobs/view/d%C3%A9veloppeur-salesforce-at-lgs-an-ibm-company-4431150964 |
 | 2026-10-28 | Conseiller technique principal ServiceNow | Bell | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/conseiller-technique-principal-servicenow-at-bell-4476360201 |

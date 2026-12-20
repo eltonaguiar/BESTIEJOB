@@ -3,4 +3,3 @@
 
 | Posted | Role | Company | Location | URL | Note |
 |---|---|---|---|---|---|
-| 2026-11-19 | [ServiceNow Business Analyst - Senior -Toronto, ON (3 days onsite)](https://www.adzuna.ca/details/5972002660) | Amicis Global | Toronto, Ontario | https://www.adzuna.ca/details/5972002660 | via adzuna · servicenow · listing confirmed live on ZipRecruiter/Talent.com mirrors |

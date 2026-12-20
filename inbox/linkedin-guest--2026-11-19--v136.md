@@ -8,8 +8,6 @@ notes: 2308 cards scanned, 16 not already listed.
 
 | Posted | Role | Company | Location | URL | Note |
 |---|---|---|---|---|---|
-| 2026-11-19 | Senior Business Analyst - Salesforce | Co-operators Assurance et services financiers | Guelph, Ontario, Canada | https://ca.linkedin.com/jobs/view/senior-business-analyst-salesforce-at-co-operators-assurance-et-services-financiers-4484100312 | LinkedIn guest
-| 2026-11-19 | Senior Business Analyst - Salesforce | Co-operators Assurance et services financiers | Mississauga, Ontario, Canada | https://ca.linkedin.com/jobs/view/senior-business-analyst-salesforce-at-co-operators-assurance-et-services-financiers-4484107191 | LinkedIn guest
 | 2026-11-19 | Risk and Compliance Lead – GRC, Model Risk and Regulatory Requirements | LGS, an IBM Company | Ville-Marie, Quebec, Canada | https://ca.linkedin.com/jobs/view/risk-and-compliance-lead-%E2%80%93-grc-model-risk-and-regulatory-requirements-at-lgs-an-ibm-company-4492117242 | LinkedIn guest
 | 2026-11-18 | Senior Manager, GRC Technology Delivery | Deloitte | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/senior-manager-grc-technology-delivery-at-deloitte-4492200746 | LinkedIn guest
 | 2026-11-18 | Manager, GRC Technology Delivery (Archer) | Deloitte | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/manager-grc-technology-delivery-archer-at-deloitte-4492214105 | LinkedIn guest
