@@ -1,7 +1,7 @@
 {
  "status": {
   "GC Jobs (federal)": {
-   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 30951B",
+   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 30954B",
    "raw": 0
   },
   "RemoteOK": {
@@ -9,20 +9,20 @@
    "raw": 0
   },
   "Remotive": {
-   "status": "http 200, 14 jobs",
-   "raw": 14
+   "status": "http 200, 13 jobs",
+   "raw": 13
   },
   "Himalayas": {
-   "status": "p0:20/126065, p1:20/126103, p2:20/126065, p3:20/126071, p4:20/126071",
+   "status": "p0:20/126438, p1:20/126430, p2:20/126438, p3:20/126439, p4:20/126439",
    "raw": 0
   },
   "Jobboom (QC)": {
-   "status": "http 403, 5971B; http 403, 5998B",
+   "status": "http 403, 5966B; http 403, 5995B",
    "raw": 0
   },
   "We Work Remotely": {
    "status": "http 200; http 200",
-   "raw": 0
+   "raw": 1
   },
   "Hacker News hiring": {
    "status": "thread 22665398, 0 SN comments",
@@ -49,11 +49,20 @@
    "raw": 0
   },
   "_verify": {
-   "status": "liveness checked, 0 live",
-   "raw": 0
+   "status": "liveness checked, 1 live",
+   "raw": 1
   }
  },
- "dated": [],
+ "dated": [
+  {
+   "title": "General Dynamics Information Technology: ServiceNow Developer",
+   "url": "https://weworkremotely.com/remote-jobs/general-dynamics-information-technology-servicenow-developer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-11-22",
+   "source": "We Work Remotely"
+  }
+ ],
  "undated": [],
  "dropped": [
   {
@@ -119,11 +128,6 @@
   {
    "source": "Remotive",
    "title": "WordPress Theme & Plugin Developer",
-   "why": "title filter"
-  },
-  {
-   "source": "Remotive",
-   "title": "Content Reviewer - United States",
    "why": "title filter"
   }
  ]
