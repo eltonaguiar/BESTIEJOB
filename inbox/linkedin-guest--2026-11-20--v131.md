@@ -8,4 +8,3 @@ notes: 2299 cards scanned, 23 not already listed.
 
 | Posted | Role | Company | Location | URL | Note |
 |---|---|---|---|---|---|
-| 2026-11-20 | Analyste Fonctionnel Salesforce | DELAN - IT Talent Solutions | Montreal, Quebec, Canada | https://ca.linkedin.com/jobs/view/analyste-fonctionnel-salesforce-at-delan-it-talent-solutions-4492580273 | LinkedIn guest

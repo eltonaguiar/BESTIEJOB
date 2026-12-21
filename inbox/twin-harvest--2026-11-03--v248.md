@@ -116,7 +116,6 @@ ambiguous -> partners -> agencies). Dated rows only; CIBC excluded (ineligible).
 | 2026-10-29 | [Sr. Manager, Workforce Readiness](https://ca.linkedin.com/jobs/view/sr-manager-workforce-readiness-at-mckesson-4485205685) | McKesson | Mississauga, Ontario, Canada | via twin 20-round harvest |
 | 2026-10-29 | [Service Management Analyst](https://ca.linkedin.com/jobs/view/service-management-analyst-at-payments-canada-4484163460) | Payments Canada | Ontario, Canada | via twin 20-round harvest |
 | 2026-10-29 | [Senior Manager, Solution Architect](https://ca.linkedin.com/jobs/view/senior-manager-solution-architect-at-mackenzie-investments-4476920356) | Mackenzie Investments | Greater Toronto Area, Canada | via twin 20-round harvest |
-| 2026-10-29 | [Senior Manager, Salesforce Engineering](https://ca.linkedin.com/jobs/view/senior-manager-salesforce-engineering-at-scotiabank-4475490374) | Scotiabank | Toronto, Ontario, Canada | via twin 20-round harvest |
 | 2026-10-29 | [Senior Manager, Revenue Operations](https://ca.linkedin.com/jobs/view/senior-manager-revenue-operations-at-euna-solutions-4459609824) | Euna Solutions | Greater Toronto Area, Canada | via twin 20-round harvest |
 | 2026-10-29 | [Senior Growth Engineer](https://ca.linkedin.com/jobs/view/senior-growth-engineer-at-engine-4468352544) | Engine | Toronto, Ontario, Canada | via twin 20-round harvest |
 | 2026-10-29 | [Senior Analyst, Campaign Delivery](https://ca.linkedin.com/jobs/view/senior-analyst-campaign-delivery-at-bmo-4485205156) | BMO | Toronto, Ontario, Canada | via twin 20-round harvest |

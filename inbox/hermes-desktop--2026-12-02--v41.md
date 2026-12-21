@@ -6,4 +6,3 @@ Rows absent from jobs.json by title+company; each carries a real parsed posting 
 | Posted | Role | Company | Location | URL |
 |---|---|---|---|---|
 | 2026-11-30 | Salesforce Developer- Enhance & Operate | Slalom | Greater Vancouver Metropolitan Area, Canada | https://ca.linkedin.com/jobs/view/salesforce-developer-enhance-operate-at-slalom-4409358117 |
-| 2026-11-20 | Sr Salesforce Developer | Euna Solutions | Oakville, Ontario, Canada | https://ca.linkedin.com/jobs/view/sr-salesforce-developer-at-euna-solutions-4492752341 |
