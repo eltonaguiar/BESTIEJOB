@@ -115,7 +115,6 @@ rows: 380
 | 2026-10-30 | Salesforce Solution Engineer (Hybrid or Remote) | Traction Rec | Canada | https://www.adzuna.ca/details/5946997748?utm_medium=api&utm_source=54ce986e |
 | 2026-10-30 | Salesforce Solution Architect | Cognizant | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/salesforce-solution-architect-at-cognizant-4467116032 |
 | 2026-10-30 | Salesforce Platform Developer (R0014087) - Altus Group | Toronto preferred; remote with occasional office visits | Full-time | https://altusgroup.wd3.myworkdayjobs.com/AltusGroup/job/Toronto-Ontario/Salesforce-Platform-Developer_R0014087 |
-| 2026-10-30 | Salesforce Platform Developer | Altus Group | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/salesforce-platform-developer-at-altus-group-4483476940 |
 | 2026-10-30 | Salesforce Omnistudio Developer | Galent | Toronto, Ontario | https://www.adzuna.ca/details/5947169671 |
 | 2026-10-30 | Salesforce Functional Designer | Tamanna Technology | Toronto, Ontario | https://www.adzuna.ca/details/5947170188 |
 | 2026-10-30 | Salesforce FSC Developer (00070907531) - Cognizant | Canada: Toronto; hybrid | Full-time | https://careers.cognizant.com/ca-en/jobs/00070907531/salesforce-fsc-developer/ |

@@ -161,7 +161,6 @@ rows: 781
 | 2026-10-31 | ServiceNow Developer- 26-16925 | US Tech Solutions, Inc. | Ottawa, Ottawa region | https://www.adzuna.ca/details/5948016541?utm_medium=api&utm_source=54ce986e |
 | 2026-10-31 | ServiceNow Consultant / Developer | Artech LLC | Unionville, York region | https://www.adzuna.ca/details/5948006803?utm_medium=api&utm_source=54ce986e |
 | 2026-10-31 | ServiceNow Consultant - REMOTE | NTT DATA | Ottawa, Ottawa region | https://www.adzuna.ca/details/5948024837?utm_medium=api&utm_source=54ce986e |
-| 2026-10-31 | ServiceNow Business System Architect - CGI | Ontario | LinkedIn card 2026-10-31; employer posting not isolated | https://ca.linkedin.com/jobs/view/servicenow-business-system-architect-at-cgi-4475089095 |
 | 2026-10-31 | Senior Software Engineer (Golang, Microservices, DevOps) | VTRAC Consulting Corporation | Toronto, Ontario | https://www.adzuna.ca/details/5948276931?utm_medium=api&utm_source=54ce986e |
 | 2026-10-31 | Senior Software Engineer (Full-Stack) | Prophix | Toronto, Ontario | https://www.adzuna.ca/details/5948276872?utm_medium=api&utm_source=54ce986e |
 | 2026-10-31 | Senior Software Developer, Workday Integrations & Extend | Royal Bank of Canada | Toronto, Ontario | https://www.adzuna.ca/details/5947848969?utm_medium=api&utm_source=54ce986e |
@@ -375,7 +374,6 @@ rows: 781
 | 2026-10-30 | Salesforce Solution Architect | iA Financial Group (Industrial Alliance) | Quebec, Canada | https://ca.linkedin.com/jobs/view/salesforce-solution-architect-at-ia-financial-group-industrial-alliance-4485609700 |
 | 2026-10-30 | Salesforce Platform Developer (R0014087) - Altus Group | Toronto preferred; remote with occasional office visits | Full-time | https://altusgroup.wd3.myworkdayjobs.com/AltusGroup/job/Toronto-Ontario/Salesforce-Platform-Developer_R0014087 |
 | 2026-10-30 | Salesforce Platform Developer | Altus Group | Toronto, Ontario | https://altusgroup.wd3.myworkdayjobs.com/en-US/AltusGroup/job/Toronto-Ontario/Salesforce-Platform-Developer_R0014087 |
-| 2026-10-30 | Salesforce Platform Developer | Altus Group | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/salesforce-platform-developer-at-altus-group-4483476940 |
 | 2026-10-30 | Salesforce Omnistudio Developer | Galent | Toronto, Ontario | https://www.adzuna.ca/details/5947169671 |
 | 2026-10-30 | Salesforce Functional Designer | Tamanna Technology | Toronto, Ontario | https://www.adzuna.ca/details/5947170188 |
 | 2026-10-30 | Salesforce FSC Developer (00070907531) - Cognizant | Canada: Toronto; hybrid | Full-time | https://careers.cognizant.com/ca-en/jobs/00070907531/salesforce-fsc-developer/ |

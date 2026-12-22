@@ -28,7 +28,6 @@ rows: 194
 | 2026-11-01 | Lead Specialist, ServiceNow GRC Solution Architect, Deloitte Global Technology | Deloitte | Toronto, Ontario | https://www.adzuna.ca/details/5949971682?utm_medium=api&utm_source=54ce986e |
 | 2026-11-01 | Lead Specialist, ServiceNow CMDB Solution Architect, Deloitte Global Technology | Deloitte | Toronto, Ontario | https://www.adzuna.ca/details/5949971672?utm_medium=api&utm_source=54ce986e |
 | 2026-10-31 | Software Engineer Salesforce Marketing Cloud | Hour Consulting Corporation | Toronto, Ontario | https://www.adzuna.ca/details/5948027140?utm_medium=api&utm_source=54ce986e |
-| 2026-10-31 | ServiceNow Business System Architect - CGI | Canada: Ontario | Full-time | https://ca.linkedin.com/jobs/view/servicenow-business-system-architect-at-cgi-4475089095 |
 | 2026-10-31 | Senior Consultant, Artificial Intelligence - Now Assist - Deloitte | Canada: Toronto, ON | Full-time | https://ca.linkedin.com/jobs/view/senior-consultant-artificial-intelligence-now-assist-at-deloitte-4460501313 |
 | 2026-10-31 | Salesforce Developer | Epsilon Solutions LTD | Toronto, Ontario | https://www.adzuna.ca/details/5948021504?utm_medium=api&utm_source=54ce986e |
 | 2026-10-31 | Salesforce CPQ Lead Developer | Epsilon Solutions LTD | Caledon, Peel region | https://www.adzuna.ca/details/5947990936?utm_medium=api&utm_source=54ce986e |
