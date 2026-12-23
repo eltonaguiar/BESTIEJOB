@@ -1,28 +1,28 @@
 {
  "status": {
   "GC Jobs (federal)": {
-   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 30953B",
+   "status": "emploisfp-psjobs.cfp-psc.gc.ca: Timeout; www.canada.ca: http 200, 30951B",
    "raw": 0
   },
   "RemoteOK": {
-   "status": "http 200, 100 jobs",
+   "status": "http 200, 101 jobs",
    "raw": 0
   },
   "Remotive": {
-   "status": "http 200, 13 jobs",
-   "raw": 13
+   "status": "http 200, 12 jobs",
+   "raw": 12
   },
   "Himalayas": {
-   "status": "p0:20/125694, p1:20/125694, p2:20/125694, p3:20/125694, p4:20/125694",
+   "status": "p0:20/124777, p1:20/124767, p2:20/124777, p3:20/124777, p4:20/124777",
    "raw": 0
   },
   "Jobboom (QC)": {
-   "status": "http 403, 5960B; http 403, 5993B",
+   "status": "http 403, 5965B; http 403, 5997B",
    "raw": 0
   },
   "We Work Remotely": {
    "status": "http 200; http 200",
-   "raw": 1
+   "raw": 0
   },
   "Hacker News hiring": {
    "status": "thread 22665398, 0 SN comments",
@@ -33,7 +33,7 @@
    "raw": 0
   },
   "Careerjet CA": {
-   "status": "http 200; http 200",
+   "status": "Timeout; Timeout",
    "raw": 0
   },
   "Jobrapido CA": {
@@ -49,20 +49,11 @@
    "raw": 0
   },
   "_verify": {
-   "status": "liveness checked, 1 live",
-   "raw": 1
+   "status": "liveness checked, 0 live",
+   "raw": 0
   }
  },
- "dated": [
-  {
-   "title": "General Dynamics Information Technology: ServiceNow Developer",
-   "url": "https://weworkremotely.com/remote-jobs/general-dynamics-information-technology-servicenow-developer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-   "company": "",
-   "location": "Remote",
-   "posted": "2026-11-22",
-   "source": "We Work Remotely"
-  }
- ],
+ "dated": [],
  "undated": [],
  "dropped": [
   {
@@ -118,11 +109,6 @@
   {
    "source": "Remotive",
    "title": "Full-Stack Developer",
-   "why": "title filter"
-  },
-  {
-   "source": "Remotive",
-   "title": "Produktspezialist:in (German-speaking)",
    "why": "title filter"
   },
   {
