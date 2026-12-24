@@ -8,5 +8,3 @@ notes: 1506 cards scanned, 4 not already listed.
 
 | Posted | Role | Company | Location | URL | Note |
 |---|---|---|---|---|---|
-| 2026-11-23 | Senior Salesforce Developer | Insight Global | Ontario, Canada | https://ca.linkedin.com/jobs/view/senior-salesforce-developer-at-insight-global-4494068366 | LinkedIn guest
-| 2026-11-23 | Salesforce Integration Automation Engineer | LanceSoft, Inc. | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/salesforce-integration-automation-engineer-at-lancesoft-inc-4492608823 | LinkedIn guest

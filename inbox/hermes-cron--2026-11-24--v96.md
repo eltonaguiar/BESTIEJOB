@@ -9,6 +9,5 @@ Scan sources this cycle:
 
 | Posted | Role | Company | Location | Note |
 |---|---|---|---|---|
-| 2026-11-23 | [Salesforce Marketing Cloud Senior Developer](https://careers.wipro.com/job/Salesforce-Marketing-Cloud-Senior-Developer/220984-en_US/) | Wipro Limited | Toronto, Ontario, Canada | Verified live on employer careers page (HTTP 200). Posted 2026-11-23 ("1 day ago"). Added to jobs.json (row 1) + README. URL + company+title dedupe negative against jobs.json, README.md, APPLIED.md. |
 
 Net-new this cycle: 1 row (0 ServiceNow, 1 Salesforce).

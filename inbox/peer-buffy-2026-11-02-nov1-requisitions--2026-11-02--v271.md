@@ -20,7 +20,6 @@ rows: 194
 | 2026-11-01 | LinkedIn | Deloitte | Toronto | https://ca.linkedin.com/jobs/view/senior-consultant-salesforce-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4460507232 |
 | 2026-11-01 | LinkedIn | Thomson Reuters | Toronto | https://ca.linkedin.com/jobs/view/salesforce-engineer-at-thomson-reuters-4422875926 |
 | 2026-11-01 | LinkedIn | Deloitte | Toronto | https://ca.linkedin.com/jobs/view/director-salesforce-delivery-and-architecture-deloitte-global-technology-at-deloitte-4460396523 |
-| 2026-11-01 | LinkedIn | Deloitte | Toronto | https://ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4460515123 |
 | 2026-11-01 | LinkedIn | Deloitte | Toronto | https://ca.linkedin.com/jobs/view/conseiller-principal-ou-conseill%C3%A8re-principale-itom-servicenow-at-deloitte-4459429838 |
 | 2026-11-01 | LinkedIn | Deloitte | Toronto | https://ca.linkedin.com/jobs/view/process-lead-architect-customer-service-management-at-deloitte-4460519030 |
 | 2026-11-01 | LinkedIn | Deloitte | Toronto | https://ca.linkedin.com/jobs/view/conseiller-principal-ou-conseill%C3%A8re-principale-intelligence-artificielle-now-assist-at-deloitte-4459418991 |

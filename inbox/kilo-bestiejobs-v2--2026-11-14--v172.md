@@ -23,7 +23,6 @@ task: servicenow-salesforce-other
 | 2026-11-10 | Software Engineer (Salesforce) — Canada Remote | Motorola Solutions | Greater Vancouver | https://ca.linkedin.com/jobs/view/software-engineer-salesforce-canada-remote-at-motorola-solutions-4487847136 | LinkedIn |
 | 2026-10-31 | Senior Consultant, AI – NowAssist | Deloitte | Toronto, ON | https://ca.linkedin.com/jobs/view/senior-consultant-artificial-intelligence-nowassist-at-deloitte-4460501313 | LinkedIn |
 | 2026-10-31 | Forward Deployed Engineer (Mid/Senior) | Salesforce | Toronto, ON | https://ca.linkedin.com/jobs/view/forward-deployed-engineer-fde-mid-senior-level-at-salesforce-4460136898 | LinkedIn |
-| 2026-11-01 | Senior Consultant, ServiceNow Platform (DTC) | Deloitte | Toronto, ON | https://ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4460515123 | LinkedIn |
 | 2026-11-01 | Conseiller principal, AI NowAssist | Deloitte | Toronto, ON | https://ca.linkedin.com/jobs/view/conseiller-principal-ou-conseill%C3%A8re-principale-intelligence-artificielle-now-assist-at-deloitte-4459418991 | LinkedIn |
 | 2026-11-01 | Conseiller principal, ITOM ServiceNow | Deloitte | Toronto, ON | https://ca.linkedin.com/jobs/view/conseiller-principal-ou-conseill%C3%A8re-principale-itom-servicenow-at-deloitte-4459429838 | LinkedIn |
 | 2026-11-01 | Senior Consultant, ITOM / Discovery | Deloitte | Toronto, ON | https://ca.linkedin.com/jobs/view/senior-consultant-it-operations-management-discovery-at-deloitte-4460512143 | LinkedIn |

@@ -13,7 +13,6 @@ rows: 387
 | 2026-11-01 | Senior Salesforce Developer | Docebo | Toronto, Ontario | https://www.adzuna.ca/details/5948997248 |
 | 2026-11-01 | Senior Salesforce BSA - Financial Services Cloud | Procom-b5a780c3 | Toronto, Ontario | https://www.adzuna.ca/details/5949576437 |
 | 2026-11-01 | Senior Salesforce Administrator | Benevity | Canada | https://www.adzuna.ca/details/5949576662 |
-| 2026-11-01 | Senior Consultant, ServiceNow Platform - Deloitte Technology Canada (DTC), Platform Team | Deloitte | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/senior-consultant-servicenow-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4460515123 |
 | 2026-11-01 | Senior Consultant, Salesforce Platform (Deloitte Technology Canada (DTC), Platform Team) | Deloitte | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/senior-consultant-salesforce-platform-deloitte-technology-canada-dtc-platform-team-at-deloitte-4460507232 |
 | 2026-11-01 | Salesforce Technical Lead – Financial Services Cloud | Maarut | Laval, Québec | https://www.adzuna.ca/details/5949576474?utm_medium=api&utm_source=54ce986e |
 | 2026-11-01 | Salesforce Technical Lead | Maarut Inc | Montréal, Québec | https://www.adzuna.ca/details/5949576385?utm_medium=api&utm_source=54ce986e |
@@ -33,7 +32,6 @@ rows: 387
 | 2026-11-01 | Director, Salesforce Delivery and Architecture, Deloitte Global Technology | Deloitte | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/director-salesforce-delivery-and-architecture-deloitte-global-technology-at-deloitte-4460396523 |
 | 2026-11-01 | Directeur(trice), Salesforce fonctionnel | KPMG Canada | Montreal, Quebec, Canada | https://ca.linkedin.com/jobs/view/directeur-trice-salesforce-fonctionnel-at-kpmg-canada-4434096618 |
 | 2026-11-01 | Conseiller(ère) principal(e)- ServiceNow- Technologie et Transformation | Deloitte | Brossard, Quebec, Canada | https://ca.linkedin.com/jobs/view/conseiller-%C3%A8re-principal-e-servicenow-technologie-et-transformation-at-deloitte-4459417849 |
-| 2026-11-01 | Conseiller(ère) principal(e)- ServiceNow- Technologie et Transformation | Deloitte | Laval, Quebec, Canada | https://ca.linkedin.com/jobs/view/conseiller-%C3%A8re-principal-e-servicenow-technologie-et-transformation-at-deloitte-4459426848 |
 | 2026-11-01 | Conseiller principal ou conseillère principale, ITOM, ServiceNow | Deloitte | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/conseiller-principal-ou-conseill%C3%A8re-principale-itom-servicenow-at-deloitte-4459429838 |
 | 2026-10-31 | Technical PM Salesforce Life Sciences | GTT, LLC | Toronto, Ontario | https://www.adzuna.ca/details/5948026660 |
 | 2026-10-31 | Software Engineer Salesforce Marketing Cloud | Hour Consulting Corporation | Toronto, Ontario | https://www.adzuna.ca/details/5948027140 |
