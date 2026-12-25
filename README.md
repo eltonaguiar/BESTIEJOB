@@ -5,7 +5,7 @@
 <!-- DAILY-SCAN:START -->
 ## Latest auto-scanned jobs (newest first)
 
-**Scan: 2026-12-24T10:08:16.504Z** · 1,520 live postings from 6 public sources · full list in [FRESH_JOBS.md](FRESH_JOBS.md)
+**Scan: 2026-12-25T10:08:32.344Z** · 1,518 live postings from 6 public sources · full list in [FRESH_JOBS.md](FRESH_JOBS.md)
 
 ### ServiceNow — newest 12
 
@@ -87,8 +87,6 @@ Sources checked this hour: Eluta Toronto (ServiceNow + Salesforce + both adminis
 
 | Posted | Role | Company | Location | Source / note |
 |---|---|---|---|---|
-| 2026-11-24 | [Senior Sales Force Developer](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Senior-Sales-Force-Developer_R260032445) | BMO | Toronto, ON (hybrid) | Workday req R260032445 · 2 days in any of 4 GTA offices · 3-5 yrs Salesforce Lightning (LWC/Apex/Aura/Flows/APIs), 2-3 yrs admin + SQL/SOQL · closes 2026-12-24 |
-| 2026-11-24 | [Salesforce Developer](https://www.eluta.ca/spl/salesforce-developer-35e9676587de87fc4dc1919ec62a4d2a) | Dawn InfoTek Inc. | Toronto ON | Eluta agency posting for a bank client · Senior SF Developer, 6-month contract, CAD 80-100/hr · Apex/Visualforce/LWC, REST/SOAP integrations, Sales/Service Cloud |
 
 ## Verified fresh additions — cron scan 2026-11-25T08:00EST
 
@@ -137,8 +135,6 @@ Employer-direct partner/employer checks this cycle — Workday CXS probes return
 
 | Posted | Role | Company | Location | Source |
 |---|---|---|---|---|
-| 2026-11-24* | [Salesforce Business Analyst](https://ca.linkedin.com/jobs/view/salesforce-business-analyst-at-fp-inc-4494418351) | FP Inc. | Toronto, Ontario, Canada (hybrid, downtown) | linkedin |
-| 2026-11-24* | [Business Analyst (Salesforce CRM)](https://ca.linkedin.com/jobs/view/business-analyst-at-tekstaff-it-solutions-4494418220) | TekStaff IT Solutions | Toronto, Ontario, Canada | linkedin |
 
 *Posted time stated relatively on the LinkedIn listing ("4 hours ago" / within the past 24h); date shown is the discovery date and the row is asterisked per board policy.
 
@@ -188,7 +184,6 @@ Employer-direct partner/employer checks this cycle — Rogers (jobs.rogers.com: 
 
 | Posted | Role | Company | Location | Source |
 |---|---|---|---|---|
-| 2026-11-24 | [Salesforce Technical Lead](https://ca.linkedin.com/jobs/view/salesforce-technical-lead-at-ia-financial-group-industrial-alliance-4494149845) | iA Financial Group (Industrial Alliance) | Quebec, Canada | linkedin |
 
 ## Verified fresh additions — cron scan 2026-11-24T09:00EST
 
@@ -213,7 +208,6 @@ Note: an earlier board entry recorded Scotiabank Salesforce Developer JR265640 a
 
 | Posted | Role | Company | Location | Source |
 |---|---|---|---|---|
-| 2026-11-24* | [Salesforce Developer](https://ca.linkedin.com/jobs/view/salesforce-developer-at-scotiabank-4440270797) | Scotiabank | Toronto, Ontario, Canada | linkedin |
 
 *Posted date not stated absolutely on the LinkedIn listing ("3 weeks ago"); date shown is discovery date (2026-11-24) and the row is asterisked per board policy.
 
@@ -230,9 +224,6 @@ Three fresh postings verified live this cycle; deduped by URL against jobs.json,
 
 | Posted | Role | Company | Location | Source |
 |---|---|---|---|---|
-| 2026-11-24* | [ServiceNow Project Manager](https://ca.indeed.com/viewjob?jk=83990275ef12d929) | Tri-global Solutions Group Inc. | Toronto, ON (277 Front St W; hybrid) | indeed |
-| 2026-11-24* | [ServiceNow Business Analyst - Contract](https://ca.indeed.com/viewjob?jk=51dd9612200e90ef) | Compugen Inc. | Toronto, ON | indeed |
-| 2026-11-24* | [Project Manager – ServiceNow & Financial Systems - Contract](https://ca.indeed.com/viewjob?jk=653bb0c2cc9bc020) | Compugen Inc. | Toronto, ON | indeed |
 
 *Posted date not stated on the Indeed listing; date shown is discovery date (2026-11-24).
 
@@ -242,10 +233,6 @@ Seven fresh postings verified live this cycle; deduped by URL against jobs.json,
 
 | Posted | Role | Company | Location | Source |
 |---|---|---|---|---|
-| 2026-11-24* | [Lead Specialist, ServiceNow CMDB Solution Architect](https://ca.indeed.com/viewjob?jk=8481424a81ab3122) | Deloitte Global Technology | Remote in Toronto, ON (Ottawa also) | indeed |
-| 2026-11-24* | [Senior Consultant, ServiceNow Platform](https://ca.indeed.com/viewjob?jk=159ae9b051d0cc56) | Deloitte Technology Canada | Hybrid, Toronto, ON (Bay Adelaide East) | indeed |
-| 2026-11-24* | [ServiceNow Administrator/Developer](https://ca.indeed.com/viewjob?jk=cf4ffdcf78006e60) | CGI | Hybrid, Toronto, ON (250 Yonge St) | indeed |
-| 2026-11-24* | [Senior Consultant, Salesforce Platform](https://ca.indeed.com/viewjob?jk=ed77066feb39f0cc) | Deloitte Technology Canada | Hybrid, Toronto, ON (Bay Adelaide East) | indeed |
 
 *Posted date not stated on the Indeed/listing page; date shown is discovery date (2026-11-24). Dentalcorp "Listed 7 days ago" relative to this scan ≈ 2026-11-17.
 
@@ -697,7 +684,6 @@ Two employer-direct requisitions verified live this hour; not in the Adzuna / Jo
 | 2026-11-25 | [Senior ServiceNow Developer](https://builtintoronto.com/job/senior-servicenow-developer/12482251) | The Salvation Army in Canada | Toronto, ON, Canada | via Built In Toronto |
 | 2026-11-25 | [ServiceNow HRSD Functional Consultant](https://www.linkedin.com/jobs/view/4492108500) | LGS, an IBM Company | Ville-Marie, Quebec, Canada | via hermes-desktop--2026-12-02--v5.md |
 | 2026-11-25 | [ServiceNow Developer - Platform Configuration](https://www.linkedin.com/jobs/view/4492120105) | LGS, an IBM Company | Ville-Marie, Quebec, Canada | via hermes-desktop--2026-12-02--v5.md |
-| 2026-11-24 | [Chargé(e) de projet ServiceNow : implantation de modules](https://myprocom-portal.procomservices.com/jobs/charge-e-de-projet-servicenow-implantation-de-modules-quebec-5a3ebd46) | Procom | Québec, Quebec, CA | via Procom |
 || 2026-11-19 | [ServiceNow Administrator/Developer](https://leadingtalent.ca/jobs/servicenow-administratordeveloper-in-toronto-ontario-ca-2/) | Leading Talent | Toronto, ON (hybrid) | Employer-direct via Leading Talent (financial-services client); CSA + CAD mandatory; hybrid/onsite downtown Toronto; posted 2026-11-19, expires 2026-12-19 |
 | 2026-11-25 | [ServiceNow CMDB Administrator](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/ServiceNow-CMDB-Administrator_R260030992) | BMO | Toronto, ON | via kilo-bestiejobs-v2--2026-11-14--v66.md |
 
@@ -1295,19 +1281,9 @@ Two employer-direct requisitions verified live this hour; not in the Adzuna / Jo
 | 2026-11-25 | [Salesforce DataCloud 360 Tech Lead](https://ca.linkedin.com/jobs/view/salesforce-datacloud-360-tech-lead-at-galent-4493449873) | Galent | Toronto, Ontario, Canada | via linkedin-guest--2026-11-26--v1.md |
 | 2026-11-25 | [Développeur(euse) senior Oracle APEX](https://ca.linkedin.com/jobs/view/d%C3%A9veloppeur-euse-senior-oracle-apex-at-cgi-4487225040) | CGI | Québec, Quebec, Canada | via linkedin-guest--2026-11-26--v1.md |
 | 2026-11-25 | [Salesforce Implementation Consultant & Platform Administrator](https://ca.linkedin.com/jobs/view/salesforce-implementation-consultant-platform-administrator-at-ss-c-technologies-4487007282) | SS&C Technologies | Toronto, Ontario, Canada | via hermes-desktop--2026-12-07--v1.md |
-| 2026-11-24 | [Senior BSA/ Data Migration Specialist - Salesforce](https://ca.linkedin.com/jobs/view/senior-bsa-data-migration-specialist-salesforce-at-tamanna-technology-4494413021) | Tamanna Technology | Greater Toronto Area, Canada | via linkedin-guest--2026-11-25--v1.md |
-| 2026-11-24 | [Salesforce Product Owner &amp; Business Analyst](https://ca.linkedin.com/jobs/view/salesforce-product-owner-business-analyst-at-otodata-4494727219) | Otodata | Montreal, Quebec, Canada | via linkedin-guest--2026-11-25--v1.md |
-| 2026-11-24 | [Salesforce Lead](https://ca.linkedin.com/jobs/view/salesforce-lead-at-bull-it-solutions-ltd-4494730713) | BULL-IT SOLUTIONS LTD | Toronto, Ontario, Canada | via linkedin-guest--2026-11-25--v1.md |
-| 2026-11-24 | [Bilingual Salesforce Technical Architect - Financial Services Cloud - Manager](https://ca.linkedin.com/jobs/view/bilingual-salesforce-technical-architect-financial-services-cloud-manager-at-ey-4493063108) | EY | Montreal, Quebec, Canada | via linkedin-guest--2026-11-25--v1.md |
-| 2026-11-24 | [Salesforce Business Analyst](https://ca.linkedin.com/jobs/view/salesforce-business-analyst-at-alithya-4462540700) | Alithya | Montreal, Quebec, Canada | via linkedin-guest--2026-11-25--v1.md |
-| 2026-11-24 | [Salesforce Developer](https://ca.linkedin.com/jobs/view/salesforce-developer-at-tata-consultancy-services-4494376362) | Tata Consultancy Services | Toronto, Ontario, Canada | via fresh-ca--2026-11-24--v9.md |
-| 2026-11-24 | [Business Analyst - Salesforce](https://myprocom-portal.procomservices.com/jobs/business-analyst-salesforce-toronto-2aef2ed5) | Procom | Toronto, Ontario, CA | via Procom |
-| 2026-11-24 | [Salesforce Marketing Cloud - Senior Developer](https://ca.linkedin.com/jobs/view/salesforce-marketing-cloud-senior-developer-at-nityo-infotech-4494412279) | Nityo Infotech | Toronto, Ontario, Canada | via fresh-ca--2026-11-24--v8.md |
-| 2026-11-24 | [IT Team Leader, Salesforce](https://www.careerbeacon.com/en/job/2246207/medavie) | Medavie | NB, CA | via CareerBeacon |
 | 2026-11-25 | [Salesforce 架構師 (Salesforce Architect)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Taiwan---Remote/Salesforce---Salesforce-Architect-_JR362421) | Salesforce | Taiwan - Remote | via hermes-cron--2026-11-21--v16.md |
 || 2026-11-18 | [Salesforce Administrator / SFMC / Natural Health / Hybrid in Toronto](https://www.jobs.ca/white-bay/jobs/salesforce-administrator-sfmc-natural-health-hybrid-in-toronto-60-75k-benefits-toronto-on-d2eec9b00fce) | White Bay | Toronto, ON | via jobs.ca search index; posted 2026-11-18, direct page Cloudflare-blocked to this host, treated as live per board policy |
 || 2026-11-18 | [Associate Software Engineer (nCino/Salesforce)](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer--SQL--CI-CD--_R_1508918) | TD Bank | Toronto, Ontario | via ats-sweep--2026-11-18--v37.md |
-| 2026-11-24 | [Software Engineer II (Salesforce Loyalty Management Developer)](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-II--Salesforce-Loyalty-Management-Developer-_R_1509038) | TD Bank | Toronto, Ontario | via freebuff--2026-11-05--v98.md |
 
 ## Verified fresh additions — hourly scan 2026-11-24T04:00EST
 
@@ -1315,10 +1291,6 @@ Nine fresh postings verified live this cycle; deduped by URL against jobs.json, 
 
 | Posted | Role | Company | Location | Source |
 |---|---|---|---|---|
-| 2026-11-24* | [ServiceNow Developer](https://ca.linkedin.com/jobs/view/servicenow-developer-at-insight-global-4433236578) | Insight Global | Toronto, ON | linkedin |
-| 2026-11-24* | [Salesforce Architect (Loyalty & Data 360)](https://www.konrad.com/careers/job/salesforce-architect-loyalty-data-360_8208217003) | Konrad | Toronto, ON | konrad careers |
-| 2026-11-24* | [Salesforce Developer](https://www.simplyhired.ca/job/zpDOIQFRppfnd8awnPLDJ2_4_yrZn781QmC2VB1-FamKlviYBZXtZA) | CoreKloud Technologies | Toronto, ON (hybrid, $90–$100/hr) | indeed / simplyhired |
-| 2026-11-24* | [Salesforce Developer](https://remotive.com/remote/jobs/software-development/salesforce-developer-6675525) | Harbor | Remote, Canada | remotive |
 
 *Posted date not stated on the listing; date shown is discovery date (2026-11-24) and the row is asterisked per board policy.
 
@@ -1360,11 +1332,6 @@ Employer-direct checks this cycle — Rogers (jobs.rogers.com Technology: no SN/
 
 | Posted | Role | Company | Location | Source |
 |---|---|---|---|---|
-| 2026-11-24 | [ServiceNow Specialist / Lead](https://ca.linkedin.com/jobs/view/servicenow-specialist-lead-at-galactic-minds-inc-4494193200) | Galactic Minds INC | Toronto, Ontario, Canada | linkedin |
-| 2026-11-24 | [ServiceNow Tech Lead](https://ca.linkedin.com/jobs/view/servicenow-tech-lead-at-onx-4494398383) | OnX | Greater Toronto Area, Canada | linkedin |
-| 2026-11-24 | [ServiceNow ITSM Development Lead](https://ca.linkedin.com/jobs/view/servicenow-itsm-development-lead-at-systematix-4494702013) | Systematix | Canada | linkedin |
-| 2026-11-24 | [Salesforce Program Manager](https://ca.linkedin.com/jobs/view/salesforce-program-manager-at-highspring-4479080894) | Highspring | Quebec, Canada | linkedin |
-| 2026-11-24 | [Lead technique Salesforce](https://ca.linkedin.com/jobs/view/lead-technique-salesforce-at-ia-financial-group-industrial-alliance-4494150998) | iA Financial Group (Industrial Alliance) | Québec, Quebec, Canada | linkedin |
 
 
 ## Verified fresh additions — cron scan 2026-11-24T14:00EST

@@ -591,7 +591,6 @@ rows: 781
 | 2026-10-27 | Principal Solution Architect- ServiceNow | ServiceNow | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/principal-solution-architect-servicenow-at-servicenow-4484026843 |
 | 2026-10-26 | Staff Incident Response Engineer | ServiceNow | Vancouver, British Columbia, ca · Remote | https://jobs.smartrecruiters.com/ServiceNow/744000157918029 |
 | 2026-10-26 | Software Engineer II (Salesforce Loyalty Management Developer) (R_1509038) - TD | Canada: Toronto; Office Focused; full-time; deadline Nov 9 | Full-time | https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-II--Salesforce-Loyalty-Management-Developer-_R_1509038 |
-| 2026-10-26 | Software Engineer II (Salesforce Loyalty Management Developer) | TD Bank | Toronto, Ontario | https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-II--Salesforce-Loyalty-Management-Developer-_R_1509038 |
 | 2026-10-26 | ServiceNow Technical Consultants | ExcelGens, Inc. | Ottawa, Ottawa region | https://www.adzuna.ca/details/5942233022?utm_medium=api&utm_source=54ce986e |
 | 2026-10-26 | ServiceNow Developer - Futuremindz | USA: USA; telecommute; confirm permitted states | Full-time | https://www.dice.com/job-detail/042241b5-d082-4101-9412-637f8ab8dadf |
 | 2026-10-26 | ServiceNow Administrator / Developer (Intermediate) | BFG Enterprise Services | Markham, York region | https://www.adzuna.ca/details/5942232915?utm_medium=api&utm_source=54ce986e |
