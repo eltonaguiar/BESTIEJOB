@@ -5,5 +5,3 @@ Auto-submitted by Hermes cron (2026-11-27). Rows merge via the hourly scan (dedu
 
 | Posted | Role | Company | Location | URL |
 |---|---|---|---|---|
-| 2026-11-26 | Senior ServiceNow Developer | The Salvation Army in Canada | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/senior-servicenow-developer-at-the-salvation-army-in-canada-4494962342 |
-| 2026-11-26 | Senior ServiceNow Developer | The Salvation Army in Canada | Greater Toronto Area, Canada | https://ca.linkedin.com/jobs/view/senior-servicenow-developer-at-the-salvation-army-in-canada-4494664983 |

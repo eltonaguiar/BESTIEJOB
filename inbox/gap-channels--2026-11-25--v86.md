@@ -5,4 +5,3 @@ notes: Workday CXS / Job Bank Canada / Workable. Every row carries an absolute d
 
 | Posted | Role | Company | Location | Source |
 |---|---|---|---|---|
-| 2026-11-25 | [Senior ServiceNow Developer](https://salvationarmyca.wd3.myworkdayjobs.com/tsacb/job/Toronto-ON/Senior-ServiceNow-Developer_JR116039-1) | Salvation Army Canada | Toronto, ON | via workday |

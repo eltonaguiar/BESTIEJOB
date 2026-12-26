@@ -86,7 +86,6 @@ task: servicenow-salesforce-other
 | 2026-10-27 | Salesforce Technical Architect, AI & Agentforce | NeuraFlash | Remote Canada | https://job-boards.greenhouse.io/neuraflash/jobs/6218548004 | Greenhouse |
 | 2026-11-11 | Solution Architect, Salesforce Voice | NeuraFlash | Remote Canada | https://job-boards.greenhouse.io/neuraflash/jobs/5993680004 | Greenhouse |
 | 2026-10-27 | Sr. Developer, AI & Agentforce | NeuraFlash | Remote Canada | https://job-boards.greenhouse.io/neuraflash/jobs/6231605004 | Greenhouse |
-| 2026-11-12 | ServiceNow CMDB Administrator | BMO | Toronto, ON | https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/ServiceNow-CMDB-Administrator_R260030992 | Workday |
 | 2026-11-12 | ServiceNow Technology Lifecycle Analyst | BMO | Toronto, ON | https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/ServiceNow-Technology-Lifecycle-Analyst_R260030995 | Workday |
 | 2026-11-03 | ServiceNow SAM Administrator - ITAM | BMO | Toronto, ON | https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/ServiceNow--SAM-Administrator---ITAM_R260030096 | Workday |
 | 2026-11-04 | Senior Consultant, Product Delivery (Salesforce) | CIBC | Toronto, ON | https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Toronto-ON/Senior-Manager--Salesforce-Delivery_2621330 | Workday |
