@@ -1,7 +1,7 @@
 {
  "status": {
   "GC Jobs (federal)": {
-   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 30955B",
+   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 30954B",
    "raw": 0
   },
   "RemoteOK": {
@@ -9,15 +9,15 @@
    "raw": 0
   },
   "Remotive": {
-   "status": "http 200, 12 jobs",
-   "raw": 12
+   "status": "http 200, 11 jobs",
+   "raw": 11
   },
   "Himalayas": {
-   "status": "p0:20/125534, p1:20/125531, p2:20/125534, p3:20/125534, p4:20/125528",
+   "status": "p0:20/125253, p1:20/125253, p2:20/125253, p3:20/125253, p4:20/125253",
    "raw": 0
   },
   "Jobboom (QC)": {
-   "status": "http 403, 5963B; http 403, 5997B",
+   "status": "http 403, 5970B; http 403, 5999B",
    "raw": 0
   },
   "We Work Remotely": {
@@ -109,11 +109,6 @@
   {
    "source": "Remotive",
    "title": "Full-Stack Developer",
-   "why": "title filter"
-  },
-  {
-   "source": "Remotive",
-   "title": "WordPress Theme & Plugin Developer",
    "why": "title filter"
   }
  ]
