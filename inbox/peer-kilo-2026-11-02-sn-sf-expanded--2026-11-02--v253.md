@@ -113,7 +113,6 @@ rows: 387
 | 2026-10-30 | Senior ServiceNow Developer & Architect to support a modernization of a management capability for | S.i. Systems | Canada | https://www.adzuna.ca/details/5947169371?utm_medium=api&utm_source=54ce986e |
 | 2026-10-30 | Senior ServiceNow Developer | A3 Irving Energy Inc | New Brunswick, Canada | https://www.adzuna.ca/details/5947169087?utm_medium=api&utm_source=54ce986e |
 | 2026-10-30 | Senior Salesforce Developer | nesto | Canada | https://www.adzuna.ca/details/5947168836?utm_medium=api&utm_source=54ce986e |
-| 2026-10-30 | Senior Salesforce Developer | Docebo | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/senior-salesforce-developer-at-docebo-4485634522 |
 | 2026-10-30 | Salesforce Technical Lead - Financial Services Cloud | Maarut | Montréal, Québec | https://www.adzuna.ca/details/5947169594?utm_medium=api&utm_source=54ce986e |
 | 2026-10-30 | Salesforce Technical Architect | Jobgether | Canada | https://www.adzuna.ca/details/5946719401?utm_medium=api&utm_source=54ce986e |
 | 2026-10-30 | Salesforce Tech Lead (Canada-Remote) | CloudLabs Inc | Canada | https://www.adzuna.ca/details/5947169370?utm_medium=api&utm_source=54ce986e |

@@ -358,7 +358,6 @@ rows: 781
 | 2026-10-30 | Senior ServiceNow Developer | A3 Irving Energy Inc | New Brunswick, Canada | https://www.adzuna.ca/details/5947169087?utm_medium=api&utm_source=54ce986e |
 | 2026-10-30 | Senior Salesforce Technical Lead | Arkhya Tech Inc. | Canada | https://ca.linkedin.com/jobs/view/senior-salesforce-technical-lead-at-arkhya-tech-inc-4485357239 |
 | 2026-10-30 | Senior Salesforce Developer | nesto | Canada | https://www.adzuna.ca/details/5947168836?utm_medium=api&utm_source=54ce986e |
-| 2026-10-30 | Senior Salesforce Developer | Docebo | Toronto, Ontario, Canada | https://ca.linkedin.com/jobs/view/senior-salesforce-developer-at-docebo-4485634522 |
 | 2026-10-30 | Senior Oracle E-Business Suite (EBS) Developer | Cleo Consulting | Regent Park, City of Toronto | https://www.adzuna.ca/details/5947216749?utm_medium=api&utm_source=54ce986e |
 | 2026-10-30 | Senior Mulesoft Software Engineer | Manulife | Toronto, ON | https://www.adzuna.ca/details/5947169040 |
 | 2026-10-30 | Senior HR Workday Technology Analyst | Cim | Toronto, Ontario | https://www.adzuna.ca/details/5947169656?utm_medium=api&utm_source=54ce986e |

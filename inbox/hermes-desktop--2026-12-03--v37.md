@@ -9,10 +9,3 @@
 | 2026-11-30 | Manager, ServiceNow Technical Lead | KPMG Canada | Calgary, Alberta, Canada | https://www.linkedin.com/jobs/view/4453634041 |
 | 2026-11-27 | ServiceNow ITSM Technical Lead | Tata Consultancy Services | Toronto, Ontario, Canada | https://www.linkedin.com/jobs/view/4495044708 |
 | 2026-11-27 | Architecte de solutions (ServiceNow) | CGI | Sherbrooke, Quebec, Canada | https://www.linkedin.com/jobs/view/4434772040 |
-| 2026-11-26 | Sr Salesforce Developer | Euna Solutions | Oakville, Ontario, Canada | https://www.linkedin.com/jobs/view/4492752341 |
-| 2026-11-26 | Senior ServiceNow Developer | The Salvation Army in Canada | Toronto, Ontario, Canada | https://www.linkedin.com/jobs/view/4494962342 |
-| 2026-11-26 | Senior Salesforce Loyalty Developer | Konrad | Toronto, Ontario, Canada | https://www.linkedin.com/jobs/view/4491312520 |
-| 2026-11-26 | Salesforce Tech Lead (Remote) | Cognizant | Toronto, Ontario, Canada | https://www.linkedin.com/jobs/view/4492525247 |
-| 2026-11-26 | Salesforce Developer | Brunel | Quebec, Canada | https://www.linkedin.com/jobs/view/4483633994 |
-| 2026-11-26 | Salesforce Developer (Remote) | Cognizant | Toronto, Ontario, Canada | https://www.linkedin.com/jobs/view/4492842720 |
-| 2026-11-26 | ITSM Developer (SNOW) | Tata Consultancy Services | Toronto, Ontario, Canada | https://www.linkedin.com/jobs/view/4494956259 |
