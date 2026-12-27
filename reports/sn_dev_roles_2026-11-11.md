@@ -1,6 +1,6 @@
 # ServiceNow developer roles outside the current feeds
 
-Run: 2026-12-26 13:24 local. Term: `servicenow`.
+Run: 2026-12-27 13:24 local. Term: `servicenow`.
 
 Sources already feeding bestiejob (Job Bank, GoJobs, SmartRecruiters,
 Greenhouse, Lever, Ashby, Workday tenants, CareerBeacon, Dice, Procom,
@@ -13,8 +13,8 @@ Built In) are excluded by design.
 | GC Jobs (federal) | emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 30954B | 0 |
 | RemoteOK | http 200, 101 jobs | 0 |
 | Remotive | http 200, 11 jobs | 11 |
-| Himalayas | p0:20/125253, p1:20/125253, p2:20/125253, p3:20/125253, p4:20/125253 | 0 |
-| Jobboom (QC) | http 403, 5970B; http 403, 5999B | 0 |
+| Himalayas | p0:20/125832, p1:20/125832, p2:20/125832, p3:20/125832, p4:20/125832 | 0 |
+| Jobboom (QC) | http 403, 5986B; http 403, 6015B | 0 |
 | We Work Remotely | http 200; http 200 | 0 |
 | Hacker News hiring | thread 22665398, 0 SN comments | 0 |
 | Reddit r/servicenow | http 403 (blocked) | 0 |
