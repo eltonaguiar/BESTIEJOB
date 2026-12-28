@@ -1,6 +1,6 @@
 # ServiceNow developer roles outside the current feeds
 
-Run: 2026-12-27 13:24 local. Term: `servicenow`.
+Run: 2026-12-28 13:26 local. Term: `servicenow`.
 
 Sources already feeding bestiejob (Job Bank, GoJobs, SmartRecruiters,
 Greenhouse, Lever, Ashby, Workday tenants, CareerBeacon, Dice, Procom,
@@ -10,11 +10,11 @@ Built In) are excluded by design.
 
 | Source | Result | Raw hits |
 | --- | --- | --- |
-| GC Jobs (federal) | emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 30954B | 0 |
+| GC Jobs (federal) | emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 30953B | 0 |
 | RemoteOK | http 200, 101 jobs | 0 |
-| Remotive | http 200, 11 jobs | 11 |
-| Himalayas | p0:20/125832, p1:20/125832, p2:20/125832, p3:20/125832, p4:20/125832 | 0 |
-| Jobboom (QC) | http 403, 5986B; http 403, 6015B | 0 |
+| Remotive | http 200, 10 jobs | 10 |
+| Himalayas | crashed TypeError | 0 |
+| Jobboom (QC) | http 403, 5970B; http 403, 6002B | 0 |
 | We Work Remotely | http 200; http 200 | 0 |
 | Hacker News hiring | thread 22665398, 0 SN comments | 0 |
 | Reddit r/servicenow | http 403 (blocked) | 0 |
@@ -41,7 +41,6 @@ They are not eligible to become dated board rows.
 
 | Source | Title | Why |
 | --- | --- | --- |
-| Remotive | Senior React Full-stack Developer | title filter |
 | Remotive | Relentlessly Curious Payments Operations Specialist | title filter |
 | Remotive | Tech Lead Full-Stack Rails Engineer | title filter |
 | Remotive | Remote Office Assistant | title filter |

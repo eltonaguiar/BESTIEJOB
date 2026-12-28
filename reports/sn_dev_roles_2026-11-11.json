@@ -1,7 +1,7 @@
 {
  "status": {
   "GC Jobs (federal)": {
-   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 30954B",
+   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 30953B",
    "raw": 0
   },
   "RemoteOK": {
@@ -9,15 +9,15 @@
    "raw": 0
   },
   "Remotive": {
-   "status": "http 200, 11 jobs",
-   "raw": 11
+   "status": "http 200, 10 jobs",
+   "raw": 10
   },
   "Himalayas": {
-   "status": "p0:20/125832, p1:20/125832, p2:20/125832, p3:20/125832, p4:20/125832",
+   "status": "crashed TypeError",
    "raw": 0
   },
   "Jobboom (QC)": {
-   "status": "http 403, 5986B; http 403, 6015B",
+   "status": "http 403, 5970B; http 403, 6002B",
    "raw": 0
   },
   "We Work Remotely": {
@@ -56,11 +56,6 @@
  "dated": [],
  "undated": [],
  "dropped": [
-  {
-   "source": "Remotive",
-   "title": "Senior React Full-stack Developer",
-   "why": "title filter"
-  },
   {
    "source": "Remotive",
    "title": "Relentlessly Curious Payments Operations Specialist",
