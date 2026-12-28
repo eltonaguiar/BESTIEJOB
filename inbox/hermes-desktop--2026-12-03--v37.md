@@ -7,5 +7,3 @@
 | 2026-12-02 | Senior Consultant, ServiceNow Platform - Deloitte Technology Canada (DTC), Platform Team | Deloitte | Toronto, Ontario, Canada | https://www.linkedin.com/jobs/view/4496767711 |
 | 2026-12-02 | Senior Consultant, Salesforce Platform (Deloitte Technology Canada (DTC), Platform Team) | Deloitte | Kitchener, Ontario, Canada | https://www.linkedin.com/jobs/view/4496769509 |
 | 2026-11-30 | Manager, ServiceNow Technical Lead | KPMG Canada | Calgary, Alberta, Canada | https://www.linkedin.com/jobs/view/4453634041 |
-| 2026-11-27 | ServiceNow ITSM Technical Lead | Tata Consultancy Services | Toronto, Ontario, Canada | https://www.linkedin.com/jobs/view/4495044708 |
-| 2026-11-27 | Architecte de solutions (ServiceNow) | CGI | Sherbrooke, Quebec, Canada | https://www.linkedin.com/jobs/view/4434772040 |

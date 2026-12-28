@@ -13,4 +13,3 @@ notes: 2292 cards scanned, 6 not already listed.
 | 2026-11-28 | Security Analyst, GRC | West Fraser | Vancouver, British Columbia, Canada | https://ca.linkedin.com/jobs/view/security-analyst-grc-at-west-fraser-4488450865 | LinkedIn guest
 | 2026-11-28 | Business Analyst / Project Manager – Corporate Applications / Salesforce / Workday - FinTech - $120,000-$200,000 CAD + Bonus | Hunter Bond | Montreal, Quebec, Canada | https://ca.linkedin.com/jobs/view/business-analyst-project-manager-%E2%80%93-corporate-applications-salesforce-workday-fintech-%24120-000-%24200-000-cad-%2B-bonus-at-hunter-bond-4494257637 | LinkedIn guest
 | 2026-11-27 | Mulesoft Developer | Ket Software | Canada | https://ca.linkedin.com/jobs/view/mulesoft-developer-at-ket-software-4495305536 | LinkedIn guest
-| 2026-11-27 | Salesforce Developer | TEEMA | Canada | https://ca.linkedin.com/jobs/view/salesforce-developer-at-teema-4495303903 | LinkedIn guest

@@ -22,7 +22,6 @@ security-operations, and one Indeed row returned 401 with no readable body.
 | 2026-11-27 | [ServeiceNow Developer-PSDS](https://ca.linkedin.com/jobs/view/serveicenow-developer-psds-at-accion-labs-4493884979) | Accion Labs | Canada | LinkedIn, query "ServiceNow developer" |
 | 2026-11-26 | [Platform Architect](https://ca.linkedin.com/jobs/view/platform-architect-at-tata-consultancy-services-4495032427) | Tata Consultancy Services | Toronto, ON | LinkedIn, body confirms ServiceNow |
 | 2026-11-18 | [Access Management Automation Analyst - Information Technologies](https://ca.linkedin.com/jobs/view/access-management-automation-analyst-information-technologies-at-university-of-calgary-4491535560) | University of Calgary | Calgary, AB | LinkedIn, body confirms ServiceNow |
-| 2026-11-27 | [ServiceNow Developer](https://ca.linkedin.com/jobs/view/servicenow-developer-at-tekstaff-it-solutions-4495855206) | TekStaff IT Solutions | Toronto, ON | LinkedIn, query "ServiceNow developer" |
 
 Note on the first row: the "ServeiceNow" spelling is the posting's own typo, kept verbatim
 rather than corrected, so it stays matchable against the source.
