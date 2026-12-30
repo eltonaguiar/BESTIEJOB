@@ -1,7 +1,7 @@
 {
  "status": {
   "GC Jobs (federal)": {
-   "status": "emploisfp-psjobs.cfp-psc.gc.ca: http 404, 4490B; www.canada.ca: http 200, 30953B",
+   "status": "emploisfp-psjobs.cfp-psc.gc.ca: Timeout; www.canada.ca: http 200, 30953B",
    "raw": 0
   },
   "RemoteOK": {
@@ -13,11 +13,11 @@
    "raw": 10
   },
   "Himalayas": {
-   "status": "p0:20/123144, p1:20/123139, p2:20/123144, p3:20/123144, p4:20/123144",
+   "status": "p0:20/123866, p1:20/123896, p2:20/123866, p3:20/123866, p4:20/123866",
    "raw": 0
   },
   "Jobboom (QC)": {
-   "status": "http 403, 5983B; http 403, 6012B",
+   "status": "http 403, 5967B; http 403, 5998B",
    "raw": 0
   },
   "We Work Remotely": {
@@ -33,7 +33,7 @@
    "raw": 0
   },
   "Careerjet CA": {
-   "status": "http 200; http 200",
+   "status": "Timeout; Timeout",
    "raw": 0
   },
   "Jobrapido CA": {
