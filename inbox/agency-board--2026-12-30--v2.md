@@ -1,3 +1,4 @@
+<!-- merged 2026-12-31T094627Z: +2 new, 0 duplicate, version 2 -->
 # Agency boards scan — 2026-12-30
 
 | Posted | Role | Company | Location | Note |
