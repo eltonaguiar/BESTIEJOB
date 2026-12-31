@@ -36,8 +36,6 @@ rows: 311
 | 2026-10-31 | Salesforce QA | Q1 Technologies, Inc | Toronto, Ontario | https://www.adzuna.ca/details/5948023740?utm_medium=api&utm_source=54ce986e |
 | 2026-10-31 | Salesforce QA | Epsilon Solutions LTD | Mississauga, Peel region | https://www.adzuna.ca/details/5947996642?utm_medium=api&utm_source=54ce986e |
 | 2026-10-31 | Salesforce Platform Developer | Altus Group | Toronto, Ontario | https://altusgroup.wd3.myworkdayjobs.com/en-US/AltusGroup/job/Toronto-Ontario/Salesforce-Platform-Developer_R0014087 |
-| 2026-10-31 | Salesforce Developer- Enhance & Operate | Slalom | Greater Toronto Area, Canada | https://ca.linkedin.com/jobs/view/salesforce-developer-enhance-operate-at-slalom-4409341991 |
-| 2026-10-31 | Salesforce Developer- Enhance & Operate | Slalom | Greater Vancouver Metropolitan Area | https://ca.linkedin.com/jobs/view/salesforce-developer-enhance-operate-at-slalom-4409358117 |
 | 2026-10-31 | Salesforce Developer | Epsilon Solutions LTD | Toronto, Ontario | https://www.adzuna.ca/details/5948024454?utm_medium=api&utm_source=54ce986e |
 | 2026-10-31 | Salesforce Developer | Macpower Digital Assets Edge Private Limited | Calgary, Calgary region | https://www.adzuna.ca/details/5948023880?utm_medium=api&utm_source=54ce986e |
 | 2026-10-31 | Salesforce Developer | Epsilon Solutions LTD | Toronto, Ontario | https://www.adzuna.ca/details/5947991002?utm_medium=api&utm_source=54ce986e |

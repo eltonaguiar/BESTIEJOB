@@ -9,7 +9,6 @@ rows: 166
 |---|---|---|---|---|
 | 2026-11-06 | HiringCafe | Senior Salesforce Engineer | Canadian Cancer Society | https://hiringcafe.com/job/senior-salesforce-engineer-canadian-cancer-society-toronto-ontario-e440n9vnupotdd3i |
 | 2026-10-31 | O4U job board | Scotiabank | Toronto, ON | https://careers.outforundergrad.org/companies/scotiabank/jobs/98616810-manager-identity-lifecycle-management |
-| 2026-10-31 | LinkedIn | Slalom | Greater Toronto Area | https://ca.linkedin.com/jobs/view/salesforce-developer-enhance-operate-at-slalom-4409341991 |
 | 2026-10-31 | Adzuna 5948277202 | Optovia | Ottawa | https://www.adzuna.ca/details/5948277202 |
 | 2026-10-31 | Adzuna 5948277039 | Maarut | Montréal, Québec | https://www.adzuna.ca/details/5948277039 |
 | 2026-10-31 | Adzuna 5948276995 | Jobgether | Canada, remote | https://www.adzuna.ca/details/5948276995 |

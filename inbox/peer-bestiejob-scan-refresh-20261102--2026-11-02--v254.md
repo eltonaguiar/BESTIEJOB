@@ -200,8 +200,6 @@ rows: 781
 | 2026-10-31 | Salesforce Functional Lead | Epsilon Solutions LTD | Toronto, Ontario | https://www.adzuna.ca/details/5948023559?utm_medium=api&utm_source=54ce986e |
 | 2026-10-31 | Salesforce Functional Analyst | Epsilon Solutions LTD | Toronto, Ontario | https://www.adzuna.ca/details/5948011834?utm_medium=api&utm_source=54ce986e |
 | 2026-10-31 | Salesforce Devops Lead | ATB Financial | Edmonton, Alberta, Canada | https://ca.linkedin.com/jobs/view/salesforce-devops-lead-at-atb-financial-4485306213 |
-| 2026-10-31 | Salesforce Developer- Enhance & Operate | Slalom | Greater Toronto Area, Canada | https://ca.linkedin.com/jobs/view/salesforce-developer-enhance-operate-at-slalom-4409341991 |
-| 2026-10-31 | Salesforce Developer- Enhance & Operate | Slalom | Greater Vancouver Metropolitan Area | https://ca.linkedin.com/jobs/view/salesforce-developer-enhance-operate-at-slalom-4409358117 |
 | 2026-10-31 | Salesforce Developer | Epsilon Solutions LTD | Toronto, Ontario | https://www.adzuna.ca/details/5948024454 |
 | 2026-10-31 | Salesforce Developer | Macpower Digital Assets Edge Private Limited | Calgary, Calgary region | https://www.adzuna.ca/details/5948023880?utm_medium=api&utm_source=54ce986e |
 | 2026-10-31 | Salesforce Developer | Epsilon Solutions LTD | Toronto, Ontario | https://www.adzuna.ca/details/5948021504 |

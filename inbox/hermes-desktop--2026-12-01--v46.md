@@ -5,4 +5,3 @@ ServiceNow Canada search: redirect wall (no cards). Salesforce Canada: 30 cards 
 
 | Posted | Role | Company | Location | URL |
 | 2026-11-30 | Solution Architect - (Healthcare/Life Sciences or Financial Services) | Salesforce | Toronto, Ontario, Canada | https://www.linkedin.com/jobs/view/4457034728 |
-| 2026-11-30 | Solution Architect - (Healthcare/Life Sciences or Financial Services) | Salesforce | Montreal, Quebec, Canada | https://www.linkedin.com/jobs/view/4457052560 |
