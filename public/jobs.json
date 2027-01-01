@@ -17,7 +17,7 @@
     "dateFilter": "month",
     "scrapedAt": "2026-12-31T10:08:03.971Z",
     "generatedAt": "2026-12-31T10:08:03.971Z",
-    "total": 1416,
+    "total": 1417,
     "newThisScan": 347,
     "retainedFromPrevious": 1057,
     "sources": {
@@ -540,6 +540,23 @@
       "workArrangement": "unknown",
       "tags": [
         "salesforce"
+      ]
+    },
+    {
+      "id": "readme:dice.com/job-detail/22de506e-4dbe-44ad-8c3e-16d02ff7220a",
+      "source": "readme",
+      "company": "Dice",
+      "title": "ServiceNow Developer - Specialized Developer – Expert - Spectra Group - Hybrid in Toronto, ON, CA",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.dice.com/job-detail/22de506e-4dbe-44ad-8c3e-16d02ff7220a",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-30T12:00:00.000Z",
+      "scrapedAt": "2027-01-01T09:45:29.290Z",
+      "excerpt": "via Dice",
+      "workArrangement": "hybrid",
+      "tags": [
+        "servicenow"
       ]
     },
     {
