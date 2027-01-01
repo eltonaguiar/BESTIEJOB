@@ -17,7 +17,7 @@
     "dateFilter": "month",
     "scrapedAt": "2027-01-01T10:08:08.150Z",
     "generatedAt": "2027-01-01T10:08:08.150Z",
-    "total": 1307,
+    "total": 1311,
     "newThisScan": 405,
     "retainedFromPrevious": 943,
     "sources": {
@@ -33,7 +33,8 @@
     "primaryCounts": {
       "servicenow": 494,
       "salesforce": 704
-    }
+    },
+    "undated": 0
   },
   "jobs": [
     {
@@ -1321,6 +1322,74 @@
       "workArrangement": "hybrid",
       "tags": [
         "servicenow"
+      ]
+    },
+    {
+      "id": "readme:adzuna.ca/details/6026015635",
+      "source": "readme",
+      "company": "Export Development Canada / Exportation et développement Canada",
+      "title": "Senior Business Systems Analyst, Salesforce Sales Cloud 986 EN",
+      "location": "Ottawa, Ottawa region",
+      "url": "https://www.adzuna.ca/details/6026015635",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-30T12:00:00.000Z",
+      "scrapedAt": "2027-01-01T12:47:05.885Z",
+      "excerpt": "via fresh-ca--2026-12-31--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "salesforce"
+      ]
+    },
+    {
+      "id": "readme:adzuna.ca/details/6026015623",
+      "source": "readme",
+      "company": "Export Development Canada / Exportation et développement Canada",
+      "title": "Principal Platform Architect, Salesforce 733 EN",
+      "location": "Ottawa, Ottawa region",
+      "url": "https://www.adzuna.ca/details/6026015623",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-30T12:00:00.000Z",
+      "scrapedAt": "2027-01-01T12:47:05.885Z",
+      "excerpt": "via fresh-ca--2026-12-31--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "salesforce"
+      ]
+    },
+    {
+      "id": "readme:adzuna.ca/details/6026015633",
+      "source": "readme",
+      "company": "Export Development Canada / Exportation et développement Canada",
+      "title": "Architecte premier(ère) conseiller(ère) de plateforme, Salesforce 733 FR",
+      "location": "Ottawa, Ottawa region",
+      "url": "https://www.adzuna.ca/details/6026015633",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-30T12:00:00.000Z",
+      "scrapedAt": "2027-01-01T12:47:05.885Z",
+      "excerpt": "via fresh-ca--2026-12-31--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "salesforce"
+      ]
+    },
+    {
+      "id": "readme:adzuna.ca/details/6026015627",
+      "source": "readme",
+      "company": "Export Development Canada / Exportation et développement Canada",
+      "title": "Analyste principal(e) des systèmes de gestion, Sales Cloud de Salesforce 986 FR",
+      "location": "Ottawa, Ottawa region",
+      "url": "https://www.adzuna.ca/details/6026015627",
+      "employmentType": "unknown",
+      "salary": null,
+      "postedDate": "2026-12-30T12:00:00.000Z",
+      "scrapedAt": "2027-01-01T12:47:05.885Z",
+      "excerpt": "via fresh-ca--2026-12-31--v1.md",
+      "workArrangement": "unknown",
+      "tags": [
+        "salesforce"
       ]
     },
     {
